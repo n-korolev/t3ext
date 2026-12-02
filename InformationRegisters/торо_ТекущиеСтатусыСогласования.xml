@@ -1,0 +1,69 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<MetaDataObject xmlns="http://v8.1c.ru/8.3/MDClasses" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:cmi="http://v8.1c.ru/8.2/managed-application/cmi" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xen="http://v8.1c.ru/8.3/xcf/enums" xmlns:xpr="http://v8.1c.ru/8.3/xcf/predef" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.20">
+	<InformationRegister uuid="2b686002-b4ba-4e0d-914d-b59cf096b10d">
+		<InternalInfo>
+			<xr:GeneratedType name="InformationRegisterRecord.торо_ТекущиеСтатусыСогласования" category="Record">
+				<xr:TypeId>62485633-80fc-4bbd-9731-02514030c7ce</xr:TypeId>
+				<xr:ValueId>966f2d6d-f06f-436f-8f01-8a1f6854f6d3</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="InformationRegisterManager.торо_ТекущиеСтатусыСогласования" category="Manager">
+				<xr:TypeId>3af1b398-f0ea-47a2-ba9f-8b2d695e25a7</xr:TypeId>
+				<xr:ValueId>27c4f911-fb55-41b8-953d-7d6cdd66c977</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="InformationRegisterSelection.торо_ТекущиеСтатусыСогласования" category="Selection">
+				<xr:TypeId>a063386e-46d6-4d1e-b6ca-d455694a266e</xr:TypeId>
+				<xr:ValueId>9c5e7541-8352-44df-bf38-8bc8d765df1c</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="InformationRegisterList.торо_ТекущиеСтатусыСогласования" category="List">
+				<xr:TypeId>cc31fb44-91e2-4e14-a30e-0a1c3bec0dd1</xr:TypeId>
+				<xr:ValueId>4564f8c5-9bb0-4bae-95f2-567fb2957eb8</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="InformationRegisterRecordSet.торо_ТекущиеСтатусыСогласования" category="RecordSet">
+				<xr:TypeId>d3191406-5b7d-486f-b53e-771bb79633a9</xr:TypeId>
+				<xr:ValueId>008d9e2b-3797-4eff-9199-e0e32b22ec73</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="InformationRegisterRecordKey.торо_ТекущиеСтатусыСогласования" category="RecordKey">
+				<xr:TypeId>2659040a-de9b-49eb-9c5a-bdc7459a50e0</xr:TypeId>
+				<xr:ValueId>cceebee8-d5f2-4730-855e-04d98d007e5b</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="InformationRegisterRecordManager.торо_ТекущиеСтатусыСогласования" category="RecordManager">
+				<xr:TypeId>b40e8e3f-9aee-42c8-8e6f-0b279f8972e4</xr:TypeId>
+				<xr:ValueId>372ca152-f9a7-4027-b211-509668874f38</xr:ValueId>
+			</xr:GeneratedType>
+		</InternalInfo>
+		<Properties>
+			<ObjectBelonging>Adopted</ObjectBelonging>
+			<Name>торо_ТекущиеСтатусыСогласования</Name>
+			<Comment/>
+			<ExtendedConfigurationObject>9defc3d3-0f49-4999-8086-570ae22c1686</ExtendedConfigurationObject>
+			<InformationRegisterPeriodicity>Nonperiodical</InformationRegisterPeriodicity>
+			<WriteMode>Independent</WriteMode>
+		</Properties>
+		<ChildObjects>
+			<Resource uuid="d863596f-03e4-401f-a81f-63f1aac10b47">
+				<InternalInfo/>
+				<Properties>
+					<ObjectBelonging>Adopted</ObjectBelonging>
+					<Name>СтатусСогласования</Name>
+					<Comment/>
+					<ExtendedConfigurationObject>9126efd2-8520-4b11-97ee-dbe1da8fb76f</ExtendedConfigurationObject>
+					<Type>
+						<v8:Type>cfg:CatalogRef.торо_СтатусыСогласования</v8:Type>
+					</Type>
+				</Properties>
+			</Resource>
+			<Dimension uuid="27025702-b77c-4e4a-a62c-b2a6e4cb511c">
+				<InternalInfo/>
+				<Properties>
+					<ObjectBelonging>Adopted</ObjectBelonging>
+					<Name>ОбъектСогласования</Name>
+					<Comment/>
+					<ExtendedConfigurationObject>b050901d-7e29-4168-9c00-93a5872b4b34</ExtendedConfigurationObject>
+					<Type>
+						<v8:TypeSet>cfg:DefinedType.торо_СогласованиеВсеСсылки</v8:TypeSet>
+					</Type>
+				</Properties>
+			</Dimension>
+		</ChildObjects>
+	</InformationRegister>
+</MetaDataObject>

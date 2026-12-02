@@ -1,0 +1,22 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<MetaDataObject xmlns="http://v8.1c.ru/8.3/MDClasses" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:cmi="http://v8.1c.ru/8.2/managed-application/cmi" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xen="http://v8.1c.ru/8.3/xcf/enums" xmlns:xpr="http://v8.1c.ru/8.3/xcf/predef" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.20">
+	<Report uuid="177ed84c-4298-4cb3-84d2-997ce4dbe3a2">
+		<InternalInfo>
+			<xr:GeneratedType name="ReportObject.дс_КонтрольНаличияФотофиксацииСписанияТМЦ" category="Object">
+				<xr:TypeId>d77ccfbb-ac38-4c44-97ec-b83c4e0c9efb</xr:TypeId>
+				<xr:ValueId>11a100b5-1815-4cae-a074-84a4de395a41</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="ReportManager.дс_КонтрольНаличияФотофиксацииСписанияТМЦ" category="Manager">
+				<xr:TypeId>615e4f71-ef42-4ef3-943f-427eec0d2518</xr:TypeId>
+				<xr:ValueId>eac4aabb-80c9-47f7-b2f6-65290bccaee5</xr:ValueId>
+			</xr:GeneratedType>
+		</InternalInfo>
+		<Properties>
+			<ObjectBelonging>Adopted</ObjectBelonging>
+			<Name>дс_КонтрольНаличияФотофиксацииСписанияТМЦ</Name>
+			<Comment/>
+			<ExtendedConfigurationObject>a9988a69-c7c8-4552-9e82-f34c85bdba0b</ExtendedConfigurationObject>
+		</Properties>
+		<ChildObjects/>
+	</Report>
+</MetaDataObject>

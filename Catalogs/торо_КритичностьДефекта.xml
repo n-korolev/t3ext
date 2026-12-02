@@ -1,0 +1,36 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<MetaDataObject xmlns="http://v8.1c.ru/8.3/MDClasses" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:cmi="http://v8.1c.ru/8.2/managed-application/cmi" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xen="http://v8.1c.ru/8.3/xcf/enums" xmlns:xpr="http://v8.1c.ru/8.3/xcf/predef" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.20">
+	<Catalog uuid="ec99ce7d-b08c-41a3-bce5-9f65e35a5578">
+		<InternalInfo>
+			<xr:GeneratedType name="CatalogObject.торо_КритичностьДефекта" category="Object">
+				<xr:TypeId>8e38d0ba-6c79-47ca-ab8c-c761505788ff</xr:TypeId>
+				<xr:ValueId>ba3f71fa-32c8-4f80-924a-917f929acfe0</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="CatalogRef.торо_КритичностьДефекта" category="Ref">
+				<xr:TypeId>a99e917a-dd91-4ecb-9fa9-bd7187c4d327</xr:TypeId>
+				<xr:ValueId>02165286-d6d9-4cab-ade2-85c3a215b09c</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="CatalogSelection.торо_КритичностьДефекта" category="Selection">
+				<xr:TypeId>80c90a9e-fb8b-4368-aa24-561954d71d63</xr:TypeId>
+				<xr:ValueId>0a9574cf-c4a7-4331-949e-3a6d972a0160</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="CatalogList.торо_КритичностьДефекта" category="List">
+				<xr:TypeId>a08217b5-fae8-4fc5-8fe7-84d1205bcf63</xr:TypeId>
+				<xr:ValueId>b1881af4-250f-4b60-9a4f-f73fad9246eb</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="CatalogManager.торо_КритичностьДефекта" category="Manager">
+				<xr:TypeId>ba97ff33-cefb-4141-8fe6-dda7b5b0ddd0</xr:TypeId>
+				<xr:ValueId>901d32fb-1e72-4245-adbe-97c9c0b78dab</xr:ValueId>
+			</xr:GeneratedType>
+		</InternalInfo>
+		<Properties>
+			<ObjectBelonging>Adopted</ObjectBelonging>
+			<Name>торо_КритичностьДефекта</Name>
+			<Comment/>
+			<ExtendedConfigurationObject>69e533f8-bb51-4d26-9649-f13fff6752fe</ExtendedConfigurationObject>
+		</Properties>
+		<ChildObjects>
+			<Form>ФормаЭлемента</Form>
+		</ChildObjects>
+	</Catalog>
+</MetaDataObject>

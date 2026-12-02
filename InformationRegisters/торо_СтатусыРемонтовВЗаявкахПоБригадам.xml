@@ -1,0 +1,48 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<MetaDataObject xmlns="http://v8.1c.ru/8.3/MDClasses" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:cmi="http://v8.1c.ru/8.2/managed-application/cmi" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xen="http://v8.1c.ru/8.3/xcf/enums" xmlns:xpr="http://v8.1c.ru/8.3/xcf/predef" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.20">
+	<InformationRegister uuid="63048a62-01fe-48dd-9fa4-86b6c09e389c">
+		<InternalInfo>
+			<xr:GeneratedType name="InformationRegisterRecord.торо_СтатусыРемонтовВЗаявкахПоБригадам" category="Record">
+				<xr:TypeId>4a792f2e-e499-47a6-b789-60f10d377c9c</xr:TypeId>
+				<xr:ValueId>61e90b3a-6f6d-4adf-9161-81fceef2bf54</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="InformationRegisterManager.торо_СтатусыРемонтовВЗаявкахПоБригадам" category="Manager">
+				<xr:TypeId>8db8415d-2100-4365-b614-330ca11fa396</xr:TypeId>
+				<xr:ValueId>f9792729-9879-4d07-aebe-2a5cb6fa7dfa</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="InformationRegisterSelection.торо_СтатусыРемонтовВЗаявкахПоБригадам" category="Selection">
+				<xr:TypeId>6c502dfc-1e89-4e71-91c4-09bfa9446f4a</xr:TypeId>
+				<xr:ValueId>04f7454d-7793-4bf4-9b49-8f8d65a291eb</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="InformationRegisterList.торо_СтатусыРемонтовВЗаявкахПоБригадам" category="List">
+				<xr:TypeId>ea4acff1-5afc-4aca-ba95-299c1b788d0d</xr:TypeId>
+				<xr:ValueId>65b40a98-1884-47ef-8cc7-214cd46c0a60</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="InformationRegisterRecordSet.торо_СтатусыРемонтовВЗаявкахПоБригадам" category="RecordSet">
+				<xr:TypeId>eea9a23d-6e9c-4d75-91b2-cc437d4d06df</xr:TypeId>
+				<xr:ValueId>9e173389-30a5-4d92-81b9-bf007d6ab36e</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="InformationRegisterRecordKey.торо_СтатусыРемонтовВЗаявкахПоБригадам" category="RecordKey">
+				<xr:TypeId>e2e07997-942e-427c-affd-8efe89f78966</xr:TypeId>
+				<xr:ValueId>eac2bfd2-583b-4193-b03c-3a6deb33c907</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="InformationRegisterRecordManager.торо_СтатусыРемонтовВЗаявкахПоБригадам" category="RecordManager">
+				<xr:TypeId>a7f02179-9352-4287-be53-461a71638670</xr:TypeId>
+				<xr:ValueId>f874d38d-4ce6-4c9a-bb5e-bee0846096ec</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:PropertyState>
+				<xr:Property>RecordSetModule</xr:Property>
+				<xr:State>Extended</xr:State>
+			</xr:PropertyState>
+		</InternalInfo>
+		<Properties>
+			<ObjectBelonging>Adopted</ObjectBelonging>
+			<Name>торо_СтатусыРемонтовВЗаявкахПоБригадам</Name>
+			<Comment/>
+			<ExtendedConfigurationObject>52be766b-1e67-4074-8e19-3d5ca05971f6</ExtendedConfigurationObject>
+			<InformationRegisterPeriodicity>Second</InformationRegisterPeriodicity>
+			<WriteMode>Independent</WriteMode>
+		</Properties>
+		<ChildObjects/>
+	</InformationRegister>
+</MetaDataObject>

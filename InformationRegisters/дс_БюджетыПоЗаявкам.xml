@@ -1,0 +1,57 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<MetaDataObject xmlns="http://v8.1c.ru/8.3/MDClasses" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:cmi="http://v8.1c.ru/8.2/managed-application/cmi" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xen="http://v8.1c.ru/8.3/xcf/enums" xmlns:xpr="http://v8.1c.ru/8.3/xcf/predef" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.20">
+	<InformationRegister uuid="d5886c48-0d27-4f28-af90-8c4b124619bb">
+		<InternalInfo>
+			<xr:GeneratedType name="InformationRegisterRecord.дс_БюджетыПоЗаявкам" category="Record">
+				<xr:TypeId>f9ff09ed-ec23-48eb-a120-e38e57940f58</xr:TypeId>
+				<xr:ValueId>4b8eed27-6e1e-4e39-80a7-ae48c1e9bba3</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="InformationRegisterManager.дс_БюджетыПоЗаявкам" category="Manager">
+				<xr:TypeId>47f5757b-c9c8-4f87-8edd-93f46cf2e5a7</xr:TypeId>
+				<xr:ValueId>9cc86b3f-1f85-4f7f-a486-4aee15508f11</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="InformationRegisterSelection.дс_БюджетыПоЗаявкам" category="Selection">
+				<xr:TypeId>a0ded311-1b0f-43af-8a00-467189dbcbfc</xr:TypeId>
+				<xr:ValueId>cf33a394-bae5-48ba-addb-00e48d1886d0</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="InformationRegisterList.дс_БюджетыПоЗаявкам" category="List">
+				<xr:TypeId>5f0d7fc2-1868-4ca5-80dd-a337f837cff0</xr:TypeId>
+				<xr:ValueId>22c36b21-6ff9-4f48-938d-2432cea8555d</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="InformationRegisterRecordSet.дс_БюджетыПоЗаявкам" category="RecordSet">
+				<xr:TypeId>2ffe6aae-da5c-4307-a3ce-de6f6c26d299</xr:TypeId>
+				<xr:ValueId>e97d7e9a-a1af-4afd-9382-924546224495</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="InformationRegisterRecordKey.дс_БюджетыПоЗаявкам" category="RecordKey">
+				<xr:TypeId>28177fa9-08b6-4047-8854-b83905ee3fdc</xr:TypeId>
+				<xr:ValueId>0520ad97-a02d-448c-b8b4-fb85604a2f42</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="InformationRegisterRecordManager.дс_БюджетыПоЗаявкам" category="RecordManager">
+				<xr:TypeId>30aa1771-339a-4e4a-9a38-d642efc3c518</xr:TypeId>
+				<xr:ValueId>4754d88b-df61-4487-b80b-b49f1b6dd4ba</xr:ValueId>
+			</xr:GeneratedType>
+		</InternalInfo>
+		<Properties>
+			<ObjectBelonging>Adopted</ObjectBelonging>
+			<Name>дс_БюджетыПоЗаявкам</Name>
+			<Comment/>
+			<ExtendedConfigurationObject>f5dbf189-77f1-4f51-bc99-837f36797ec2</ExtendedConfigurationObject>
+			<InformationRegisterPeriodicity>RecorderPosition</InformationRegisterPeriodicity>
+			<WriteMode>RecorderSubordinate</WriteMode>
+		</Properties>
+		<ChildObjects>
+			<Dimension uuid="19595f71-a867-492f-87a1-b99eaae89d6a">
+				<InternalInfo/>
+				<Properties>
+					<ObjectBelonging>Adopted</ObjectBelonging>
+					<Name>ЗаявкаНаРемонт</Name>
+					<Comment/>
+					<ExtendedConfigurationObject>003cf237-0a10-4245-83f6-54f4b8f3b267</ExtendedConfigurationObject>
+					<Type>
+						<v8:Type>cfg:DocumentRef.торо_ЗаявкаНаРемонт</v8:Type>
+					</Type>
+				</Properties>
+			</Dimension>
+		</ChildObjects>
+	</InformationRegister>
+</MetaDataObject>

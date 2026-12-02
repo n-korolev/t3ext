@@ -1,0 +1,316 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<Form xmlns="http://v8.1c.ru/8.3/xcf/logform" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:dcscor="http://v8.1c.ru/8.1/data-composition-system/core" xmlns:dcssch="http://v8.1c.ru/8.1/data-composition-system/schema" xmlns:dcsset="http://v8.1c.ru/8.1/data-composition-system/settings" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.20">
+	<Title>
+		<v8:item>
+			<v8:lang>ru</v8:lang>
+			<v8:content>Настройка согласования объектов</v8:content>
+		</v8:item>
+	</Title>
+	<AutoTitle>false</AutoTitle>
+	<AutoCommandBar name="ФормаКоманднаяПанель" id="-1">
+		<Autofill>false</Autofill>
+	</AutoCommandBar>
+	<Events>
+		<Event name="OnCreateAtServer" callType="Before">дс_ПриСозданииНаСервереПеред</Event>
+	</Events>
+	<ChildItems>
+		<Pages name="СтраницыКатегорийОбъектовССогласованием" id="1">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Страницы категорий объектов с согласованием</v8:content>
+				</v8:item>
+			</Title>
+			<ToolTipRepresentation>None</ToolTipRepresentation>
+			<ExtendedTooltip name="СтраницыКатегорийОбъектовССогласованиемРасширеннаяПодсказка" id="2"/>
+		</Pages>
+		<UsualGroup name="ГруппаСпособыСогласованияПоУмолчанию" id="37">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Способы согласования по умолчанию</v8:content>
+				</v8:item>
+			</Title>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Способы согласования по умолчанию</v8:content>
+				</v8:item>
+			</ToolTip>
+			<ExtendedTooltip name="ГруппаСпособыСогласованияПоУмолчаниюРасширеннаяПодсказка" id="38"/>
+			<ChildItems>
+				<Table name="СпособыСогласованияПоУмолчанию" id="3">
+					<Representation>List</Representation>
+					<AutoInsertNewRow>true</AutoInsertNewRow>
+					<EnableStartDrag>true</EnableStartDrag>
+					<EnableDrag>true</EnableDrag>
+					<FileDragMode>AsFile</FileDragMode>
+					<SearchStringLocation>None</SearchStringLocation>
+					<ViewStatusLocation>None</ViewStatusLocation>
+					<SearchControlLocation>None</SearchControlLocation>
+					<RowFilter xsi:nil="true"/>
+					<ContextMenu name="СпособыСогласованияПоУмолчаниюКонтекстноеМеню" id="4"/>
+					<AutoCommandBar name="СпособыСогласованияПоУмолчаниюКоманднаяПанель" id="5"/>
+					<ExtendedTooltip name="СпособыСогласованияПоУмолчаниюРасширеннаяПодсказка" id="6"/>
+					<SearchStringAddition name="СпособыСогласованияПоУмолчаниюСтрокаПоиска" id="7">
+						<AdditionSource>
+							<Item>СпособыСогласованияПоУмолчанию</Item>
+							<Type>SearchStringRepresentation</Type>
+						</AdditionSource>
+						<ContextMenu name="СпособыСогласованияПоУмолчаниюСтрокаПоискаКонтекстноеМеню" id="8"/>
+						<ExtendedTooltip name="СпособыСогласованияПоУмолчаниюСтрокаПоискаРасширеннаяПодсказка" id="9"/>
+					</SearchStringAddition>
+					<ViewStatusAddition name="СпособыСогласованияПоУмолчаниюСостояниеПросмотра" id="10">
+						<AdditionSource>
+							<Item>СпособыСогласованияПоУмолчанию</Item>
+							<Type>ViewStatusRepresentation</Type>
+						</AdditionSource>
+						<ContextMenu name="СпособыСогласованияПоУмолчаниюСостояниеПросмотраКонтекстноеМеню" id="11"/>
+						<ExtendedTooltip name="СпособыСогласованияПоУмолчаниюСостояниеПросмотраРасширеннаяПодсказка" id="12"/>
+					</ViewStatusAddition>
+					<SearchControlAddition name="СпособыСогласованияПоУмолчаниюУправлениеПоиском" id="13">
+						<AdditionSource>
+							<Item>СпособыСогласованияПоУмолчанию</Item>
+							<Type>SearchControl</Type>
+						</AdditionSource>
+						<ContextMenu name="СпособыСогласованияПоУмолчаниюУправлениеПоискомКонтекстноеМеню" id="14"/>
+						<ExtendedTooltip name="СпособыСогласованияПоУмолчаниюУправлениеПоискомРасширеннаяПодсказка" id="15"/>
+					</SearchControlAddition>
+					<ChildItems>
+						<InputField name="СпособыСогласованияПоУмолчаниюОрганизация" id="19">
+							<EditMode>EnterOnInput</EditMode>
+							<ContextMenu name="СпособыСогласованияПоУмолчаниюОрганизацияКонтекстноеМеню" id="20"/>
+							<ExtendedTooltip name="СпособыСогласованияПоУмолчаниюОрганизацияРасширеннаяПодсказка" id="21"/>
+						</InputField>
+						<InputField name="СпособыСогласованияПоУмолчаниюПодразделение" id="22">
+							<EditMode>EnterOnInput</EditMode>
+							<ContextMenu name="СпособыСогласованияПоУмолчаниюПодразделениеКонтекстноеМеню" id="23"/>
+							<ExtendedTooltip name="СпособыСогласованияПоУмолчаниюПодразделениеРасширеннаяПодсказка" id="24"/>
+						</InputField>
+						<InputField name="СпособыСогласованияПоУмолчаниюСпособСогласования" id="25">
+							<EditMode>EnterOnInput</EditMode>
+							<AutoMarkIncomplete>true</AutoMarkIncomplete>
+							<ChoiceParameters>
+								<app:item name="Отбор.Статус">
+									<app:value xsi:type="FormChoiceListDesTimeValue">
+										<Presentation/>
+										<Value xsi:type="xr:DesignTimeRef">Enum.торо_СтатусыСпособовСогласования.EnumValue.Действует</Value>
+									</app:value>
+								</app:item>
+							</ChoiceParameters>
+							<ContextMenu name="СпособыСогласованияПоУмолчаниюСпособСогласованияКонтекстноеМеню" id="26"/>
+							<ExtendedTooltip name="СпособыСогласованияПоУмолчаниюСпособСогласованияРасширеннаяПодсказка" id="27"/>
+						</InputField>
+						<CheckBoxField name="СпособыСогласованияПоУмолчаниюЗапретПеревыбора" id="28">
+							<EditMode>EnterOnInput</EditMode>
+							<CheckBoxType>Auto</CheckBoxType>
+							<ContextMenu name="СпособыСогласованияПоУмолчаниюЗапретПеревыбораКонтекстноеМеню" id="29"/>
+							<ExtendedTooltip name="СпособыСогласованияПоУмолчаниюЗапретПеревыбораРасширеннаяПодсказка" id="30"/>
+						</CheckBoxField>
+					</ChildItems>
+				</Table>
+			</ChildItems>
+		</UsualGroup>
+		<UsualGroup name="ГруппаКоманды" id="35">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Группа команды</v8:content>
+				</v8:item>
+			</Title>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Группа команды</v8:content>
+				</v8:item>
+			</ToolTip>
+			<ToolTipRepresentation>None</ToolTipRepresentation>
+			<GroupHorizontalAlign>Right</GroupHorizontalAlign>
+			<Group>AlwaysHorizontal</Group>
+			<ShowTitle>false</ShowTitle>
+			<ExtendedTooltip name="ГруппаКомандыРасширеннаяПодсказка" id="36"/>
+			<ChildItems>
+				<Button name="ОбновитьБазовыеНастройки" id="39">
+					<Type>UsualButton</Type>
+					<CommandName>Form.Command.ОбновитьБазовыеНастройки</CommandName>
+					<ExtendedTooltip name="ОбновитьБазовыеНастройкиРасширеннаяПодсказка" id="40"/>
+				</Button>
+				<Button name="НастройкаСпособовСогласования" id="33">
+					<Type>UsualButton</Type>
+					<CommandName>0</CommandName>
+					<ExtendedTooltip name="НастройкаСпособовСогласованияРасширеннаяПодсказка" id="34"/>
+				</Button>
+				<Button name="СохранитьНастройки" id="31">
+					<Type>UsualButton</Type>
+					<DefaultButton>true</DefaultButton>
+					<GroupHorizontalAlign>Right</GroupHorizontalAlign>
+					<CommandName>0</CommandName>
+					<ExtendedTooltip name="СохранитьНастройкиРасширеннаяПодсказка" id="32"/>
+				</Button>
+			</ChildItems>
+		</UsualGroup>
+	</ChildItems>
+	<Attributes/>
+	<Commands>
+		<Command name="ОбновитьБазовыеНастройки" id="1000000">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Обновить базовые настройки</v8:content>
+				</v8:item>
+			</Title>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Обновить базовые настройки</v8:content>
+				</v8:item>
+			</ToolTip>
+			<Action callType="After">дс_ОбновитьБазовыеНастройкиПосле</Action>
+		</Command>
+	</Commands>
+	<BaseForm version="2.20">
+		<Title>
+			<v8:item>
+				<v8:lang>ru</v8:lang>
+				<v8:content>Настройка согласования объектов</v8:content>
+			</v8:item>
+		</Title>
+		<AutoTitle>false</AutoTitle>
+		<AutoCommandBar name="ФормаКоманднаяПанель" id="-1">
+			<Autofill>false</Autofill>
+		</AutoCommandBar>
+		<ChildItems>
+			<Pages name="СтраницыКатегорийОбъектовССогласованием" id="1">
+				<Title>
+					<v8:item>
+						<v8:lang>ru</v8:lang>
+						<v8:content>Страницы категорий объектов с согласованием</v8:content>
+					</v8:item>
+				</Title>
+				<ToolTipRepresentation>None</ToolTipRepresentation>
+				<ExtendedTooltip name="СтраницыКатегорийОбъектовССогласованиемРасширеннаяПодсказка" id="2"/>
+			</Pages>
+			<UsualGroup name="ГруппаСпособыСогласованияПоУмолчанию" id="37">
+				<Title>
+					<v8:item>
+						<v8:lang>ru</v8:lang>
+						<v8:content>Способы согласования по умолчанию</v8:content>
+					</v8:item>
+				</Title>
+				<ToolTip>
+					<v8:item>
+						<v8:lang>ru</v8:lang>
+						<v8:content>Способы согласования по умолчанию</v8:content>
+					</v8:item>
+				</ToolTip>
+				<ExtendedTooltip name="ГруппаСпособыСогласованияПоУмолчаниюРасширеннаяПодсказка" id="38"/>
+				<ChildItems>
+					<Table name="СпособыСогласованияПоУмолчанию" id="3">
+						<Representation>List</Representation>
+						<AutoInsertNewRow>true</AutoInsertNewRow>
+						<EnableStartDrag>true</EnableStartDrag>
+						<EnableDrag>true</EnableDrag>
+						<FileDragMode>AsFile</FileDragMode>
+						<SearchStringLocation>None</SearchStringLocation>
+						<ViewStatusLocation>None</ViewStatusLocation>
+						<SearchControlLocation>None</SearchControlLocation>
+						<RowFilter xsi:nil="true"/>
+						<ContextMenu name="СпособыСогласованияПоУмолчаниюКонтекстноеМеню" id="4"/>
+						<AutoCommandBar name="СпособыСогласованияПоУмолчаниюКоманднаяПанель" id="5"/>
+						<ExtendedTooltip name="СпособыСогласованияПоУмолчаниюРасширеннаяПодсказка" id="6"/>
+						<SearchStringAddition name="СпособыСогласованияПоУмолчаниюСтрокаПоиска" id="7">
+							<AdditionSource>
+								<Item>СпособыСогласованияПоУмолчанию</Item>
+								<Type>SearchStringRepresentation</Type>
+							</AdditionSource>
+							<ContextMenu name="СпособыСогласованияПоУмолчаниюСтрокаПоискаКонтекстноеМеню" id="8"/>
+							<ExtendedTooltip name="СпособыСогласованияПоУмолчаниюСтрокаПоискаРасширеннаяПодсказка" id="9"/>
+						</SearchStringAddition>
+						<ViewStatusAddition name="СпособыСогласованияПоУмолчаниюСостояниеПросмотра" id="10">
+							<AdditionSource>
+								<Item>СпособыСогласованияПоУмолчанию</Item>
+								<Type>ViewStatusRepresentation</Type>
+							</AdditionSource>
+							<ContextMenu name="СпособыСогласованияПоУмолчаниюСостояниеПросмотраКонтекстноеМеню" id="11"/>
+							<ExtendedTooltip name="СпособыСогласованияПоУмолчаниюСостояниеПросмотраРасширеннаяПодсказка" id="12"/>
+						</ViewStatusAddition>
+						<SearchControlAddition name="СпособыСогласованияПоУмолчаниюУправлениеПоиском" id="13">
+							<AdditionSource>
+								<Item>СпособыСогласованияПоУмолчанию</Item>
+								<Type>SearchControl</Type>
+							</AdditionSource>
+							<ContextMenu name="СпособыСогласованияПоУмолчаниюУправлениеПоискомКонтекстноеМеню" id="14"/>
+							<ExtendedTooltip name="СпособыСогласованияПоУмолчаниюУправлениеПоискомРасширеннаяПодсказка" id="15"/>
+						</SearchControlAddition>
+						<ChildItems>
+							<InputField name="СпособыСогласованияПоУмолчаниюОрганизация" id="19">
+								<EditMode>EnterOnInput</EditMode>
+								<ContextMenu name="СпособыСогласованияПоУмолчаниюОрганизацияКонтекстноеМеню" id="20"/>
+								<ExtendedTooltip name="СпособыСогласованияПоУмолчаниюОрганизацияРасширеннаяПодсказка" id="21"/>
+							</InputField>
+							<InputField name="СпособыСогласованияПоУмолчаниюПодразделение" id="22">
+								<EditMode>EnterOnInput</EditMode>
+								<ContextMenu name="СпособыСогласованияПоУмолчаниюПодразделениеКонтекстноеМеню" id="23"/>
+								<ExtendedTooltip name="СпособыСогласованияПоУмолчаниюПодразделениеРасширеннаяПодсказка" id="24"/>
+							</InputField>
+							<InputField name="СпособыСогласованияПоУмолчаниюСпособСогласования" id="25">
+								<EditMode>EnterOnInput</EditMode>
+								<AutoMarkIncomplete>true</AutoMarkIncomplete>
+								<ChoiceParameters>
+									<app:item name="Отбор.Статус">
+										<app:value xsi:type="FormChoiceListDesTimeValue">
+											<Presentation/>
+											<Value xsi:type="xr:DesignTimeRef">Enum.торо_СтатусыСпособовСогласования.EnumValue.Действует</Value>
+										</app:value>
+									</app:item>
+								</ChoiceParameters>
+								<ContextMenu name="СпособыСогласованияПоУмолчаниюСпособСогласованияКонтекстноеМеню" id="26"/>
+								<ExtendedTooltip name="СпособыСогласованияПоУмолчаниюСпособСогласованияРасширеннаяПодсказка" id="27"/>
+							</InputField>
+							<CheckBoxField name="СпособыСогласованияПоУмолчаниюЗапретПеревыбора" id="28">
+								<EditMode>EnterOnInput</EditMode>
+								<CheckBoxType>Auto</CheckBoxType>
+								<ContextMenu name="СпособыСогласованияПоУмолчаниюЗапретПеревыбораКонтекстноеМеню" id="29"/>
+								<ExtendedTooltip name="СпособыСогласованияПоУмолчаниюЗапретПеревыбораРасширеннаяПодсказка" id="30"/>
+							</CheckBoxField>
+						</ChildItems>
+					</Table>
+				</ChildItems>
+			</UsualGroup>
+			<UsualGroup name="ГруппаКоманды" id="35">
+				<Title>
+					<v8:item>
+						<v8:lang>ru</v8:lang>
+						<v8:content>Группа команды</v8:content>
+					</v8:item>
+				</Title>
+				<ToolTip>
+					<v8:item>
+						<v8:lang>ru</v8:lang>
+						<v8:content>Группа команды</v8:content>
+					</v8:item>
+				</ToolTip>
+				<ToolTipRepresentation>None</ToolTipRepresentation>
+				<GroupHorizontalAlign>Right</GroupHorizontalAlign>
+				<Group>AlwaysHorizontal</Group>
+				<ShowTitle>false</ShowTitle>
+				<ExtendedTooltip name="ГруппаКомандыРасширеннаяПодсказка" id="36"/>
+				<ChildItems>
+					<Button name="НастройкаСпособовСогласования" id="33">
+						<Type>UsualButton</Type>
+						<CommandName>0</CommandName>
+						<ExtendedTooltip name="НастройкаСпособовСогласованияРасширеннаяПодсказка" id="34"/>
+					</Button>
+					<Button name="СохранитьНастройки" id="31">
+						<Type>UsualButton</Type>
+						<DefaultButton>true</DefaultButton>
+						<GroupHorizontalAlign>Right</GroupHorizontalAlign>
+						<CommandName>0</CommandName>
+						<ExtendedTooltip name="СохранитьНастройкиРасширеннаяПодсказка" id="32"/>
+					</Button>
+				</ChildItems>
+			</UsualGroup>
+		</ChildItems>
+		<Attributes/>
+	</BaseForm>
+</Form>

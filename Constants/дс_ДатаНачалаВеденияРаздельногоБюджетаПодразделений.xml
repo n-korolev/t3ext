@@ -1,0 +1,31 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<MetaDataObject xmlns="http://v8.1c.ru/8.3/MDClasses" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:cmi="http://v8.1c.ru/8.2/managed-application/cmi" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xen="http://v8.1c.ru/8.3/xcf/enums" xmlns:xpr="http://v8.1c.ru/8.3/xcf/predef" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.20">
+	<Constant uuid="c688f014-1ea8-40f1-a85f-eea97894b616">
+		<InternalInfo>
+			<xr:GeneratedType name="ConstantManager.дс_ДатаНачалаВеденияРаздельногоБюджетаПодразделений" category="Manager">
+				<xr:TypeId>108ddd56-3cdf-4be7-a773-90777c7549ea</xr:TypeId>
+				<xr:ValueId>36fe75d8-7342-4707-8a50-3ba7929f6a5a</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="ConstantValueManager.дс_ДатаНачалаВеденияРаздельногоБюджетаПодразделений" category="ValueManager">
+				<xr:TypeId>c47f177a-2cdf-496b-af60-b78f87f73bf7</xr:TypeId>
+				<xr:ValueId>6a8a066a-fb35-4be5-9cb2-cba1d3bd29ea</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="ConstantValueKey.дс_ДатаНачалаВеденияРаздельногоБюджетаПодразделений" category="ValueKey">
+				<xr:TypeId>754d82e3-805d-4553-8281-d21ccbed3d24</xr:TypeId>
+				<xr:ValueId>484e1fa9-a5c6-4816-ab22-2da64f8b3414</xr:ValueId>
+			</xr:GeneratedType>
+		</InternalInfo>
+		<Properties>
+			<ObjectBelonging>Adopted</ObjectBelonging>
+			<Name>дс_ДатаНачалаВеденияРаздельногоБюджетаПодразделений</Name>
+			<Comment/>
+			<ExtendedConfigurationObject>30cafb8c-ba4a-4363-a157-50ea1f8a579a</ExtendedConfigurationObject>
+			<Type>
+				<v8:Type>xs:dateTime</v8:Type>
+				<v8:DateQualifiers>
+					<v8:DateFractions>Date</v8:DateFractions>
+				</v8:DateQualifiers>
+			</Type>
+		</Properties>
+	</Constant>
+</MetaDataObject>

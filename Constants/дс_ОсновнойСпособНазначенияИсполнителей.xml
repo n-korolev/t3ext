@@ -1,0 +1,28 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<MetaDataObject xmlns="http://v8.1c.ru/8.3/MDClasses" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:cmi="http://v8.1c.ru/8.2/managed-application/cmi" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xen="http://v8.1c.ru/8.3/xcf/enums" xmlns:xpr="http://v8.1c.ru/8.3/xcf/predef" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.20">
+	<Constant uuid="5691d7bf-2a4a-438b-9a9e-8b5682f5a153">
+		<InternalInfo>
+			<xr:GeneratedType name="ConstantManager.дс_ОсновнойСпособНазначенияИсполнителей" category="Manager">
+				<xr:TypeId>44ffb471-7607-4bb4-82b8-e40f364bcd82</xr:TypeId>
+				<xr:ValueId>ca0a31bc-4133-4ea2-b370-1ef02d1010be</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="ConstantValueManager.дс_ОсновнойСпособНазначенияИсполнителей" category="ValueManager">
+				<xr:TypeId>b133dece-71e6-4851-9f06-9b970fdef264</xr:TypeId>
+				<xr:ValueId>55697869-47b7-4243-86c8-c2aa46da1c39</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="ConstantValueKey.дс_ОсновнойСпособНазначенияИсполнителей" category="ValueKey">
+				<xr:TypeId>9a564075-c5d0-4d8a-8c9c-f9763b16ddef</xr:TypeId>
+				<xr:ValueId>c80d464a-4003-489f-8201-b9a2871b8b81</xr:ValueId>
+			</xr:GeneratedType>
+		</InternalInfo>
+		<Properties>
+			<ObjectBelonging>Adopted</ObjectBelonging>
+			<Name>дс_ОсновнойСпособНазначенияИсполнителей</Name>
+			<Comment/>
+			<ExtendedConfigurationObject>9a777b75-f816-470b-b531-623bc8706312</ExtendedConfigurationObject>
+			<Type>
+				<v8:Type>cfg:EnumRef.дс_СпособыНазначенияИсполнителей</v8:Type>
+			</Type>
+		</Properties>
+	</Constant>
+</MetaDataObject>

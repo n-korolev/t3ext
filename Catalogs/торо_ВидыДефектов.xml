@@ -1,0 +1,74 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<MetaDataObject xmlns="http://v8.1c.ru/8.3/MDClasses" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:cmi="http://v8.1c.ru/8.2/managed-application/cmi" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xen="http://v8.1c.ru/8.3/xcf/enums" xmlns:xpr="http://v8.1c.ru/8.3/xcf/predef" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.20">
+	<Catalog uuid="4daa940d-4d31-485c-b7c9-fe1ede5447b0">
+		<InternalInfo>
+			<xr:GeneratedType name="CatalogObject.торо_ВидыДефектов" category="Object">
+				<xr:TypeId>6bd6ad47-11b5-499e-ad6f-e29198952e8c</xr:TypeId>
+				<xr:ValueId>b843b235-1657-4161-a057-f9a69dfc61dc</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="CatalogRef.торо_ВидыДефектов" category="Ref">
+				<xr:TypeId>f12e3baa-e4d5-49b9-a0db-0111f9f3e7d1</xr:TypeId>
+				<xr:ValueId>39a8dc31-80f8-4fd8-b80f-852429ca7d6a</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="CatalogSelection.торо_ВидыДефектов" category="Selection">
+				<xr:TypeId>a9166aa6-f125-4930-b60b-aa8de96618cb</xr:TypeId>
+				<xr:ValueId>e4a081e9-d4a0-44b8-9d87-ba8f6a501fd7</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="CatalogList.торо_ВидыДефектов" category="List">
+				<xr:TypeId>9c5ee746-43c7-4608-8631-3f84294e4550</xr:TypeId>
+				<xr:ValueId>2bd8fe7c-560f-4896-937c-331b95b2907d</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="CatalogManager.торо_ВидыДефектов" category="Manager">
+				<xr:TypeId>03945bdb-575c-4fc9-a53e-f2a3b27408e9</xr:TypeId>
+				<xr:ValueId>23daed27-2f90-4a1f-b14e-f4f55dc59517</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:PropertyState>
+				<xr:Property>ManagerModule</xr:Property>
+				<xr:State>Extended</xr:State>
+			</xr:PropertyState>
+		</InternalInfo>
+		<Properties>
+			<ObjectBelonging>Adopted</ObjectBelonging>
+			<Name>торо_ВидыДефектов</Name>
+			<Comment/>
+			<ExtendedConfigurationObject>17693992-e17f-4b39-a392-84c315a245f4</ExtendedConfigurationObject>
+			<Hierarchical>true</Hierarchical>
+			<CodeLength>9</CodeLength>
+			<DescriptionLength>100</DescriptionLength>
+			<CodeType>String</CodeType>
+			<CodeAllowedLength>Fixed</CodeAllowedLength>
+		</Properties>
+		<ChildObjects>
+			<Attribute uuid="245e36d0-8833-4929-91d9-5430a5b53cf7">
+				<InternalInfo/>
+				<Properties>
+					<ObjectBelonging>Adopted</ObjectBelonging>
+					<Name>Комментарий</Name>
+					<Comment/>
+					<ExtendedConfigurationObject>b83ee268-8aaa-46b5-ba00-636c728c25b5</ExtendedConfigurationObject>
+					<Type>
+						<v8:Type>xs:string</v8:Type>
+						<v8:StringQualifiers>
+							<v8:Length>0</v8:Length>
+							<v8:AllowedLength>Variable</v8:AllowedLength>
+						</v8:StringQualifiers>
+					</Type>
+				</Properties>
+			</Attribute>
+			<Attribute uuid="113eac3e-af55-4289-b8cc-3a013a36183e">
+				<InternalInfo/>
+				<Properties>
+					<ObjectBelonging>Adopted</ObjectBelonging>
+					<Name>дс_ИспользоватьДляОтказов</Name>
+					<Comment/>
+					<ExtendedConfigurationObject>3b751a8b-b1fd-4adf-bb26-21414fe60a55</ExtendedConfigurationObject>
+					<Type>
+						<v8:Type>xs:boolean</v8:Type>
+					</Type>
+				</Properties>
+			</Attribute>
+			<Form>ФормаЭлемента</Form>
+			<Form>ФормаГруппы</Form>
+		</ChildObjects>
+	</Catalog>
+</MetaDataObject>

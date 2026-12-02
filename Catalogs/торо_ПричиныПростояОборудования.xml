@@ -1,0 +1,36 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<MetaDataObject xmlns="http://v8.1c.ru/8.3/MDClasses" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:cmi="http://v8.1c.ru/8.2/managed-application/cmi" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xen="http://v8.1c.ru/8.3/xcf/enums" xmlns:xpr="http://v8.1c.ru/8.3/xcf/predef" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.20">
+	<Catalog uuid="2e42b182-9878-47f1-97bf-0039ef445ced">
+		<InternalInfo>
+			<xr:GeneratedType name="CatalogObject.торо_ПричиныПростояОборудования" category="Object">
+				<xr:TypeId>58a48520-cef9-4ef0-b60e-4bbff30a33cb</xr:TypeId>
+				<xr:ValueId>5416905a-4bca-4b58-bfcc-205eeb689d8b</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="CatalogRef.торо_ПричиныПростояОборудования" category="Ref">
+				<xr:TypeId>2ec4e35f-479d-4823-8426-2b75a1f23de4</xr:TypeId>
+				<xr:ValueId>cdc88e5c-b018-4fe7-9315-83b73e0131c1</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="CatalogSelection.торо_ПричиныПростояОборудования" category="Selection">
+				<xr:TypeId>cd27e1a5-3bfe-4780-a334-9bdd3094b69a</xr:TypeId>
+				<xr:ValueId>2ec64e45-6cca-40b9-a25e-5c7c19522927</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="CatalogList.торо_ПричиныПростояОборудования" category="List">
+				<xr:TypeId>55b9939b-4c0f-4251-9ff3-d82ca77a7608</xr:TypeId>
+				<xr:ValueId>78b83775-9f8c-49c9-aafc-fc472ddb2c5a</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="CatalogManager.торо_ПричиныПростояОборудования" category="Manager">
+				<xr:TypeId>af44bef8-c4c9-491c-a9d6-acb7cb7363ac</xr:TypeId>
+				<xr:ValueId>cab32c5f-d04b-4230-8425-0c3398534ec8</xr:ValueId>
+			</xr:GeneratedType>
+		</InternalInfo>
+		<Properties>
+			<ObjectBelonging>Adopted</ObjectBelonging>
+			<Name>торо_ПричиныПростояОборудования</Name>
+			<Comment/>
+			<ExtendedConfigurationObject>1eaec5c6-3a82-4d84-bf41-edd68a7443d5</ExtendedConfigurationObject>
+		</Properties>
+		<ChildObjects>
+			<Form>ФормаЭлемента</Form>
+		</ChildObjects>
+	</Catalog>
+</MetaDataObject>

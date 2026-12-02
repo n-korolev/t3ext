@@ -1,0 +1,34 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<MetaDataObject xmlns="http://v8.1c.ru/8.3/MDClasses" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:cmi="http://v8.1c.ru/8.2/managed-application/cmi" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xen="http://v8.1c.ru/8.3/xcf/enums" xmlns:xpr="http://v8.1c.ru/8.3/xcf/predef" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.20">
+	<Catalog uuid="d2cfa0c5-8ba0-4154-8a73-d1758dfb9aef">
+		<InternalInfo>
+			<xr:GeneratedType name="CatalogObject.торо_ВидыРемонтов" category="Object">
+				<xr:TypeId>26db1013-3086-419e-bdaa-8453a57e2d48</xr:TypeId>
+				<xr:ValueId>2d57dfa4-1850-43fd-b0a2-5fe54da4fed9</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="CatalogRef.торо_ВидыРемонтов" category="Ref">
+				<xr:TypeId>bd0d5ccc-daa8-43b4-a126-3ef50e426e22</xr:TypeId>
+				<xr:ValueId>eeef83d0-0422-4e96-9158-35819b3569fb</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="CatalogSelection.торо_ВидыРемонтов" category="Selection">
+				<xr:TypeId>57972e75-ac11-411a-8911-9107c10832a1</xr:TypeId>
+				<xr:ValueId>a96d69f2-925e-4f3c-812d-bac9dfd7425b</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="CatalogList.торо_ВидыРемонтов" category="List">
+				<xr:TypeId>f5eb97a6-f63f-4bba-9269-d82883a63f4d</xr:TypeId>
+				<xr:ValueId>03afc1f3-38c5-47d0-a05f-0f78827c15c5</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="CatalogManager.торо_ВидыРемонтов" category="Manager">
+				<xr:TypeId>4b8ede5b-93b7-4ef1-8c76-2abd4b697d49</xr:TypeId>
+				<xr:ValueId>1b9930f9-2c31-49c4-a28b-07db839446ca</xr:ValueId>
+			</xr:GeneratedType>
+		</InternalInfo>
+		<Properties>
+			<ObjectBelonging>Adopted</ObjectBelonging>
+			<Name>торо_ВидыРемонтов</Name>
+			<Comment/>
+			<ExtendedConfigurationObject>f6a3078a-5fe5-4507-b950-e2dacd770c62</ExtendedConfigurationObject>
+		</Properties>
+		<ChildObjects/>
+	</Catalog>
+</MetaDataObject>

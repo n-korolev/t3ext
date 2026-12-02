@@ -1,0 +1,42 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<MetaDataObject xmlns="http://v8.1c.ru/8.3/MDClasses" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:cmi="http://v8.1c.ru/8.2/managed-application/cmi" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xen="http://v8.1c.ru/8.3/xcf/enums" xmlns:xpr="http://v8.1c.ru/8.3/xcf/predef" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.20">
+	<InformationRegister uuid="2686353f-4563-4fcb-8f59-b15e0bc8ba56">
+		<InternalInfo>
+			<xr:GeneratedType name="InformationRegisterRecord.торо_АктуальныеПлановыеДатыРемонтов" category="Record">
+				<xr:TypeId>22ebb5d8-e6cf-4201-88ef-fc875041d8e4</xr:TypeId>
+				<xr:ValueId>8e490a6b-b686-4490-86d7-e71c55eb814a</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="InformationRegisterManager.торо_АктуальныеПлановыеДатыРемонтов" category="Manager">
+				<xr:TypeId>a774145b-cf07-4fd9-a872-cf1e629c9209</xr:TypeId>
+				<xr:ValueId>9ae53ab5-208f-4f17-8f83-a2d96c103843</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="InformationRegisterSelection.торо_АктуальныеПлановыеДатыРемонтов" category="Selection">
+				<xr:TypeId>69516dd0-7b5a-4430-96f2-1dcfc81cd7c9</xr:TypeId>
+				<xr:ValueId>25fbce0f-128e-4566-a7c3-2eb377835b61</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="InformationRegisterList.торо_АктуальныеПлановыеДатыРемонтов" category="List">
+				<xr:TypeId>a1f1367e-ac8b-46a4-938c-2ee0bece794a</xr:TypeId>
+				<xr:ValueId>435c884d-b1cd-486b-9789-cf2fa8e2ba29</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="InformationRegisterRecordSet.торо_АктуальныеПлановыеДатыРемонтов" category="RecordSet">
+				<xr:TypeId>79fb5db3-a107-4056-a5f2-d1692056ab0d</xr:TypeId>
+				<xr:ValueId>aa3e390e-c288-426d-ad6f-887fd6c2c1de</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="InformationRegisterRecordKey.торо_АктуальныеПлановыеДатыРемонтов" category="RecordKey">
+				<xr:TypeId>2c4facf9-e4e4-466b-a30b-bf39ac8cd565</xr:TypeId>
+				<xr:ValueId>27a04c0b-2a20-44bb-a3d8-0d2864b5f9ad</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="InformationRegisterRecordManager.торо_АктуальныеПлановыеДатыРемонтов" category="RecordManager">
+				<xr:TypeId>6aa10a49-8aaf-423f-a787-6dc5146ba96a</xr:TypeId>
+				<xr:ValueId>c5cfff64-3a22-4797-86a8-d001fd4df8ee</xr:ValueId>
+			</xr:GeneratedType>
+		</InternalInfo>
+		<Properties>
+			<ObjectBelonging>Adopted</ObjectBelonging>
+			<Name>торо_АктуальныеПлановыеДатыРемонтов</Name>
+			<Comment/>
+			<ExtendedConfigurationObject>09bf821b-96d8-44ff-a873-1aa963572a34</ExtendedConfigurationObject>
+		</Properties>
+		<ChildObjects/>
+	</InformationRegister>
+</MetaDataObject>

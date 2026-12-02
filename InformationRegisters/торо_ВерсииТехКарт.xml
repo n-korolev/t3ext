@@ -1,0 +1,69 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<MetaDataObject xmlns="http://v8.1c.ru/8.3/MDClasses" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:cmi="http://v8.1c.ru/8.2/managed-application/cmi" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xen="http://v8.1c.ru/8.3/xcf/enums" xmlns:xpr="http://v8.1c.ru/8.3/xcf/predef" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.20">
+	<InformationRegister uuid="dc74cc57-724d-4b86-b23d-c3b860e414c8">
+		<InternalInfo>
+			<xr:GeneratedType name="InformationRegisterRecord.торо_ВерсииТехКарт" category="Record">
+				<xr:TypeId>69d32187-b529-429c-ac76-19fade9882f7</xr:TypeId>
+				<xr:ValueId>c05e93a6-f5ae-4541-8ca4-5233b966eba8</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="InformationRegisterManager.торо_ВерсииТехКарт" category="Manager">
+				<xr:TypeId>49b095dc-ceda-4451-9099-6622a143f716</xr:TypeId>
+				<xr:ValueId>8fc18caf-0bd4-4637-a698-af4b79526fc8</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="InformationRegisterSelection.торо_ВерсииТехКарт" category="Selection">
+				<xr:TypeId>4dda6a11-5ec3-43c8-891a-b316dfbaf7d6</xr:TypeId>
+				<xr:ValueId>11c98ccc-26b0-419d-b4f1-058c70bc5952</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="InformationRegisterList.торо_ВерсииТехКарт" category="List">
+				<xr:TypeId>852c2f25-1b82-456b-af7e-36b466d60f5a</xr:TypeId>
+				<xr:ValueId>d630f958-4151-437b-a052-faea73cc070c</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="InformationRegisterRecordSet.торо_ВерсииТехКарт" category="RecordSet">
+				<xr:TypeId>344c38fd-94b4-4c6f-8f68-d986253918cd</xr:TypeId>
+				<xr:ValueId>02b5e113-dd63-484e-8977-67d7c53c3e16</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="InformationRegisterRecordKey.торо_ВерсииТехКарт" category="RecordKey">
+				<xr:TypeId>a9866dbb-5af4-4a82-9234-217188e09e9a</xr:TypeId>
+				<xr:ValueId>f565b912-e272-4b96-a3e9-f3c102c83dc9</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="InformationRegisterRecordManager.торо_ВерсииТехКарт" category="RecordManager">
+				<xr:TypeId>2356e55c-5170-4ecb-b8da-f98eb1dffbb5</xr:TypeId>
+				<xr:ValueId>f8c7496b-1711-48f8-8e08-5292943bcba8</xr:ValueId>
+			</xr:GeneratedType>
+		</InternalInfo>
+		<Properties>
+			<ObjectBelonging>Adopted</ObjectBelonging>
+			<Name>торо_ВерсииТехКарт</Name>
+			<Comment/>
+			<ExtendedConfigurationObject>19e7b80c-5c3a-4ca2-afa9-35e1cff7702e</ExtendedConfigurationObject>
+			<InformationRegisterPeriodicity>Day</InformationRegisterPeriodicity>
+			<WriteMode>Independent</WriteMode>
+		</Properties>
+		<ChildObjects>
+			<Resource uuid="7d45c605-43de-479b-a71e-dad684780729">
+				<InternalInfo/>
+				<Properties>
+					<ObjectBelonging>Adopted</ObjectBelonging>
+					<Name>ТехКарта</Name>
+					<Comment/>
+					<ExtendedConfigurationObject>96779e47-6bc1-4302-bb97-7d04d28e8650</ExtendedConfigurationObject>
+					<Type>
+						<v8:Type>cfg:CatalogRef.торо_ТехКарты</v8:Type>
+					</Type>
+				</Properties>
+			</Resource>
+			<Dimension uuid="49c514df-1733-4f7b-9388-c473a16bbb52">
+				<InternalInfo/>
+				<Properties>
+					<ObjectBelonging>Adopted</ObjectBelonging>
+					<Name>ИдентификаторТехКарты</Name>
+					<Comment/>
+					<ExtendedConfigurationObject>466e6147-9711-4b32-bae0-6d86e1894b2b</ExtendedConfigurationObject>
+					<Type>
+						<v8:Type>cfg:CatalogRef.торо_ИдентификаторыТехКарт</v8:Type>
+					</Type>
+				</Properties>
+			</Dimension>
+		</ChildObjects>
+	</InformationRegister>
+</MetaDataObject>

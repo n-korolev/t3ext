@@ -1,0 +1,85 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<MetaDataObject xmlns="http://v8.1c.ru/8.3/MDClasses" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:cmi="http://v8.1c.ru/8.2/managed-application/cmi" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xen="http://v8.1c.ru/8.3/xcf/enums" xmlns:xpr="http://v8.1c.ru/8.3/xcf/predef" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.20">
+	<InformationRegister uuid="dd172903-6690-476b-9384-4d790986ede4">
+		<InternalInfo>
+			<xr:GeneratedType name="InformationRegisterRecord.торо_ЗаявкиПоРемонтам" category="Record">
+				<xr:TypeId>7cf9b6ce-15f9-4371-afb0-fe01a7b12330</xr:TypeId>
+				<xr:ValueId>021d44d6-05dc-491d-ae5e-281e777c2f81</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="InformationRegisterManager.торо_ЗаявкиПоРемонтам" category="Manager">
+				<xr:TypeId>b9dec62c-72a9-4de6-97df-5b468b8fc9d6</xr:TypeId>
+				<xr:ValueId>8739aa69-b274-469c-890e-6551e1229303</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="InformationRegisterSelection.торо_ЗаявкиПоРемонтам" category="Selection">
+				<xr:TypeId>06fe5bd0-ab02-4429-83ec-564c98ef67fa</xr:TypeId>
+				<xr:ValueId>d472eef1-0269-49bd-96a1-8e7dfaa5395b</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="InformationRegisterList.торо_ЗаявкиПоРемонтам" category="List">
+				<xr:TypeId>e1ad4898-2e52-4652-beee-c70cdf8e9c97</xr:TypeId>
+				<xr:ValueId>3d5b8fed-4e49-406f-94e6-dfef86c61bf8</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="InformationRegisterRecordSet.торо_ЗаявкиПоРемонтам" category="RecordSet">
+				<xr:TypeId>59cf49ad-943b-4d61-8d7d-e60b9af5c2a7</xr:TypeId>
+				<xr:ValueId>7dc2dfb6-9ec4-4b0b-9fba-651011c1a7cc</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="InformationRegisterRecordKey.торо_ЗаявкиПоРемонтам" category="RecordKey">
+				<xr:TypeId>32b72185-c393-4d2f-be17-381267827024</xr:TypeId>
+				<xr:ValueId>2bcc46ac-054f-46e1-a4de-f8da4aeee549</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="InformationRegisterRecordManager.торо_ЗаявкиПоРемонтам" category="RecordManager">
+				<xr:TypeId>f2240020-7829-4c8b-b0d0-9d9d37382f3b</xr:TypeId>
+				<xr:ValueId>6dd6bec0-e073-4139-94a9-10de968a47c0</xr:ValueId>
+			</xr:GeneratedType>
+		</InternalInfo>
+		<Properties>
+			<ObjectBelonging>Adopted</ObjectBelonging>
+			<Name>торо_ЗаявкиПоРемонтам</Name>
+			<Comment/>
+			<ExtendedConfigurationObject>616f1a71-713a-46af-ab92-9b724b792312</ExtendedConfigurationObject>
+			<InformationRegisterPeriodicity>RecorderPosition</InformationRegisterPeriodicity>
+			<WriteMode>RecorderSubordinate</WriteMode>
+		</Properties>
+		<ChildObjects>
+			<Resource uuid="124303bb-42fb-47f7-aac0-d429f0f43946">
+				<InternalInfo/>
+				<Properties>
+					<ObjectBelonging>Adopted</ObjectBelonging>
+					<Name>Отменен</Name>
+					<Comment/>
+					<ExtendedConfigurationObject>f48cfa96-6bb8-4e7c-b826-72c7f5560198</ExtendedConfigurationObject>
+					<Type>
+						<v8:Type>xs:boolean</v8:Type>
+					</Type>
+				</Properties>
+			</Resource>
+			<Dimension uuid="16e8a5fd-936b-4472-b5ac-9b9d0869bf06">
+				<InternalInfo/>
+				<Properties>
+					<ObjectBelonging>Adopted</ObjectBelonging>
+					<Name>IDРемонта</Name>
+					<Comment/>
+					<ExtendedConfigurationObject>72d299ef-3cd2-41fe-b622-7ae95125196b</ExtendedConfigurationObject>
+					<Type>
+						<v8:Type>xs:string</v8:Type>
+						<v8:StringQualifiers>
+							<v8:Length>36</v8:Length>
+							<v8:AllowedLength>Variable</v8:AllowedLength>
+						</v8:StringQualifiers>
+					</Type>
+				</Properties>
+			</Dimension>
+			<Dimension uuid="dda6628b-7564-49e3-9582-8dfb63ed8262">
+				<InternalInfo/>
+				<Properties>
+					<ObjectBelonging>Adopted</ObjectBelonging>
+					<Name>ДокументЗаявка</Name>
+					<Comment/>
+					<ExtendedConfigurationObject>d96d4f09-de46-4723-8639-2d662a9e75e4</ExtendedConfigurationObject>
+					<Type>
+						<v8:Type>cfg:DocumentRef.торо_ЗаявкаНаРемонт</v8:Type>
+					</Type>
+				</Properties>
+			</Dimension>
+		</ChildObjects>
+	</InformationRegister>
+</MetaDataObject>

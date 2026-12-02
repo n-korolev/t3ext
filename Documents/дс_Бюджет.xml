@@ -1,0 +1,75 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<MetaDataObject xmlns="http://v8.1c.ru/8.3/MDClasses" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:cmi="http://v8.1c.ru/8.2/managed-application/cmi" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xen="http://v8.1c.ru/8.3/xcf/enums" xmlns:xpr="http://v8.1c.ru/8.3/xcf/predef" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.20">
+	<Document uuid="50b67346-7447-4531-949e-d2307bf0b4ca">
+		<InternalInfo>
+			<xr:GeneratedType name="DocumentObject.дс_Бюджет" category="Object">
+				<xr:TypeId>32733dee-1fd0-4ffd-8076-eec7724ed00f</xr:TypeId>
+				<xr:ValueId>2442fc9b-789f-41c7-bf86-ee04bc8ad046</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="DocumentRef.дс_Бюджет" category="Ref">
+				<xr:TypeId>3b9726c5-6f99-432c-a23b-d73e44be1996</xr:TypeId>
+				<xr:ValueId>faf565dd-38f0-4b31-99e4-138e687672bc</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="DocumentSelection.дс_Бюджет" category="Selection">
+				<xr:TypeId>54ebdb53-7a18-4e39-8393-ad9afc858712</xr:TypeId>
+				<xr:ValueId>5cd4adea-3e19-4c04-ad1e-525b23666db0</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="DocumentList.дс_Бюджет" category="List">
+				<xr:TypeId>92017d63-9fa9-4f79-a189-a7f041fbb4ce</xr:TypeId>
+				<xr:ValueId>c3a4d8d2-6c61-478c-b7a2-0badb4448b2f</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="DocumentManager.дс_Бюджет" category="Manager">
+				<xr:TypeId>303d3238-8e21-46b7-b134-fb5142889ec3</xr:TypeId>
+				<xr:ValueId>30bc2851-68a6-4cb1-aa25-3a5a79b10299</xr:ValueId>
+			</xr:GeneratedType>
+		</InternalInfo>
+		<Properties>
+			<ObjectBelonging>Adopted</ObjectBelonging>
+			<Name>дс_Бюджет</Name>
+			<Comment/>
+			<ExtendedConfigurationObject>c64652f3-aed1-4013-b791-e9538c871f4a</ExtendedConfigurationObject>
+			<RegisterRecords/>
+		</Properties>
+		<ChildObjects>
+			<Attribute uuid="923c60f3-7eee-4f68-afcd-a93ed6c6c356">
+				<InternalInfo/>
+				<Properties>
+					<ObjectBelonging>Adopted</ObjectBelonging>
+					<Name>ПланЗакупокУтвержден</Name>
+					<Comment/>
+					<ExtendedConfigurationObject>2125ce0c-d230-482e-9131-95b0ddc06594</ExtendedConfigurationObject>
+					<Type>
+						<v8:Type>xs:boolean</v8:Type>
+					</Type>
+				</Properties>
+			</Attribute>
+			<Attribute uuid="97f10329-6341-41b2-af71-dee843cdacc7">
+				<InternalInfo/>
+				<Properties>
+					<ObjectBelonging>Adopted</ObjectBelonging>
+					<Name>Организация</Name>
+					<Comment/>
+					<ExtendedConfigurationObject>f309ab33-5cc5-49f4-8cb9-1b374c4fec9e</ExtendedConfigurationObject>
+					<Type>
+						<v8:Type>cfg:CatalogRef.Организации</v8:Type>
+					</Type>
+				</Properties>
+			</Attribute>
+			<Attribute uuid="34c0da97-16ad-4cd5-8b35-4aef515bb8c1">
+				<InternalInfo/>
+				<Properties>
+					<ObjectBelonging>Adopted</ObjectBelonging>
+					<Name>БюджетныйПериод</Name>
+					<Comment/>
+					<ExtendedConfigurationObject>d0bcfd0a-d629-4e23-998c-4d8a0b49c71c</ExtendedConfigurationObject>
+					<Type>
+						<v8:Type>xs:dateTime</v8:Type>
+						<v8:DateQualifiers>
+							<v8:DateFractions>Date</v8:DateFractions>
+						</v8:DateQualifiers>
+					</Type>
+				</Properties>
+			</Attribute>
+		</ChildObjects>
+	</Document>
+</MetaDataObject>

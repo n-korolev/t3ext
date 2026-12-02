@@ -1,0 +1,158 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<MetaDataObject xmlns="http://v8.1c.ru/8.3/MDClasses" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:cmi="http://v8.1c.ru/8.2/managed-application/cmi" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xen="http://v8.1c.ru/8.3/xcf/enums" xmlns:xpr="http://v8.1c.ru/8.3/xcf/predef" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.20">
+	<Catalog uuid="bd18899b-3860-4556-8bb2-57b22e032cf3">
+		<InternalInfo>
+			<xr:GeneratedType name="CatalogObject.торо_ТехКарты" category="Object">
+				<xr:TypeId>dee10a12-55be-40a5-af21-4de4fa59cad8</xr:TypeId>
+				<xr:ValueId>7e8d619a-5899-4f09-9f0b-9b8c486e462a</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="CatalogRef.торо_ТехКарты" category="Ref">
+				<xr:TypeId>23da737d-0f14-4686-be5d-ca6e3214a842</xr:TypeId>
+				<xr:ValueId>6c61c254-7c01-4e51-b726-1f076d7c8d09</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="CatalogSelection.торо_ТехКарты" category="Selection">
+				<xr:TypeId>e002763d-9d88-460f-bbba-8fea2bc82a8d</xr:TypeId>
+				<xr:ValueId>a1f3cca4-62eb-4b68-bc47-4e43e9140a5d</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="CatalogList.торо_ТехКарты" category="List">
+				<xr:TypeId>c4fcc353-4cb4-4741-bdcc-6dde163c0488</xr:TypeId>
+				<xr:ValueId>32ad9a58-8703-4bca-9433-79c3033e82de</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="CatalogManager.торо_ТехКарты" category="Manager">
+				<xr:TypeId>324a1598-2910-4fc1-a008-8277008b9d9a</xr:TypeId>
+				<xr:ValueId>5ffad845-e890-4aab-97d8-9d383a3a69c5</xr:ValueId>
+			</xr:GeneratedType>
+		</InternalInfo>
+		<Properties>
+			<ObjectBelonging>Adopted</ObjectBelonging>
+			<Name>торо_ТехКарты</Name>
+			<Comment/>
+			<ExtendedConfigurationObject>0908c1dc-6b59-4e03-b7fb-a87c425483c2</ExtendedConfigurationObject>
+		</Properties>
+		<ChildObjects>
+			<Attribute uuid="df7420ec-25d1-4d21-ba1b-3728b69bb646">
+				<InternalInfo/>
+				<Properties>
+					<ObjectBelonging>Adopted</ObjectBelonging>
+					<Name>ВыполнениеРемонтаТребуетОстановаОборудования</Name>
+					<Comment/>
+					<ExtendedConfigurationObject>4e5692b4-385d-4c54-93d1-5b7b5219073a</ExtendedConfigurationObject>
+					<Type>
+						<v8:Type>xs:boolean</v8:Type>
+					</Type>
+				</Properties>
+			</Attribute>
+			<Attribute uuid="e56b79b7-bfe7-4e54-b893-69a658fa5e8c">
+				<InternalInfo/>
+				<Properties>
+					<ObjectBelonging>Adopted</ObjectBelonging>
+					<Name>СодержитОпасныеОперации</Name>
+					<Comment/>
+					<ExtendedConfigurationObject>fa777f7b-bcd4-4c1f-b848-3cc69ddac22f</ExtendedConfigurationObject>
+					<Type>
+						<v8:Type>xs:boolean</v8:Type>
+					</Type>
+				</Properties>
+			</Attribute>
+			<Attribute uuid="4b830591-ae01-4877-b1ae-aed2252e4d72">
+				<InternalInfo/>
+				<Properties>
+					<ObjectBelonging>Adopted</ObjectBelonging>
+					<Name>СодержитРаботыПовышеннойОпасности</Name>
+					<Comment/>
+					<ExtendedConfigurationObject>3a12a62e-6db7-4ba9-b47f-17c498221301</ExtendedConfigurationObject>
+					<Type>
+						<v8:Type>xs:boolean</v8:Type>
+					</Type>
+				</Properties>
+			</Attribute>
+			<Attribute uuid="0d662551-2b97-449a-8c4b-6851b80abee7">
+				<InternalInfo/>
+				<Properties>
+					<ObjectBelonging>Adopted</ObjectBelonging>
+					<Name>НормаВремениТекст</Name>
+					<Comment/>
+					<ExtendedConfigurationObject>fd7e9e69-6b34-4877-89b0-8fbd6e0f1c9a</ExtendedConfigurationObject>
+					<Type>
+						<v8:Type>xs:string</v8:Type>
+						<v8:StringQualifiers>
+							<v8:Length>20</v8:Length>
+							<v8:AllowedLength>Variable</v8:AllowedLength>
+						</v8:StringQualifiers>
+					</Type>
+				</Properties>
+			</Attribute>
+			<Attribute uuid="8804a47a-a196-46c8-9d4f-e814205009f2">
+				<InternalInfo/>
+				<Properties>
+					<ObjectBelonging>Adopted</ObjectBelonging>
+					<Name>Комментарий</Name>
+					<Comment/>
+					<ExtendedConfigurationObject>5841fd97-03a4-423d-8ac6-09d6981b8aa1</ExtendedConfigurationObject>
+					<Type>
+						<v8:Type>xs:string</v8:Type>
+						<v8:StringQualifiers>
+							<v8:Length>0</v8:Length>
+							<v8:AllowedLength>Variable</v8:AllowedLength>
+						</v8:StringQualifiers>
+					</Type>
+				</Properties>
+			</Attribute>
+			<Attribute uuid="2ad31c89-8a72-4364-be2d-bbd76c0212da">
+				<InternalInfo/>
+				<Properties>
+					<ObjectBelonging>Adopted</ObjectBelonging>
+					<Name>ВремяПростояТекст</Name>
+					<Comment/>
+					<ExtendedConfigurationObject>e9f43117-0499-4966-b2a1-d54153cf8926</ExtendedConfigurationObject>
+					<Type>
+						<v8:Type>xs:string</v8:Type>
+						<v8:StringQualifiers>
+							<v8:Length>20</v8:Length>
+							<v8:AllowedLength>Variable</v8:AllowedLength>
+						</v8:StringQualifiers>
+					</Type>
+				</Properties>
+			</Attribute>
+			<Attribute uuid="f5801e41-b54c-4b6e-8dff-9b770e03a605">
+				<InternalInfo/>
+				<Properties>
+					<ObjectBelonging>Adopted</ObjectBelonging>
+					<Name>ДатаПринятия</Name>
+					<Comment/>
+					<ExtendedConfigurationObject>2a555792-3bff-42fe-b1ff-b45ae6868954</ExtendedConfigurationObject>
+					<Type>
+						<v8:Type>xs:dateTime</v8:Type>
+						<v8:DateQualifiers>
+							<v8:DateFractions>Date</v8:DateFractions>
+						</v8:DateQualifiers>
+					</Type>
+				</Properties>
+			</Attribute>
+			<Attribute uuid="b3602d9d-95c8-4097-b9e0-9c04ff8f8ba4">
+				<InternalInfo/>
+				<Properties>
+					<ObjectBelonging>Adopted</ObjectBelonging>
+					<Name>ВидПростоя</Name>
+					<Comment/>
+					<ExtendedConfigurationObject>e9d9f64d-8ca4-422e-8c9a-f955af0e2c9a</ExtendedConfigurationObject>
+					<Type>
+						<v8:Type>cfg:CatalogRef.торо_ВидыЭксплуатации</v8:Type>
+					</Type>
+				</Properties>
+			</Attribute>
+			<Attribute uuid="4141e2d1-803e-45ad-9b38-ed68d1a26517">
+				<InternalInfo/>
+				<Properties>
+					<ObjectBelonging>Adopted</ObjectBelonging>
+					<Name>СпособСогласования</Name>
+					<Comment/>
+					<ExtendedConfigurationObject>5f27709b-78f4-4fdb-9ec9-757a8a60db89</ExtendedConfigurationObject>
+					<Type>
+						<v8:Type>cfg:CatalogRef.торо_СпособыСогласования</v8:Type>
+					</Type>
+				</Properties>
+			</Attribute>
+		</ChildObjects>
+	</Catalog>
+</MetaDataObject>

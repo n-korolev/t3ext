@@ -1,0 +1,36 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<MetaDataObject xmlns="http://v8.1c.ru/8.3/MDClasses" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:cmi="http://v8.1c.ru/8.2/managed-application/cmi" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xen="http://v8.1c.ru/8.3/xcf/enums" xmlns:xpr="http://v8.1c.ru/8.3/xcf/predef" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.20">
+	<Catalog uuid="95b4c5b7-31b1-4046-b6ee-c9fcb1a8397e">
+		<InternalInfo>
+			<xr:GeneratedType name="CatalogObject.торо_КатегорииВероятности" category="Object">
+				<xr:TypeId>9c02af0c-cb2e-4774-bb30-940ab0a63daa</xr:TypeId>
+				<xr:ValueId>b28ee549-3a1a-4b6c-8c8d-0cf6be98acb6</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="CatalogRef.торо_КатегорииВероятности" category="Ref">
+				<xr:TypeId>03c84d15-5c28-4d54-b727-07662ccbc384</xr:TypeId>
+				<xr:ValueId>25aef911-9f2f-4b93-b354-2cd5201f78b4</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="CatalogSelection.торо_КатегорииВероятности" category="Selection">
+				<xr:TypeId>d4529339-7df9-4831-b59e-1f42c63f24e7</xr:TypeId>
+				<xr:ValueId>9dde50a7-58ce-4aa7-a2b5-af1f79393507</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="CatalogList.торо_КатегорииВероятности" category="List">
+				<xr:TypeId>97c0d7eb-585c-4d4a-aa4d-876f2ca0b34c</xr:TypeId>
+				<xr:ValueId>bf78a8dd-5abd-47d5-8ae1-75988344faf8</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="CatalogManager.торо_КатегорииВероятности" category="Manager">
+				<xr:TypeId>19bc573b-afc2-4cd1-87e9-b76e2df005c2</xr:TypeId>
+				<xr:ValueId>040ba138-dd1b-41d4-bfd8-b91bb170cb55</xr:ValueId>
+			</xr:GeneratedType>
+		</InternalInfo>
+		<Properties>
+			<ObjectBelonging>Adopted</ObjectBelonging>
+			<Name>торо_КатегорииВероятности</Name>
+			<Comment/>
+			<ExtendedConfigurationObject>da4058d7-74dc-44c0-9f5e-3000543cc809</ExtendedConfigurationObject>
+		</Properties>
+		<ChildObjects>
+			<Form>ФормаСписка</Form>
+		</ChildObjects>
+	</Catalog>
+</MetaDataObject>

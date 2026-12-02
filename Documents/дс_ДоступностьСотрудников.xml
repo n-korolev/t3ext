@@ -1,0 +1,35 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<MetaDataObject xmlns="http://v8.1c.ru/8.3/MDClasses" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:cmi="http://v8.1c.ru/8.2/managed-application/cmi" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xen="http://v8.1c.ru/8.3/xcf/enums" xmlns:xpr="http://v8.1c.ru/8.3/xcf/predef" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.20">
+	<Document uuid="7c492a52-da56-47b6-9bd0-df1beccd5912">
+		<InternalInfo>
+			<xr:GeneratedType name="DocumentObject.дс_ДоступностьСотрудников" category="Object">
+				<xr:TypeId>b0e251b7-53b1-4f1d-aa23-a8bc5fb98ecf</xr:TypeId>
+				<xr:ValueId>3a394d91-2fce-4877-aba5-94f52e88f9da</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="DocumentRef.дс_ДоступностьСотрудников" category="Ref">
+				<xr:TypeId>608694ff-64ec-4d7c-a3f9-d171e974c307</xr:TypeId>
+				<xr:ValueId>90149640-f3d4-447c-a205-20b640d25e65</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="DocumentSelection.дс_ДоступностьСотрудников" category="Selection">
+				<xr:TypeId>3382155c-19ca-4887-a3de-517fdbc40d37</xr:TypeId>
+				<xr:ValueId>34c010d2-b1cf-4fc0-aece-fdf35b651d4c</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="DocumentList.дс_ДоступностьСотрудников" category="List">
+				<xr:TypeId>a9562f52-c9bb-4b88-bc3d-3313873b4498</xr:TypeId>
+				<xr:ValueId>0a15bf1d-cc8b-4165-b170-423ccbe8c59e</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="DocumentManager.дс_ДоступностьСотрудников" category="Manager">
+				<xr:TypeId>b1f7638c-8ea9-42f2-9dca-d3c13be83225</xr:TypeId>
+				<xr:ValueId>cb46161c-9645-4d13-8a1b-c383b1cd387c</xr:ValueId>
+			</xr:GeneratedType>
+		</InternalInfo>
+		<Properties>
+			<ObjectBelonging>Adopted</ObjectBelonging>
+			<Name>дс_ДоступностьСотрудников</Name>
+			<Comment/>
+			<ExtendedConfigurationObject>e0fde412-44f0-47b2-8293-e51d9aab7817</ExtendedConfigurationObject>
+			<RegisterRecords/>
+		</Properties>
+		<ChildObjects/>
+	</Document>
+</MetaDataObject>

@@ -1,0 +1,69 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<MetaDataObject xmlns="http://v8.1c.ru/8.3/MDClasses" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:cmi="http://v8.1c.ru/8.2/managed-application/cmi" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xen="http://v8.1c.ru/8.3/xcf/enums" xmlns:xpr="http://v8.1c.ru/8.3/xcf/predef" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.20">
+	<InformationRegister uuid="81e4e99b-e8b4-45f5-a394-27dd892e282f">
+		<InternalInfo>
+			<xr:GeneratedType name="InformationRegisterRecord.торо_СтатусыДокументов" category="Record">
+				<xr:TypeId>47af71df-e885-485c-86e9-10a5ad7e6369</xr:TypeId>
+				<xr:ValueId>d7fd0f6e-198b-4540-a831-6535c571a6a5</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="InformationRegisterManager.торо_СтатусыДокументов" category="Manager">
+				<xr:TypeId>5cda5a01-6d8f-463e-9638-e4998e59d57b</xr:TypeId>
+				<xr:ValueId>6af7ee5b-df4c-41e8-81c8-4cb3c3eda857</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="InformationRegisterSelection.торо_СтатусыДокументов" category="Selection">
+				<xr:TypeId>a296e8be-cf8d-4805-b175-6306f5d3ad76</xr:TypeId>
+				<xr:ValueId>9e3843a2-c31e-4902-b8bd-e67158702527</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="InformationRegisterList.торо_СтатусыДокументов" category="List">
+				<xr:TypeId>e8728ece-e16f-419a-a0d2-02c18aa6589a</xr:TypeId>
+				<xr:ValueId>67a274e0-7b34-4266-8866-7e17ec744759</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="InformationRegisterRecordSet.торо_СтатусыДокументов" category="RecordSet">
+				<xr:TypeId>99c20941-f03f-495a-b2a4-60a5c01f656f</xr:TypeId>
+				<xr:ValueId>0dd9f1d9-21d0-4f28-bb06-b4d68ac2d071</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="InformationRegisterRecordKey.торо_СтатусыДокументов" category="RecordKey">
+				<xr:TypeId>df4a9d77-9d95-4d57-ae9f-045867a7aede</xr:TypeId>
+				<xr:ValueId>b1ee47dc-b223-48a5-b979-8d04c68f27cc</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="InformationRegisterRecordManager.торо_СтатусыДокументов" category="RecordManager">
+				<xr:TypeId>19635cad-3f8d-411d-907e-2cab50069082</xr:TypeId>
+				<xr:ValueId>f1f8bc97-4a4d-4992-ab85-5ff0ce40f162</xr:ValueId>
+			</xr:GeneratedType>
+		</InternalInfo>
+		<Properties>
+			<ObjectBelonging>Adopted</ObjectBelonging>
+			<Name>торо_СтатусыДокументов</Name>
+			<Comment/>
+			<ExtendedConfigurationObject>eaf8d15c-3851-43bd-9623-96311c38a810</ExtendedConfigurationObject>
+			<InformationRegisterPeriodicity>Second</InformationRegisterPeriodicity>
+			<WriteMode>Independent</WriteMode>
+		</Properties>
+		<ChildObjects>
+			<Resource uuid="d7aa9b73-6f3d-46bb-a1bc-182b9e2a4d2e">
+				<InternalInfo/>
+				<Properties>
+					<ObjectBelonging>Adopted</ObjectBelonging>
+					<Name>Статус</Name>
+					<Comment/>
+					<ExtendedConfigurationObject>6536ff75-8624-4a74-ba97-3befdbfc5d60</ExtendedConfigurationObject>
+					<Type>
+						<v8:Type>cfg:EnumRef.торо_СтатусыДокументов</v8:Type>
+					</Type>
+				</Properties>
+			</Resource>
+			<Dimension uuid="7ad3f76f-7ab4-4cb0-bce0-5b624412d62a">
+				<InternalInfo/>
+				<Properties>
+					<ObjectBelonging>Adopted</ObjectBelonging>
+					<Name>ИзменяемыйДокумент</Name>
+					<Comment/>
+					<ExtendedConfigurationObject>593f6585-abe8-42d1-90a7-9dec402e25f1</ExtendedConfigurationObject>
+					<Type>
+						<v8:TypeSet>cfg:AnyIBRef</v8:TypeSet>
+					</Type>
+				</Properties>
+			</Dimension>
+		</ChildObjects>
+	</InformationRegister>
+</MetaDataObject>

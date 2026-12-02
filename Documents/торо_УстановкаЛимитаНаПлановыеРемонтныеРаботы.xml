@@ -1,0 +1,230 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<MetaDataObject xmlns="http://v8.1c.ru/8.3/MDClasses" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:cmi="http://v8.1c.ru/8.2/managed-application/cmi" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xen="http://v8.1c.ru/8.3/xcf/enums" xmlns:xpr="http://v8.1c.ru/8.3/xcf/predef" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.20">
+	<Document uuid="78626845-3998-44af-869a-2ec7a189d1b5">
+		<InternalInfo>
+			<xr:GeneratedType name="DocumentObject.торо_УстановкаЛимитаНаПлановыеРемонтныеРаботы" category="Object">
+				<xr:TypeId>51d4976a-4170-4b54-82b8-dc5b7999b6cb</xr:TypeId>
+				<xr:ValueId>54ab87f9-2e11-4ba2-bd50-5704d3d9173f</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="DocumentRef.торо_УстановкаЛимитаНаПлановыеРемонтныеРаботы" category="Ref">
+				<xr:TypeId>a40644e4-1551-41a9-9b3f-44d1884c5447</xr:TypeId>
+				<xr:ValueId>5edd2d42-9312-406e-8ad8-c9836a3c9487</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="DocumentSelection.торо_УстановкаЛимитаНаПлановыеРемонтныеРаботы" category="Selection">
+				<xr:TypeId>ecc45fd0-a3e4-46d9-9f2a-9d5116da3f6f</xr:TypeId>
+				<xr:ValueId>d6892825-0e6a-4dec-a421-e958174441cf</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="DocumentList.торо_УстановкаЛимитаНаПлановыеРемонтныеРаботы" category="List">
+				<xr:TypeId>58dc1678-bc1f-40ae-a69d-951f26787673</xr:TypeId>
+				<xr:ValueId>f9f58ab3-0224-4cc7-a0a8-12ce56d71f6f</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="DocumentManager.торо_УстановкаЛимитаНаПлановыеРемонтныеРаботы" category="Manager">
+				<xr:TypeId>984ba2f1-5b04-427a-ae32-121da9bad363</xr:TypeId>
+				<xr:ValueId>2b834293-ad26-4ef1-9bd8-d0eabda0003e</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:PropertyState>
+				<xr:Property>ObjectModule</xr:Property>
+				<xr:State>Extended</xr:State>
+			</xr:PropertyState>
+			<xr:PropertyState>
+				<xr:Property>ManagerModule</xr:Property>
+				<xr:State>Extended</xr:State>
+			</xr:PropertyState>
+		</InternalInfo>
+		<Properties>
+			<ObjectBelonging>Adopted</ObjectBelonging>
+			<Name>торо_УстановкаЛимитаНаПлановыеРемонтныеРаботы</Name>
+			<Synonym>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Установка лимитов</v8:content>
+				</v8:item>
+			</Synonym>
+			<Comment/>
+			<ExtendedConfigurationObject>ed0c1d18-8269-4113-b539-2c9272e80a4b</ExtendedConfigurationObject>
+			<DefaultObjectForm>Document.торо_УстановкаЛимитаНаПлановыеРемонтныеРаботы.Form.дс_ФормаДокумента</DefaultObjectForm>
+			<RegisterRecords/>
+		</Properties>
+		<ChildObjects>
+			<Attribute uuid="a3db4070-08f7-44a0-ad73-60cad049a311">
+				<InternalInfo/>
+				<Properties>
+					<ObjectBelonging>Adopted</ObjectBelonging>
+					<Name>Валюта</Name>
+					<Comment/>
+					<ExtendedConfigurationObject>e46c87d6-2661-4167-a0bb-ae3244670618</ExtendedConfigurationObject>
+					<Type>
+						<v8:Type>cfg:CatalogRef.Валюты</v8:Type>
+					</Type>
+				</Properties>
+			</Attribute>
+			<Attribute uuid="ce998f61-8f2a-43ca-8c1a-f02b0f5accb2">
+				<InternalInfo/>
+				<Properties>
+					<ObjectBelonging>Adopted</ObjectBelonging>
+					<Name>ГодУтверждения</Name>
+					<Comment/>
+					<ExtendedConfigurationObject>dfe74212-6110-42fe-83eb-b24d7cd49c97</ExtendedConfigurationObject>
+					<Type>
+						<v8:Type>xs:dateTime</v8:Type>
+						<v8:DateQualifiers>
+							<v8:DateFractions>Date</v8:DateFractions>
+						</v8:DateQualifiers>
+					</Type>
+				</Properties>
+			</Attribute>
+			<Attribute uuid="d7f159f1-9efc-46e5-85fd-000065e9279a">
+				<InternalInfo/>
+				<Properties>
+					<ObjectBelonging>Adopted</ObjectBelonging>
+					<Name>дс_КорректируемыйБюджет</Name>
+					<Comment/>
+					<ExtendedConfigurationObject>27a7ea8d-91f3-45f0-8c9b-0fdc20818ed8</ExtendedConfigurationObject>
+					<Type>
+						<v8:Type>cfg:DocumentRef.торо_УстановкаЛимитаНаПлановыеРемонтныеРаботы</v8:Type>
+					</Type>
+				</Properties>
+			</Attribute>
+			<Attribute uuid="e1de5031-e760-4d6b-b061-31ca738541e0">
+				<InternalInfo/>
+				<Properties>
+					<ObjectBelonging>Adopted</ObjectBelonging>
+					<Name>дс_ЭтоКорректировка</Name>
+					<Comment/>
+					<ExtendedConfigurationObject>546f9829-3d0d-49bb-9fed-48e4159aaa75</ExtendedConfigurationObject>
+					<Type>
+						<v8:Type>xs:boolean</v8:Type>
+					</Type>
+				</Properties>
+			</Attribute>
+			<Attribute uuid="93937154-0f5f-4985-a550-5bac9f4adf48">
+				<InternalInfo/>
+				<Properties>
+					<ObjectBelonging>Adopted</ObjectBelonging>
+					<Name>дс_ДокументОснование</Name>
+					<Comment/>
+					<ExtendedConfigurationObject>dab416c9-0042-4134-9027-b6b8f1ed39a9</ExtendedConfigurationObject>
+					<Type>
+						<v8:Type>cfg:DocumentRef.торо_УстановкаЛимитаНаПлановыеРемонтныеРаботы</v8:Type>
+					</Type>
+				</Properties>
+			</Attribute>
+			<Attribute uuid="5114ec75-972c-4c26-b7e0-9ddcb9d6c55d">
+				<InternalInfo/>
+				<Properties>
+					<ObjectBelonging>Adopted</ObjectBelonging>
+					<Name>Подразделение</Name>
+					<Comment/>
+					<ExtendedConfigurationObject>f665f897-b19e-41ec-98d3-f19e27884c2e</ExtendedConfigurationObject>
+					<Type>
+						<v8:Type>cfg:CatalogRef.СтруктураПредприятия</v8:Type>
+					</Type>
+				</Properties>
+			</Attribute>
+			<Form>дс_ФормаДокумента</Form>
+			<TabularSection uuid="fa330fdc-4b45-418a-b0da-589111b6db57">
+				<InternalInfo>
+					<xr:GeneratedType name="DocumentTabularSection.торо_УстановкаЛимитаНаПлановыеРемонтныеРаботы.НаправленияОбъектовРемонтныхРабот" category="TabularSection">
+						<xr:TypeId>cc2481b6-3381-40b9-b257-bc3190bbb206</xr:TypeId>
+						<xr:ValueId>0ce0403a-943f-41a8-97ee-d2859b6dfc69</xr:ValueId>
+					</xr:GeneratedType>
+					<xr:GeneratedType name="DocumentTabularSectionRow.торо_УстановкаЛимитаНаПлановыеРемонтныеРаботы.НаправленияОбъектовРемонтныхРабот" category="TabularSectionRow">
+						<xr:TypeId>9cc255ad-4359-4d5f-bd4d-5dab98f8c4e1</xr:TypeId>
+						<xr:ValueId>cb412041-91eb-4797-b4dd-83e01a395b14</xr:ValueId>
+					</xr:GeneratedType>
+				</InternalInfo>
+				<Properties>
+					<ObjectBelonging>Adopted</ObjectBelonging>
+					<Name>НаправленияОбъектовРемонтныхРабот</Name>
+					<Comment/>
+					<ExtendedConfigurationObject>62bf138d-eb50-447a-999d-2e432f33e8f6</ExtendedConfigurationObject>
+				</Properties>
+				<ChildObjects>
+					<Attribute uuid="b5292fe4-0b40-4f33-8dff-acb8659fa65a">
+						<InternalInfo/>
+						<Properties>
+							<ObjectBelonging>Adopted</ObjectBelonging>
+							<Name>дс_Категория</Name>
+							<Comment/>
+							<ExtendedConfigurationObject>b6b91d2a-941a-47b5-85bb-6f6000c29e5d</ExtendedConfigurationObject>
+							<Type>
+								<v8:Type>cfg:CatalogRef.дс_КатегорииЗатрат</v8:Type>
+							</Type>
+						</Properties>
+					</Attribute>
+					<Attribute uuid="08b4adff-6b18-4016-b143-25f0ac8dc419">
+						<InternalInfo/>
+						<Properties>
+							<ObjectBelonging>Adopted</ObjectBelonging>
+							<Name>Организация</Name>
+							<Comment/>
+							<ExtendedConfigurationObject>d9c9a89c-c2a2-457d-9af2-a21fc8b3f3b7</ExtendedConfigurationObject>
+							<Type>
+								<v8:Type>cfg:CatalogRef.Организации</v8:Type>
+							</Type>
+						</Properties>
+					</Attribute>
+					<Attribute uuid="ef620c65-3436-49b6-9fb9-bcc529d64a26">
+						<InternalInfo/>
+						<Properties>
+							<ObjectBelonging>Adopted</ObjectBelonging>
+							<Name>Период</Name>
+							<Comment/>
+							<ExtendedConfigurationObject>719ec242-c77a-41bb-b0f1-71e72e02afef</ExtendedConfigurationObject>
+							<Type>
+								<v8:Type>xs:dateTime</v8:Type>
+								<v8:DateQualifiers>
+									<v8:DateFractions>Date</v8:DateFractions>
+								</v8:DateQualifiers>
+							</Type>
+						</Properties>
+					</Attribute>
+					<Attribute uuid="33caaa92-47be-4cc9-921f-26be13992b44">
+						<InternalInfo/>
+						<Properties>
+							<ObjectBelonging>Adopted</ObjectBelonging>
+							<Name>Лимит</Name>
+							<Comment/>
+							<ExtendedConfigurationObject>ae56e37f-7359-4821-9de2-d96afc6b79e7</ExtendedConfigurationObject>
+						</Properties>
+					</Attribute>
+					<Attribute uuid="33191f1d-43d8-4fe2-b512-007b65ec4617">
+						<InternalInfo/>
+						<Properties>
+							<ObjectBelonging>Adopted</ObjectBelonging>
+							<Name>Направление</Name>
+							<Comment/>
+							<ExtendedConfigurationObject>4ee2a53f-0cbc-47a6-a190-ef5f9846b695</ExtendedConfigurationObject>
+						</Properties>
+					</Attribute>
+					<Attribute uuid="5bf0fcc4-3efc-4a60-bb32-bd4d8aae4090">
+						<InternalInfo/>
+						<Properties>
+							<ObjectBelonging>Adopted</ObjectBelonging>
+							<Name>СпособВыполнения</Name>
+							<Comment/>
+							<ExtendedConfigurationObject>25d19ec0-06df-4fc1-ad54-eeaed407def2</ExtendedConfigurationObject>
+						</Properties>
+					</Attribute>
+					<Attribute uuid="288be29e-5ba6-422b-af96-b8de17068161">
+						<InternalInfo/>
+						<Properties>
+							<ObjectBelonging>Adopted</ObjectBelonging>
+							<Name>дс_ЛимитКорректируемый</Name>
+							<Comment/>
+							<ExtendedConfigurationObject>099ab2b2-4ab0-4781-a014-257e271ffb26</ExtendedConfigurationObject>
+							<Type>
+								<v8:Type>xs:decimal</v8:Type>
+								<v8:NumberQualifiers>
+									<v8:Digits>15</v8:Digits>
+									<v8:FractionDigits>2</v8:FractionDigits>
+									<v8:AllowedSign>Any</v8:AllowedSign>
+								</v8:NumberQualifiers>
+							</Type>
+						</Properties>
+					</Attribute>
+				</ChildObjects>
+			</TabularSection>
+		</ChildObjects>
+	</Document>
+</MetaDataObject>

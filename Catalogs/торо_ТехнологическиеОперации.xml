@@ -1,0 +1,47 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<MetaDataObject xmlns="http://v8.1c.ru/8.3/MDClasses" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:cmi="http://v8.1c.ru/8.2/managed-application/cmi" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xen="http://v8.1c.ru/8.3/xcf/enums" xmlns:xpr="http://v8.1c.ru/8.3/xcf/predef" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.20">
+	<Catalog uuid="dc3ae769-3389-41ad-839d-8a33a6583568">
+		<InternalInfo>
+			<xr:GeneratedType name="CatalogObject.торо_ТехнологическиеОперации" category="Object">
+				<xr:TypeId>3d7eadb7-b8ec-41d0-8c89-68541cf246c8</xr:TypeId>
+				<xr:ValueId>b4e436b8-24c5-4825-946e-5efe93f8744c</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="CatalogRef.торо_ТехнологическиеОперации" category="Ref">
+				<xr:TypeId>0f5e9974-5f76-47b8-820a-006c17d87789</xr:TypeId>
+				<xr:ValueId>c0f38dd6-9411-48f0-902c-80047fcf6d2b</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="CatalogSelection.торо_ТехнологическиеОперации" category="Selection">
+				<xr:TypeId>402ffd4a-0b12-46f5-a2b4-bd3fa40fd76e</xr:TypeId>
+				<xr:ValueId>2bc4e221-827e-4883-b8af-bfe6343b1deb</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="CatalogList.торо_ТехнологическиеОперации" category="List">
+				<xr:TypeId>0657c4b0-214d-42ea-99a0-7d5c71c5fc30</xr:TypeId>
+				<xr:ValueId>687929ac-fd1f-4a90-bd45-e25a33d8e620</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="CatalogManager.торо_ТехнологическиеОперации" category="Manager">
+				<xr:TypeId>1e9cebef-c175-42e6-92f3-20a4b39434b5</xr:TypeId>
+				<xr:ValueId>7af38939-f87d-48db-b421-8a6fd44ade2c</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:PropertyState>
+				<xr:Property>ObjectModule</xr:Property>
+				<xr:State>Extended</xr:State>
+			</xr:PropertyState>
+		</InternalInfo>
+		<Properties>
+			<ObjectBelonging>Adopted</ObjectBelonging>
+			<Name>торо_ТехнологическиеОперации</Name>
+			<Comment/>
+			<ExtendedConfigurationObject>32d0ce7a-2f3a-4670-823b-1e333a84a43a</ExtendedConfigurationObject>
+			<DefaultFolderForm/>
+			<DefaultFolderChoiceForm/>
+			<AuxiliaryFolderForm/>
+			<AuxiliaryFolderChoiceForm/>
+		</Properties>
+		<ChildObjects>
+			<Form>ФормаЭлемента</Form>
+			<Form>ФормаВыбора</Form>
+			<Form>ФормаГруппы</Form>
+			<Form>ФормаСписка</Form>
+		</ChildObjects>
+	</Catalog>
+</MetaDataObject>

@@ -1,0 +1,136 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<MetaDataObject xmlns="http://v8.1c.ru/8.3/MDClasses" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:cmi="http://v8.1c.ru/8.2/managed-application/cmi" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xen="http://v8.1c.ru/8.3/xcf/enums" xmlns:xpr="http://v8.1c.ru/8.3/xcf/predef" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.20">
+	<Document uuid="1d9d616c-c837-4005-bc74-ea57cb796b43">
+		<InternalInfo>
+			<xr:GeneratedType name="DocumentObject.торо_СостоянияОбъектовРемонта" category="Object">
+				<xr:TypeId>c0862077-8725-4bc0-a539-416477921244</xr:TypeId>
+				<xr:ValueId>b8f095b2-192d-4d21-bedd-57b4ef98f104</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="DocumentRef.торо_СостоянияОбъектовРемонта" category="Ref">
+				<xr:TypeId>65b01552-f1b0-48dd-942d-50807f82763d</xr:TypeId>
+				<xr:ValueId>c822997b-0003-419b-bd24-1ea2e0322a99</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="DocumentSelection.торо_СостоянияОбъектовРемонта" category="Selection">
+				<xr:TypeId>45bbf27b-5ea0-481e-9eb4-60b7f309e0e4</xr:TypeId>
+				<xr:ValueId>1c2c52dc-e2c8-4ce5-8467-90f26e2468cb</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="DocumentList.торо_СостоянияОбъектовРемонта" category="List">
+				<xr:TypeId>c38c9cb3-816b-4489-84c3-ba8aaec03c33</xr:TypeId>
+				<xr:ValueId>a724388e-48a1-4a15-8d4f-da36edb53a00</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="DocumentManager.торо_СостоянияОбъектовРемонта" category="Manager">
+				<xr:TypeId>cf179b8d-ae13-4253-9544-b37e44eb0065</xr:TypeId>
+				<xr:ValueId>7e7435b1-05df-4149-a2c4-bec5e41e362d</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:PropertyState>
+				<xr:Property>ObjectModule</xr:Property>
+				<xr:State>Extended</xr:State>
+			</xr:PropertyState>
+		</InternalInfo>
+		<Properties>
+			<ObjectBelonging>Adopted</ObjectBelonging>
+			<Name>торо_СостоянияОбъектовРемонта</Name>
+			<Comment/>
+			<ExtendedConfigurationObject>23cdc2e0-c8fb-411b-a976-ed6952618937</ExtendedConfigurationObject>
+			<RegisterRecords/>
+		</Properties>
+		<ChildObjects>
+			<Attribute uuid="be8b65d4-705f-4078-8cc0-7c2ae1b30053">
+				<InternalInfo/>
+				<Properties>
+					<ObjectBelonging>Adopted</ObjectBelonging>
+					<Name>ДокументОснование</Name>
+					<Comment/>
+					<ExtendedConfigurationObject>4693a1bb-c13e-4725-adf5-446e6c337ce4</ExtendedConfigurationObject>
+					<Type>
+						<v8:TypeSet>cfg:AnyIBRef</v8:TypeSet>
+					</Type>
+				</Properties>
+			</Attribute>
+			<Attribute uuid="d57abf97-0c81-44a6-a26b-7122ae4f455b">
+				<InternalInfo/>
+				<Properties>
+					<ObjectBelonging>Adopted</ObjectBelonging>
+					<Name>Организация</Name>
+					<Comment/>
+					<ExtendedConfigurationObject>ec044675-cc96-4e20-9b26-29f54102fa82</ExtendedConfigurationObject>
+					<Type>
+						<v8:Type>cfg:CatalogRef.Организации</v8:Type>
+					</Type>
+				</Properties>
+			</Attribute>
+			<Attribute uuid="201e6b03-86e0-49b2-b835-afad461d4e3f">
+				<InternalInfo/>
+				<Properties>
+					<ObjectBelonging>Adopted</ObjectBelonging>
+					<Name>Подразделение</Name>
+					<Comment/>
+					<ExtendedConfigurationObject>12a95672-b4d6-4b0f-b7ab-2f7b684a7de3</ExtendedConfigurationObject>
+					<Type>
+						<v8:Type>cfg:CatalogRef.СтруктураПредприятия</v8:Type>
+					</Type>
+				</Properties>
+			</Attribute>
+			<Form>ФормаДокумента</Form>
+			<TabularSection uuid="140d956f-4d9c-4967-be8b-e6c9a260e656">
+				<InternalInfo>
+					<xr:GeneratedType name="DocumentTabularSection.торо_СостоянияОбъектовРемонта.ОбъектыРемонта" category="TabularSection">
+						<xr:TypeId>88b277a1-7b0e-424a-a48c-0b40ae54c892</xr:TypeId>
+						<xr:ValueId>442f7648-7415-4924-84d6-b4ae1bfa0557</xr:ValueId>
+					</xr:GeneratedType>
+					<xr:GeneratedType name="DocumentTabularSectionRow.торо_СостоянияОбъектовРемонта.ОбъектыРемонта" category="TabularSectionRow">
+						<xr:TypeId>3899685b-3421-4806-812e-66b0fba9714e</xr:TypeId>
+						<xr:ValueId>f7c242bf-70dc-4425-8857-9429ae0a53f4</xr:ValueId>
+					</xr:GeneratedType>
+				</InternalInfo>
+				<Properties>
+					<ObjectBelonging>Adopted</ObjectBelonging>
+					<Name>ОбъектыРемонта</Name>
+					<Comment/>
+					<ExtendedConfigurationObject>f68ead0e-ff44-4a11-ba24-e2f89589947b</ExtendedConfigurationObject>
+				</Properties>
+				<ChildObjects>
+					<Attribute uuid="a86b491c-5bdf-4bac-b8df-723568744e9d">
+						<InternalInfo/>
+						<Properties>
+							<ObjectBelonging>Adopted</ObjectBelonging>
+							<Name>дс_ТипПростоя</Name>
+							<Comment/>
+							<ExtendedConfigurationObject>1e98bf6d-eea2-4760-901d-c4f0108f87cd</ExtendedConfigurationObject>
+							<Type>
+								<v8:Type>cfg:EnumRef.дс_ТипыПростоев</v8:Type>
+							</Type>
+						</Properties>
+					</Attribute>
+					<Attribute uuid="358f4777-9306-45cb-a1b2-ec8d7e76d530">
+						<InternalInfo/>
+						<Properties>
+							<ObjectBelonging>Adopted</ObjectBelonging>
+							<Name>ОбъектРемонта</Name>
+							<Comment/>
+							<ExtendedConfigurationObject>b0a046fa-7923-45ae-9d62-047c2d574fca</ExtendedConfigurationObject>
+							<Type>
+								<v8:Type>cfg:CatalogRef.торо_ОбъектыРемонта</v8:Type>
+							</Type>
+						</Properties>
+					</Attribute>
+					<Attribute uuid="5041fe32-9121-4200-ac1f-d81b216a973e">
+						<InternalInfo/>
+						<Properties>
+							<ObjectBelonging>Adopted</ObjectBelonging>
+							<Name>ДатаНачала</Name>
+							<Comment/>
+							<ExtendedConfigurationObject>4c7344d7-db16-4f66-8c86-b43f0f112128</ExtendedConfigurationObject>
+							<Type>
+								<v8:Type>xs:dateTime</v8:Type>
+								<v8:DateQualifiers>
+									<v8:DateFractions>DateTime</v8:DateFractions>
+								</v8:DateQualifiers>
+							</Type>
+						</Properties>
+					</Attribute>
+				</ChildObjects>
+			</TabularSection>
+		</ChildObjects>
+	</Document>
+</MetaDataObject>

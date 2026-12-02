@@ -1,0 +1,85 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<MetaDataObject xmlns="http://v8.1c.ru/8.3/MDClasses" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:cmi="http://v8.1c.ru/8.2/managed-application/cmi" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xen="http://v8.1c.ru/8.3/xcf/enums" xmlns:xpr="http://v8.1c.ru/8.3/xcf/predef" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.20">
+	<InformationRegister uuid="0e94e8d9-8fa5-4cf2-97c1-d563d417948c">
+		<InternalInfo>
+			<xr:GeneratedType name="InformationRegisterRecord.торо_ОтмененныеРемонты" category="Record">
+				<xr:TypeId>1c6a00b5-da03-4370-b6a5-81df31abcca5</xr:TypeId>
+				<xr:ValueId>b47ca057-b1b7-4ab8-aa0d-36b21278ee7c</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="InformationRegisterManager.торо_ОтмененныеРемонты" category="Manager">
+				<xr:TypeId>50d7bf93-aa64-4da9-9497-84430d7ce0aa</xr:TypeId>
+				<xr:ValueId>4af9ede3-cb7f-4998-9cd2-22101557d598</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="InformationRegisterSelection.торо_ОтмененныеРемонты" category="Selection">
+				<xr:TypeId>1d1d173f-1e33-4497-a035-acbafe000d86</xr:TypeId>
+				<xr:ValueId>4ad2fe7e-9175-4960-81da-b8a79afc5bdf</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="InformationRegisterList.торо_ОтмененныеРемонты" category="List">
+				<xr:TypeId>6d4d2ef4-1d5a-4fca-bf4d-7602bb6d0a41</xr:TypeId>
+				<xr:ValueId>4115af91-b051-46d6-94ca-81b19d24fe8c</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="InformationRegisterRecordSet.торо_ОтмененныеРемонты" category="RecordSet">
+				<xr:TypeId>98fe55e8-6801-46f5-90dd-e2b1dac4aeab</xr:TypeId>
+				<xr:ValueId>562fe9f2-9499-4c76-9013-3c7854f2e0d1</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="InformationRegisterRecordKey.торо_ОтмененныеРемонты" category="RecordKey">
+				<xr:TypeId>f6a97f41-6e61-4842-a32d-48da4ef486bf</xr:TypeId>
+				<xr:ValueId>73c0344f-4e0b-4a93-b821-3f09757ac5e4</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="InformationRegisterRecordManager.торо_ОтмененныеРемонты" category="RecordManager">
+				<xr:TypeId>b8d5ff2c-782c-4673-ba26-ccf2f9aad33c</xr:TypeId>
+				<xr:ValueId>c3c5fff5-ae80-4947-8791-6c795835a2d4</xr:ValueId>
+			</xr:GeneratedType>
+		</InternalInfo>
+		<Properties>
+			<ObjectBelonging>Adopted</ObjectBelonging>
+			<Name>торо_ОтмененныеРемонты</Name>
+			<Comment/>
+			<ExtendedConfigurationObject>e39e3284-47da-41a8-8ac2-e2e4b71d08dc</ExtendedConfigurationObject>
+			<InformationRegisterPeriodicity>RecorderPosition</InformationRegisterPeriodicity>
+			<WriteMode>RecorderSubordinate</WriteMode>
+		</Properties>
+		<ChildObjects>
+			<Resource uuid="63e98691-24ca-42b1-a581-6e7d9961f8d2">
+				<InternalInfo/>
+				<Properties>
+					<ObjectBelonging>Adopted</ObjectBelonging>
+					<Name>Отменен</Name>
+					<Comment/>
+					<ExtendedConfigurationObject>b7320fcb-d548-4601-9a7c-f8afd914b08c</ExtendedConfigurationObject>
+					<Type>
+						<v8:Type>xs:boolean</v8:Type>
+					</Type>
+				</Properties>
+			</Resource>
+			<Resource uuid="d2b02551-6e09-4156-96d2-5fe92bb87227">
+				<InternalInfo/>
+				<Properties>
+					<ObjectBelonging>Adopted</ObjectBelonging>
+					<Name>ПричинаЗакрытия</Name>
+					<Comment/>
+					<ExtendedConfigurationObject>af8f18d8-91ad-4e1f-8c06-295066921b51</ExtendedConfigurationObject>
+					<Type>
+						<v8:Type>cfg:CatalogRef.торо_ПричиныЗакрытияРемонтов</v8:Type>
+					</Type>
+				</Properties>
+			</Resource>
+			<Dimension uuid="b7eddb09-6311-4b3d-bbc3-bdd4b08fd1fa">
+				<InternalInfo/>
+				<Properties>
+					<ObjectBelonging>Adopted</ObjectBelonging>
+					<Name>ID</Name>
+					<Comment/>
+					<ExtendedConfigurationObject>e5319a9d-ae8f-4bd6-86f9-324c44a80f6b</ExtendedConfigurationObject>
+					<Type>
+						<v8:Type>xs:string</v8:Type>
+						<v8:StringQualifiers>
+							<v8:Length>36</v8:Length>
+							<v8:AllowedLength>Variable</v8:AllowedLength>
+						</v8:StringQualifiers>
+					</Type>
+				</Properties>
+			</Dimension>
+		</ChildObjects>
+	</InformationRegister>
+</MetaDataObject>

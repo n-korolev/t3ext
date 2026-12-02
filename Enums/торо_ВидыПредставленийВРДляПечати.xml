@@ -1,0 +1,26 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<MetaDataObject xmlns="http://v8.1c.ru/8.3/MDClasses" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:cmi="http://v8.1c.ru/8.2/managed-application/cmi" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xen="http://v8.1c.ru/8.3/xcf/enums" xmlns:xpr="http://v8.1c.ru/8.3/xcf/predef" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.20">
+	<Enum uuid="14c2b2a7-4ca3-4927-b0b3-159efa7473ad">
+		<InternalInfo>
+			<xr:GeneratedType name="EnumRef.торо_ВидыПредставленийВРДляПечати" category="Ref">
+				<xr:TypeId>8fbf357e-94a6-4094-8b24-8d73f52ea3f7</xr:TypeId>
+				<xr:ValueId>a0181b00-79c8-4062-b247-64a14d1de8af</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="EnumManager.торо_ВидыПредставленийВРДляПечати" category="Manager">
+				<xr:TypeId>49a56933-1697-40cc-929d-faa5687e859b</xr:TypeId>
+				<xr:ValueId>ce31c07d-b742-497c-8400-3a7af3ac51d0</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="EnumList.торо_ВидыПредставленийВРДляПечати" category="List">
+				<xr:TypeId>0ab2f9e2-96c8-4bc7-be70-1398119ae9bf</xr:TypeId>
+				<xr:ValueId>925d95b5-31af-4596-b7d9-69978878005f</xr:ValueId>
+			</xr:GeneratedType>
+		</InternalInfo>
+		<Properties>
+			<ObjectBelonging>Adopted</ObjectBelonging>
+			<Name>торо_ВидыПредставленийВРДляПечати</Name>
+			<Comment/>
+			<ExtendedConfigurationObject>defb6f5e-783f-49aa-93a8-343b73a445b6</ExtendedConfigurationObject>
+		</Properties>
+		<ChildObjects/>
+	</Enum>
+</MetaDataObject>

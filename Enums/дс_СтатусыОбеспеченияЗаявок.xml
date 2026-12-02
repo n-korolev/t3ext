@@ -1,0 +1,26 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<MetaDataObject xmlns="http://v8.1c.ru/8.3/MDClasses" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:cmi="http://v8.1c.ru/8.2/managed-application/cmi" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xen="http://v8.1c.ru/8.3/xcf/enums" xmlns:xpr="http://v8.1c.ru/8.3/xcf/predef" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.20">
+	<Enum uuid="26e6c983-4986-441a-bf82-b391aac9d6c8">
+		<InternalInfo>
+			<xr:GeneratedType name="EnumRef.дс_СтатусыОбеспеченияЗаявок" category="Ref">
+				<xr:TypeId>7f4af33c-a762-41ce-8a50-c527aef881f8</xr:TypeId>
+				<xr:ValueId>d72725f5-786c-4512-ab01-9568b9583e75</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="EnumManager.дс_СтатусыОбеспеченияЗаявок" category="Manager">
+				<xr:TypeId>578fcac9-fd8b-479d-9a69-583ca4defb93</xr:TypeId>
+				<xr:ValueId>4bf6110c-9bd4-428e-a7b0-e0eb9639b0ee</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="EnumList.дс_СтатусыОбеспеченияЗаявок" category="List">
+				<xr:TypeId>d5680b61-267f-4985-a5fb-bd124e681047</xr:TypeId>
+				<xr:ValueId>8ea78402-f516-46c5-8862-bbb464858144</xr:ValueId>
+			</xr:GeneratedType>
+		</InternalInfo>
+		<Properties>
+			<ObjectBelonging>Adopted</ObjectBelonging>
+			<Name>дс_СтатусыОбеспеченияЗаявок</Name>
+			<Comment/>
+			<ExtendedConfigurationObject>2aebd55a-6d0b-4ab0-8f7f-e61d8922d13c</ExtendedConfigurationObject>
+		</Properties>
+		<ChildObjects/>
+	</Enum>
+</MetaDataObject>

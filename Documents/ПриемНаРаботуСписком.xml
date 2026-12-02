@@ -1,0 +1,84 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<MetaDataObject xmlns="http://v8.1c.ru/8.3/MDClasses" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:cmi="http://v8.1c.ru/8.2/managed-application/cmi" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xen="http://v8.1c.ru/8.3/xcf/enums" xmlns:xpr="http://v8.1c.ru/8.3/xcf/predef" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.20">
+	<Document uuid="c9cf97f2-0cc3-4c89-8e7a-f629a0c6cc97">
+		<InternalInfo>
+			<xr:GeneratedType name="DocumentObject.ПриемНаРаботуСписком" category="Object">
+				<xr:TypeId>69b92515-21be-4248-90c1-a2a2ff3800f9</xr:TypeId>
+				<xr:ValueId>22d8072e-8ac9-4fc9-8a92-d1202dcd7b2e</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="DocumentRef.ПриемНаРаботуСписком" category="Ref">
+				<xr:TypeId>068d808f-c53b-47a2-96a6-94b57567b050</xr:TypeId>
+				<xr:ValueId>33d8d6d1-782c-4656-9262-8bbe652e1477</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="DocumentSelection.ПриемНаРаботуСписком" category="Selection">
+				<xr:TypeId>39dd45f4-c134-495e-824e-d54e52cb9e35</xr:TypeId>
+				<xr:ValueId>8e91e908-ee34-405a-a5fa-a8557df39c4d</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="DocumentList.ПриемНаРаботуСписком" category="List">
+				<xr:TypeId>cb799542-9477-4eea-b80b-64e6bbf21b0b</xr:TypeId>
+				<xr:ValueId>8772619e-e3a1-4ad5-ae38-634e68596e94</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="DocumentManager.ПриемНаРаботуСписком" category="Manager">
+				<xr:TypeId>e3bfc902-d8c7-408e-8c58-febff50b879f</xr:TypeId>
+				<xr:ValueId>772b37c9-a073-49a7-bc8a-373f5f4eda4c</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:PropertyState>
+				<xr:Property>ObjectModule</xr:Property>
+				<xr:State>Extended</xr:State>
+			</xr:PropertyState>
+		</InternalInfo>
+		<Properties>
+			<ObjectBelonging>Adopted</ObjectBelonging>
+			<Name>ПриемНаРаботуСписком</Name>
+			<Comment/>
+			<ExtendedConfigurationObject>52d38338-8d2f-4063-af3b-b0ac86e9c309</ExtendedConfigurationObject>
+			<RegisterRecords/>
+		</Properties>
+		<ChildObjects>
+			<TabularSection uuid="84dced76-ecbc-49b9-bcf5-f61b02a37cb6">
+				<InternalInfo>
+					<xr:GeneratedType name="DocumentTabularSection.ПриемНаРаботуСписком.Сотрудники" category="TabularSection">
+						<xr:TypeId>5ed1bb37-539e-425e-9242-2c98374c040c</xr:TypeId>
+						<xr:ValueId>8274eaac-462d-4595-ae42-29ed4b1e12b0</xr:ValueId>
+					</xr:GeneratedType>
+					<xr:GeneratedType name="DocumentTabularSectionRow.ПриемНаРаботуСписком.Сотрудники" category="TabularSectionRow">
+						<xr:TypeId>9636b129-2515-4526-b423-53f7052bfaf6</xr:TypeId>
+						<xr:ValueId>f313a2d0-2b4c-4d4a-be0d-22345848c1b9</xr:ValueId>
+					</xr:GeneratedType>
+				</InternalInfo>
+				<Properties>
+					<ObjectBelonging>Adopted</ObjectBelonging>
+					<Name>Сотрудники</Name>
+					<Comment/>
+					<ExtendedConfigurationObject>080827bc-44c9-41c2-b8a2-ae66d41de93f</ExtendedConfigurationObject>
+				</Properties>
+				<ChildObjects>
+					<Attribute uuid="a915f7eb-f888-4882-bd14-460b6a2fdffd">
+						<InternalInfo/>
+						<Properties>
+							<ObjectBelonging>Adopted</ObjectBelonging>
+							<Name>Сотрудник</Name>
+							<Comment/>
+							<ExtendedConfigurationObject>ee8af615-9d03-41e2-a3aa-e81bdc1f6c1a</ExtendedConfigurationObject>
+							<Type>
+								<v8:Type>cfg:CatalogRef.Сотрудники</v8:Type>
+							</Type>
+						</Properties>
+					</Attribute>
+					<Attribute uuid="f1964537-3c2b-4c9a-b984-a13bae17aa9b">
+						<InternalInfo/>
+						<Properties>
+							<ObjectBelonging>Adopted</ObjectBelonging>
+							<Name>ФизическоеЛицо</Name>
+							<Comment/>
+							<ExtendedConfigurationObject>abe7cc94-816b-46ca-b101-d48cd15b6f52</ExtendedConfigurationObject>
+							<Type>
+								<v8:Type>cfg:CatalogRef.ФизическиеЛица</v8:Type>
+							</Type>
+						</Properties>
+					</Attribute>
+				</ChildObjects>
+			</TabularSection>
+		</ChildObjects>
+	</Document>
+</MetaDataObject>

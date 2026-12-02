@@ -1,0 +1,34 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<MetaDataObject xmlns="http://v8.1c.ru/8.3/MDClasses" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:cmi="http://v8.1c.ru/8.2/managed-application/cmi" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xen="http://v8.1c.ru/8.3/xcf/enums" xmlns:xpr="http://v8.1c.ru/8.3/xcf/predef" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.20">
+	<Catalog uuid="95b1d4c7-5263-4aeb-913f-38d58aff625a">
+		<InternalInfo>
+			<xr:GeneratedType name="CatalogObject.торо_ПричиныЗакрытияРемонтов" category="Object">
+				<xr:TypeId>ac1c57a4-86aa-4dba-b8ad-fed575185cb4</xr:TypeId>
+				<xr:ValueId>ca45ab15-5743-4d0c-808f-d694ff0eb6a1</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="CatalogRef.торо_ПричиныЗакрытияРемонтов" category="Ref">
+				<xr:TypeId>68447b7a-070a-43c6-b1c0-f8ce20b5c2f4</xr:TypeId>
+				<xr:ValueId>dedc9d03-1d1d-4f1b-8f07-14958f202cde</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="CatalogSelection.торо_ПричиныЗакрытияРемонтов" category="Selection">
+				<xr:TypeId>ae5ddf16-20cb-426d-b604-bdb41c51f2f1</xr:TypeId>
+				<xr:ValueId>a3cb5aec-412e-4f82-8fe3-673c292ab596</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="CatalogList.торо_ПричиныЗакрытияРемонтов" category="List">
+				<xr:TypeId>0e0c20e8-fe23-4886-810e-7dc55a0af729</xr:TypeId>
+				<xr:ValueId>b5cda863-74dd-4dbf-a0f4-16e3b261f9b0</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="CatalogManager.торо_ПричиныЗакрытияРемонтов" category="Manager">
+				<xr:TypeId>2e563538-2e2e-4020-ab45-fb54df220d08</xr:TypeId>
+				<xr:ValueId>5d62a1cd-31d6-4cdc-bca5-45e5de68edd2</xr:ValueId>
+			</xr:GeneratedType>
+		</InternalInfo>
+		<Properties>
+			<ObjectBelonging>Adopted</ObjectBelonging>
+			<Name>торо_ПричиныЗакрытияРемонтов</Name>
+			<Comment/>
+			<ExtendedConfigurationObject>5c280465-2f6d-48b2-8b79-80137008db05</ExtendedConfigurationObject>
+		</Properties>
+		<ChildObjects/>
+	</Catalog>
+</MetaDataObject>

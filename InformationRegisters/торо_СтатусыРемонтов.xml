@@ -1,0 +1,73 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<MetaDataObject xmlns="http://v8.1c.ru/8.3/MDClasses" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:cmi="http://v8.1c.ru/8.2/managed-application/cmi" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xen="http://v8.1c.ru/8.3/xcf/enums" xmlns:xpr="http://v8.1c.ru/8.3/xcf/predef" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.20">
+	<InformationRegister uuid="673035a0-0b6c-419c-a586-1cf5c4a1a302">
+		<InternalInfo>
+			<xr:GeneratedType name="InformationRegisterRecord.торо_СтатусыРемонтов" category="Record">
+				<xr:TypeId>37801dc2-be69-4e26-852b-a212e1d67d01</xr:TypeId>
+				<xr:ValueId>c6d25f6c-cc87-4fc9-b929-569972e7c84f</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="InformationRegisterManager.торо_СтатусыРемонтов" category="Manager">
+				<xr:TypeId>32d1f4f2-4367-4708-8295-e71c9f747c3c</xr:TypeId>
+				<xr:ValueId>3bf7d82a-771d-4566-98bd-27c0cd85cc68</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="InformationRegisterSelection.торо_СтатусыРемонтов" category="Selection">
+				<xr:TypeId>6ac489bc-64ef-4bfd-8823-21874abb02a7</xr:TypeId>
+				<xr:ValueId>339b96d2-3092-4628-94c0-46b13884c40e</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="InformationRegisterList.торо_СтатусыРемонтов" category="List">
+				<xr:TypeId>a3421f8c-7fd0-4347-89e0-71841fb8d225</xr:TypeId>
+				<xr:ValueId>970b5745-fd34-496e-a0c8-6665a3cd890d</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="InformationRegisterRecordSet.торо_СтатусыРемонтов" category="RecordSet">
+				<xr:TypeId>bb2566f9-1b66-41c2-abb9-5ee0a4a31cb1</xr:TypeId>
+				<xr:ValueId>b836967c-1160-481a-9166-29551795ff22</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="InformationRegisterRecordKey.торо_СтатусыРемонтов" category="RecordKey">
+				<xr:TypeId>9f8cc878-f261-44cc-ad82-472d112f9c86</xr:TypeId>
+				<xr:ValueId>333097b3-54c0-409d-8bf4-48cba57b67a1</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="InformationRegisterRecordManager.торо_СтатусыРемонтов" category="RecordManager">
+				<xr:TypeId>fe2ce7f4-01fa-47a4-b441-856c0ba3de5f</xr:TypeId>
+				<xr:ValueId>9c3d4ca3-bad2-44b7-81e5-3c8899a1f2ef</xr:ValueId>
+			</xr:GeneratedType>
+		</InternalInfo>
+		<Properties>
+			<ObjectBelonging>Adopted</ObjectBelonging>
+			<Name>торо_СтатусыРемонтов</Name>
+			<Comment/>
+			<ExtendedConfigurationObject>69977fd6-8ef4-4631-8c69-52774f253a0c</ExtendedConfigurationObject>
+			<InformationRegisterPeriodicity>RecorderPosition</InformationRegisterPeriodicity>
+			<WriteMode>RecorderSubordinate</WriteMode>
+		</Properties>
+		<ChildObjects>
+			<Resource uuid="4b9ae21e-ed3d-4e6c-b86d-13d350a0f1b8">
+				<InternalInfo/>
+				<Properties>
+					<ObjectBelonging>Adopted</ObjectBelonging>
+					<Name>Статус</Name>
+					<Comment/>
+					<ExtendedConfigurationObject>fb057e68-7620-40e1-9543-309bc5e3f755</ExtendedConfigurationObject>
+					<Type>
+						<v8:Type>cfg:EnumRef.торо_СтатусыРемонтов</v8:Type>
+					</Type>
+				</Properties>
+			</Resource>
+			<Dimension uuid="9263e140-f71c-4f59-a1c3-d0abc09c38c4">
+				<InternalInfo/>
+				<Properties>
+					<ObjectBelonging>Adopted</ObjectBelonging>
+					<Name>IDРемонта</Name>
+					<Comment/>
+					<ExtendedConfigurationObject>04606d03-8de6-42a9-af96-5cd79b29eb95</ExtendedConfigurationObject>
+					<Type>
+						<v8:Type>xs:string</v8:Type>
+						<v8:StringQualifiers>
+							<v8:Length>36</v8:Length>
+							<v8:AllowedLength>Variable</v8:AllowedLength>
+						</v8:StringQualifiers>
+					</Type>
+				</Properties>
+			</Dimension>
+		</ChildObjects>
+	</InformationRegister>
+</MetaDataObject>

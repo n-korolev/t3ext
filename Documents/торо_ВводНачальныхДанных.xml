@@ -1,0 +1,39 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<MetaDataObject xmlns="http://v8.1c.ru/8.3/MDClasses" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:cmi="http://v8.1c.ru/8.2/managed-application/cmi" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xen="http://v8.1c.ru/8.3/xcf/enums" xmlns:xpr="http://v8.1c.ru/8.3/xcf/predef" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.20">
+	<Document uuid="8a46d7aa-70d3-4b03-9f1c-bcf7a31398ec">
+		<InternalInfo>
+			<xr:GeneratedType name="DocumentObject.торо_ВводНачальныхДанных" category="Object">
+				<xr:TypeId>3679722b-92cc-4602-a671-2dfba125f945</xr:TypeId>
+				<xr:ValueId>aab2b9be-3af6-4e39-81f0-67acfef483d8</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="DocumentRef.торо_ВводНачальныхДанных" category="Ref">
+				<xr:TypeId>bb7821b7-0c7a-4d47-9ffa-6c74be348cdc</xr:TypeId>
+				<xr:ValueId>2508c64d-fca8-4a80-8f07-24bbd511c6dc</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="DocumentSelection.торо_ВводНачальныхДанных" category="Selection">
+				<xr:TypeId>f16637d4-3789-4584-9de2-9b7d6a7b4610</xr:TypeId>
+				<xr:ValueId>3ae51d7b-0867-4864-b378-57e5b71e0ab0</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="DocumentList.торо_ВводНачальныхДанных" category="List">
+				<xr:TypeId>30e65bdf-c2d9-41f9-b1a4-fd24408e1863</xr:TypeId>
+				<xr:ValueId>f6ad0428-c486-4ded-af51-9adfba2bf5eb</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="DocumentManager.торо_ВводНачальныхДанных" category="Manager">
+				<xr:TypeId>ba98dd44-9143-4810-b508-b3931ecedac9</xr:TypeId>
+				<xr:ValueId>944beb55-858a-4f46-86f6-148e1ecfeb59</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:PropertyState>
+				<xr:Property>ObjectModule</xr:Property>
+				<xr:State>Extended</xr:State>
+			</xr:PropertyState>
+		</InternalInfo>
+		<Properties>
+			<ObjectBelonging>Adopted</ObjectBelonging>
+			<Name>торо_ВводНачальныхДанных</Name>
+			<Comment/>
+			<ExtendedConfigurationObject>ce06b1de-37c5-45a1-b242-abbb3d7b19ba</ExtendedConfigurationObject>
+			<RegisterRecords/>
+		</Properties>
+		<ChildObjects/>
+	</Document>
+</MetaDataObject>

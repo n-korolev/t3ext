@@ -1,0 +1,35 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<MetaDataObject xmlns="http://v8.1c.ru/8.3/MDClasses" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:cmi="http://v8.1c.ru/8.2/managed-application/cmi" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xen="http://v8.1c.ru/8.3/xcf/enums" xmlns:xpr="http://v8.1c.ru/8.3/xcf/predef" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.20">
+	<Document uuid="149b23c0-ea34-432d-8cbe-06ea4baef00d">
+		<InternalInfo>
+			<xr:GeneratedType name="DocumentObject.дс_ЗаказРПМ" category="Object">
+				<xr:TypeId>19eccb4c-9e82-4c06-a5f7-8fe77e2d8ccd</xr:TypeId>
+				<xr:ValueId>0b29d3bd-c1bb-4341-ae49-33c9ae9b10af</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="DocumentRef.дс_ЗаказРПМ" category="Ref">
+				<xr:TypeId>cf31146e-3add-47ad-bdfa-771a4ef364ee</xr:TypeId>
+				<xr:ValueId>492b97f7-c6f4-43ee-84d6-b1fd9547089d</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="DocumentSelection.дс_ЗаказРПМ" category="Selection">
+				<xr:TypeId>a4388237-a325-4ec4-ae39-ece4d9d62425</xr:TypeId>
+				<xr:ValueId>2a93b82e-0951-45c8-831f-80d33b915a6d</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="DocumentList.дс_ЗаказРПМ" category="List">
+				<xr:TypeId>131b8920-0ef2-492c-a7ff-546a78f9bedb</xr:TypeId>
+				<xr:ValueId>74b37230-dbc7-4e11-ae05-aaa9162133c4</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="DocumentManager.дс_ЗаказРПМ" category="Manager">
+				<xr:TypeId>0041af28-3c08-43f3-a4f7-d2b483cd25cf</xr:TypeId>
+				<xr:ValueId>4220b06a-479a-4ff4-91bf-fd10ad98f488</xr:ValueId>
+			</xr:GeneratedType>
+		</InternalInfo>
+		<Properties>
+			<ObjectBelonging>Adopted</ObjectBelonging>
+			<Name>дс_ЗаказРПМ</Name>
+			<Comment/>
+			<ExtendedConfigurationObject>af64433a-3ff1-47b2-9407-45cd57745eae</ExtendedConfigurationObject>
+			<RegisterRecords/>
+		</Properties>
+		<ChildObjects/>
+	</Document>
+</MetaDataObject>

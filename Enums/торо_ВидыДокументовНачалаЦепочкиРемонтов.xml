@@ -1,0 +1,54 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<MetaDataObject xmlns="http://v8.1c.ru/8.3/MDClasses" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:cmi="http://v8.1c.ru/8.2/managed-application/cmi" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xen="http://v8.1c.ru/8.3/xcf/enums" xmlns:xpr="http://v8.1c.ru/8.3/xcf/predef" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.20">
+	<Enum uuid="722fcd53-5e78-4217-88ef-62594ef35b18">
+		<InternalInfo>
+			<xr:GeneratedType name="EnumRef.торо_ВидыДокументовНачалаЦепочкиРемонтов" category="Ref">
+				<xr:TypeId>be4042fa-7e21-439c-9735-55a0eada1527</xr:TypeId>
+				<xr:ValueId>c4d5ee5c-096f-4121-a197-fc60d9365dc7</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="EnumManager.торо_ВидыДокументовНачалаЦепочкиРемонтов" category="Manager">
+				<xr:TypeId>9fcb2133-9f57-4cf0-8e50-983a18ef68a4</xr:TypeId>
+				<xr:ValueId>f3b35611-66c3-4b73-a49c-18083447157d</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="EnumList.торо_ВидыДокументовНачалаЦепочкиРемонтов" category="List">
+				<xr:TypeId>2cffbee7-c5c5-470d-92c3-6cdb76cd642e</xr:TypeId>
+				<xr:ValueId>ac108b1b-34ff-4e16-81ac-852284ddf749</xr:ValueId>
+			</xr:GeneratedType>
+		</InternalInfo>
+		<Properties>
+			<ObjectBelonging>Adopted</ObjectBelonging>
+			<Name>торо_ВидыДокументовНачалаЦепочкиРемонтов</Name>
+			<Comment/>
+			<ExtendedConfigurationObject>9a4a271c-3df6-45ca-a18a-c3a215a23313</ExtendedConfigurationObject>
+		</Properties>
+		<ChildObjects>
+			<EnumValue uuid="54b86d1b-a523-44e4-87be-c43702058730">
+				<InternalInfo/>
+				<Properties>
+					<ObjectBelonging>Adopted</ObjectBelonging>
+					<Name>ВнешнееОснованиеДляРабот</Name>
+					<Comment/>
+					<ExtendedConfigurationObject>567a12d3-c608-43f0-a336-d5f773d2a52a</ExtendedConfigurationObject>
+				</Properties>
+			</EnumValue>
+			<EnumValue uuid="beea7b71-2aee-430b-bb97-27e931fe663e">
+				<InternalInfo/>
+				<Properties>
+					<ObjectBelonging>Adopted</ObjectBelonging>
+					<Name>ВыявленныйДефект</Name>
+					<Comment/>
+					<ExtendedConfigurationObject>71d3ac2c-00e7-4f96-8907-382131bb091a</ExtendedConfigurationObject>
+				</Properties>
+			</EnumValue>
+			<EnumValue uuid="95f0f4b6-0f4b-4309-b3ca-4468a790ae01">
+				<InternalInfo/>
+				<Properties>
+					<ObjectBelonging>Adopted</ObjectBelonging>
+					<Name>ПланГрафикППР</Name>
+					<Comment/>
+					<ExtendedConfigurationObject>567318ad-fa36-4a40-8027-655e8c8f1c0b</ExtendedConfigurationObject>
+				</Properties>
+			</EnumValue>
+		</ChildObjects>
+	</Enum>
+</MetaDataObject>

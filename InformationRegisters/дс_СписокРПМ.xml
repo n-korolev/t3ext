@@ -1,0 +1,44 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<MetaDataObject xmlns="http://v8.1c.ru/8.3/MDClasses" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:cmi="http://v8.1c.ru/8.2/managed-application/cmi" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xen="http://v8.1c.ru/8.3/xcf/enums" xmlns:xpr="http://v8.1c.ru/8.3/xcf/predef" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.20">
+	<InformationRegister uuid="b5359b8b-891a-415f-97ff-7d349873108b">
+		<InternalInfo>
+			<xr:GeneratedType name="InformationRegisterRecord.дс_СписокРПМ" category="Record">
+				<xr:TypeId>eada292d-8906-454f-89d3-4dce7d41ee2d</xr:TypeId>
+				<xr:ValueId>24af0c6f-8fb2-45d8-b359-0576788a932c</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="InformationRegisterManager.дс_СписокРПМ" category="Manager">
+				<xr:TypeId>df032575-231c-453f-94c1-04dd44af1dcc</xr:TypeId>
+				<xr:ValueId>461df327-11d6-4962-b09d-6473067f0de0</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="InformationRegisterSelection.дс_СписокРПМ" category="Selection">
+				<xr:TypeId>5922826d-ca60-4267-bd6e-4c10d2dacd1b</xr:TypeId>
+				<xr:ValueId>4f8290ca-17b4-4aae-837f-5c33a207529c</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="InformationRegisterList.дс_СписокРПМ" category="List">
+				<xr:TypeId>fdda2b42-5365-43ac-a5f5-d8ccbc455f36</xr:TypeId>
+				<xr:ValueId>12bf1017-a8c0-4ccb-b474-7167ed297060</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="InformationRegisterRecordSet.дс_СписокРПМ" category="RecordSet">
+				<xr:TypeId>db6cb37a-1e00-4298-8475-f167a7c2d378</xr:TypeId>
+				<xr:ValueId>f0359d77-041d-4863-8104-8aa941d1f63f</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="InformationRegisterRecordKey.дс_СписокРПМ" category="RecordKey">
+				<xr:TypeId>3aee64ed-89e4-45b7-935f-ddd3e56bfb58</xr:TypeId>
+				<xr:ValueId>be307ac5-7af3-4d78-b521-ddd116dca8ab</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="InformationRegisterRecordManager.дс_СписокРПМ" category="RecordManager">
+				<xr:TypeId>62e1a422-2ed1-4804-ab58-5a234f1dae85</xr:TypeId>
+				<xr:ValueId>d42007ec-2626-4bed-b0d7-d2127d59b578</xr:ValueId>
+			</xr:GeneratedType>
+		</InternalInfo>
+		<Properties>
+			<ObjectBelonging>Adopted</ObjectBelonging>
+			<Name>дс_СписокРПМ</Name>
+			<Comment/>
+			<ExtendedConfigurationObject>9de0453f-b10e-4d89-93ce-3960df687064</ExtendedConfigurationObject>
+			<InformationRegisterPeriodicity>Day</InformationRegisterPeriodicity>
+			<WriteMode>RecorderSubordinate</WriteMode>
+		</Properties>
+		<ChildObjects/>
+	</InformationRegister>
+</MetaDataObject>

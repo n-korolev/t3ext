@@ -1,0 +1,39 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<MetaDataObject xmlns="http://v8.1c.ru/8.3/MDClasses" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:cmi="http://v8.1c.ru/8.2/managed-application/cmi" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xen="http://v8.1c.ru/8.3/xcf/enums" xmlns:xpr="http://v8.1c.ru/8.3/xcf/predef" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.20">
+	<Document uuid="43a54af3-d701-4acb-9e32-66c8737a0c77">
+		<InternalInfo>
+			<xr:GeneratedType name="DocumentObject.торо_УстановкаПроизвольногоЗначенияНаработки" category="Object">
+				<xr:TypeId>633cc64a-88af-42e8-8cef-555a91bcd945</xr:TypeId>
+				<xr:ValueId>52c2ccaf-4ff0-4baf-b0a6-e136fd06d941</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="DocumentRef.торо_УстановкаПроизвольногоЗначенияНаработки" category="Ref">
+				<xr:TypeId>17d08715-da5f-48c6-abd0-6adc1017e9f5</xr:TypeId>
+				<xr:ValueId>e8b405a8-b4c6-4aa2-a378-a6e3dfb340c2</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="DocumentSelection.торо_УстановкаПроизвольногоЗначенияНаработки" category="Selection">
+				<xr:TypeId>711ce75b-ae2a-4490-9cae-ca01ede5723e</xr:TypeId>
+				<xr:ValueId>2de72074-230a-4620-882b-2b5a279ce5cb</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="DocumentList.торо_УстановкаПроизвольногоЗначенияНаработки" category="List">
+				<xr:TypeId>7262642f-0430-4442-bd61-3fbfdbd8ffa5</xr:TypeId>
+				<xr:ValueId>3d7686da-33be-48e8-ace9-4ab05b201d41</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="DocumentManager.торо_УстановкаПроизвольногоЗначенияНаработки" category="Manager">
+				<xr:TypeId>d54962ac-5365-4b29-9aee-14050b3d9a3c</xr:TypeId>
+				<xr:ValueId>bed4b4bb-36f3-4814-ba59-62ce5cbde6f9</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:PropertyState>
+				<xr:Property>ObjectModule</xr:Property>
+				<xr:State>Extended</xr:State>
+			</xr:PropertyState>
+		</InternalInfo>
+		<Properties>
+			<ObjectBelonging>Adopted</ObjectBelonging>
+			<Name>торо_УстановкаПроизвольногоЗначенияНаработки</Name>
+			<Comment/>
+			<ExtendedConfigurationObject>7fee680c-b240-47b4-a934-825cf66f7224</ExtendedConfigurationObject>
+			<RegisterRecords/>
+		</Properties>
+		<ChildObjects/>
+	</Document>
+</MetaDataObject>

@@ -1,0 +1,38 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<MetaDataObject xmlns="http://v8.1c.ru/8.3/MDClasses" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:cmi="http://v8.1c.ru/8.2/managed-application/cmi" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xen="http://v8.1c.ru/8.3/xcf/enums" xmlns:xpr="http://v8.1c.ru/8.3/xcf/predef" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.20">
+	<Catalog uuid="c35ecb82-60ba-4796-9d7d-16d63fc4b43f">
+		<InternalInfo>
+			<xr:GeneratedType name="CatalogObject.торо_ВидыСкользящихПланов" category="Object">
+				<xr:TypeId>74519aa4-5f96-49d7-b67b-c0cc62219580</xr:TypeId>
+				<xr:ValueId>944801cb-34ea-46e5-9fec-768ada5518d9</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="CatalogRef.торо_ВидыСкользящихПланов" category="Ref">
+				<xr:TypeId>90db48d5-19b7-4126-940f-42a0a508f884</xr:TypeId>
+				<xr:ValueId>6b3bdd60-6815-47a5-8ccf-0b5af8ccbcb2</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="CatalogSelection.торо_ВидыСкользящихПланов" category="Selection">
+				<xr:TypeId>34d4a9ba-4baa-4208-b409-6ffc32d7070d</xr:TypeId>
+				<xr:ValueId>bb1ec713-6ca5-46bc-ac9f-f74c65681c1d</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="CatalogList.торо_ВидыСкользящихПланов" category="List">
+				<xr:TypeId>f834116e-88d9-422e-bf5f-0c0c148d73b8</xr:TypeId>
+				<xr:ValueId>dc459d92-3e49-46c7-b531-18f3d083fefe</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="CatalogManager.торо_ВидыСкользящихПланов" category="Manager">
+				<xr:TypeId>ab56c89b-91a6-450a-b2d6-ffd144de1704</xr:TypeId>
+				<xr:ValueId>cc9d2b0f-291a-4274-9ff2-557a0c883009</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:PropertyState>
+				<xr:Property>ManagerModule</xr:Property>
+				<xr:State>Extended</xr:State>
+			</xr:PropertyState>
+		</InternalInfo>
+		<Properties>
+			<ObjectBelonging>Adopted</ObjectBelonging>
+			<Name>торо_ВидыСкользящихПланов</Name>
+			<Comment/>
+			<ExtendedConfigurationObject>ddd1b2a5-90b0-4cba-a332-66549e51a1da</ExtendedConfigurationObject>
+		</Properties>
+		<ChildObjects/>
+	</Catalog>
+</MetaDataObject>

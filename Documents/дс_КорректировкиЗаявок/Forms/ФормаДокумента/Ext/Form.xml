@@ -1,0 +1,262 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<Form xmlns="http://v8.1c.ru/8.3/xcf/logform" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:dcscor="http://v8.1c.ru/8.1/data-composition-system/core" xmlns:dcssch="http://v8.1c.ru/8.1/data-composition-system/schema" xmlns:dcsset="http://v8.1c.ru/8.1/data-composition-system/settings" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.20">
+	<Enabled>false</Enabled>
+	<AutoTime>CurrentOrLast</AutoTime>
+	<UsePostingMode>Auto</UsePostingMode>
+	<RepostOnWrite>true</RepostOnWrite>
+	<AutoCommandBar name="ФормаКоманднаяПанель" id="-1"/>
+	<Events>
+		<Event name="OnCreateAtServer" callType="Before">дс_ПриСозданииНаСервереПеред</Event>
+	</Events>
+	<ChildItems>
+		<InputField name="Номер" id="1">
+			<EditMode>EnterOnInput</EditMode>
+			<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
+			<ContextMenu name="НомерКонтекстноеМеню" id="2"/>
+			<ExtendedTooltip name="НомерРасширеннаяПодсказка" id="3"/>
+		</InputField>
+		<InputField name="Дата" id="4">
+			<EditMode>EnterOnInput</EditMode>
+			<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
+			<ContextMenu name="ДатаКонтекстноеМеню" id="5"/>
+			<ExtendedTooltip name="ДатаРасширеннаяПодсказка" id="6"/>
+		</InputField>
+		<InputField name="ЗаявкаНаРемонт" id="7">
+			<EditMode>EnterOnInput</EditMode>
+			<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
+			<ContextMenu name="ЗаявкаНаРемонтКонтекстноеМеню" id="8"/>
+			<ExtendedTooltip name="ЗаявкаНаРемонтРасширеннаяПодсказка" id="9"/>
+		</InputField>
+		<InputField name="ИдДокументаКорерктировки" id="10">
+			<EditMode>EnterOnInput</EditMode>
+			<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
+			<ContextMenu name="ИдДокументаКорерктировкиКонтекстноеМеню" id="11"/>
+			<ExtendedTooltip name="ИдДокументаКорерктировкиРасширеннаяПодсказка" id="12"/>
+		</InputField>
+		<InputField name="ПредставлениеДокументаКорректировки" id="13">
+			<EditMode>EnterOnInput</EditMode>
+			<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
+			<ContextMenu name="ПредставлениеДокументаКорректировкиКонтекстноеМеню" id="14"/>
+			<ExtendedTooltip name="ПредставлениеДокументаКорректировкиРасширеннаяПодсказка" id="15"/>
+		</InputField>
+		<CheckBoxField name="Утверждена" id="16">
+			<EditMode>EnterOnInput</EditMode>
+			<CheckBoxType>Auto</CheckBoxType>
+			<ContextMenu name="УтвержденаКонтекстноеМеню" id="17"/>
+			<ExtendedTooltip name="УтвержденаРасширеннаяПодсказка" id="18"/>
+		</CheckBoxField>
+		<InputField name="Бюджет" id="19">
+			<EditMode>EnterOnInput</EditMode>
+			<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
+			<ContextMenu name="БюджетКонтекстноеМеню" id="20"/>
+			<ExtendedTooltip name="БюджетРасширеннаяПодсказка" id="21"/>
+		</InputField>
+		<InputField name="РемонтыОборудования_ID" id="22">
+			<EditMode>EnterOnInput</EditMode>
+			<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
+			<ContextMenu name="РемонтыОборудования_IDКонтекстноеМеню" id="23"/>
+			<ExtendedTooltip name="РемонтыОборудования_IDРасширеннаяПодсказка" id="24"/>
+		</InputField>
+		<InputField name="ОбъектРемонта" id="25">
+			<EditMode>EnterOnInput</EditMode>
+			<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
+			<ContextMenu name="ОбъектРемонтаКонтекстноеМеню" id="26"/>
+			<ExtendedTooltip name="ОбъектРемонтаРасширеннаяПодсказка" id="27"/>
+		</InputField>
+		<Table name="МатериальныеЗатраты" id="28">
+			<Representation>List</Representation>
+			<AutoInsertNewRow>true</AutoInsertNewRow>
+			<EnableStartDrag>true</EnableStartDrag>
+			<EnableDrag>true</EnableDrag>
+			<RowFilter xsi:nil="true"/>
+			<ContextMenu name="МатериальныеЗатратыКонтекстноеМеню" id="29"/>
+			<AutoCommandBar name="МатериальныеЗатратыКоманднаяПанель" id="30"/>
+			<ExtendedTooltip name="МатериальныеЗатратыРасширеннаяПодсказка" id="31"/>
+			<SearchStringAddition name="МатериальныеЗатратыСтрокаПоиска" id="32">
+				<AdditionSource>
+					<Item>МатериальныеЗатраты</Item>
+					<Type>SearchStringRepresentation</Type>
+				</AdditionSource>
+				<ContextMenu name="МатериальныеЗатратыСтрокаПоискаКонтекстноеМеню" id="33"/>
+				<ExtendedTooltip name="МатериальныеЗатратыСтрокаПоискаРасширеннаяПодсказка" id="34"/>
+			</SearchStringAddition>
+			<ViewStatusAddition name="МатериальныеЗатратыСостояниеПросмотра" id="35">
+				<AdditionSource>
+					<Item>МатериальныеЗатраты</Item>
+					<Type>ViewStatusRepresentation</Type>
+				</AdditionSource>
+				<ContextMenu name="МатериальныеЗатратыСостояниеПросмотраКонтекстноеМеню" id="36"/>
+				<ExtendedTooltip name="МатериальныеЗатратыСостояниеПросмотраРасширеннаяПодсказка" id="37"/>
+			</ViewStatusAddition>
+			<SearchControlAddition name="МатериальныеЗатратыУправлениеПоиском" id="38">
+				<AdditionSource>
+					<Item>МатериальныеЗатраты</Item>
+					<Type>SearchControl</Type>
+				</AdditionSource>
+				<ContextMenu name="МатериальныеЗатратыУправлениеПоискомКонтекстноеМеню" id="39"/>
+				<ExtendedTooltip name="МатериальныеЗатратыУправлениеПоискомРасширеннаяПодсказка" id="40"/>
+			</SearchControlAddition>
+			<ChildItems>
+				<LabelField name="МатериальныеЗатратыНомерСтроки" id="41">
+					<EditMode>EnterOnInput</EditMode>
+					<ContextMenu name="МатериальныеЗатратыНомерСтрокиКонтекстноеМеню" id="42"/>
+					<ExtendedTooltip name="МатериальныеЗатратыНомерСтрокиРасширеннаяПодсказка" id="43"/>
+				</LabelField>
+				<InputField name="МатериальныеЗатратыНоменклатура" id="44">
+					<EditMode>EnterOnInput</EditMode>
+					<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
+					<ContextMenu name="МатериальныеЗатратыНоменклатураКонтекстноеМеню" id="45"/>
+					<ExtendedTooltip name="МатериальныеЗатратыНоменклатураРасширеннаяПодсказка" id="46"/>
+				</InputField>
+				<InputField name="МатериальныеЗатратыКоличество" id="47">
+					<EditMode>EnterOnInput</EditMode>
+					<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
+					<ContextMenu name="МатериальныеЗатратыКоличествоКонтекстноеМеню" id="48"/>
+					<ExtendedTooltip name="МатериальныеЗатратыКоличествоРасширеннаяПодсказка" id="49"/>
+				</InputField>
+				<InputField name="МатериальныеЗатратыСумма" id="50">
+					<EditMode>EnterOnInput</EditMode>
+					<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
+					<ContextMenu name="МатериальныеЗатратыСуммаКонтекстноеМеню" id="51"/>
+					<ExtendedTooltip name="МатериальныеЗатратыСуммаРасширеннаяПодсказка" id="52"/>
+				</InputField>
+				<CheckBoxField name="МатериальныеЗатратыИсходнаяСтрока" id="53">
+					<EditMode>EnterOnInput</EditMode>
+					<CheckBoxType>Auto</CheckBoxType>
+					<ContextMenu name="МатериальныеЗатратыИсходнаяСтрокаКонтекстноеМеню" id="54"/>
+					<ExtendedTooltip name="МатериальныеЗатратыИсходнаяСтрокаРасширеннаяПодсказка" id="55"/>
+				</CheckBoxField>
+			</ChildItems>
+		</Table>
+	</ChildItems>
+	<Attributes/>
+	<BaseForm version="2.20">
+		<Enabled>false</Enabled>
+		<AutoTime>CurrentOrLast</AutoTime>
+		<UsePostingMode>Auto</UsePostingMode>
+		<RepostOnWrite>true</RepostOnWrite>
+		<AutoCommandBar name="ФормаКоманднаяПанель" id="-1"/>
+		<ChildItems>
+			<InputField name="Номер" id="1">
+				<EditMode>EnterOnInput</EditMode>
+				<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
+				<ContextMenu name="НомерКонтекстноеМеню" id="2"/>
+				<ExtendedTooltip name="НомерРасширеннаяПодсказка" id="3"/>
+			</InputField>
+			<InputField name="Дата" id="4">
+				<EditMode>EnterOnInput</EditMode>
+				<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
+				<ContextMenu name="ДатаКонтекстноеМеню" id="5"/>
+				<ExtendedTooltip name="ДатаРасширеннаяПодсказка" id="6"/>
+			</InputField>
+			<InputField name="ЗаявкаНаРемонт" id="7">
+				<EditMode>EnterOnInput</EditMode>
+				<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
+				<ContextMenu name="ЗаявкаНаРемонтКонтекстноеМеню" id="8"/>
+				<ExtendedTooltip name="ЗаявкаНаРемонтРасширеннаяПодсказка" id="9"/>
+			</InputField>
+			<InputField name="ИдДокументаКорерктировки" id="10">
+				<EditMode>EnterOnInput</EditMode>
+				<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
+				<ContextMenu name="ИдДокументаКорерктировкиКонтекстноеМеню" id="11"/>
+				<ExtendedTooltip name="ИдДокументаКорерктировкиРасширеннаяПодсказка" id="12"/>
+			</InputField>
+			<InputField name="ПредставлениеДокументаКорректировки" id="13">
+				<EditMode>EnterOnInput</EditMode>
+				<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
+				<ContextMenu name="ПредставлениеДокументаКорректировкиКонтекстноеМеню" id="14"/>
+				<ExtendedTooltip name="ПредставлениеДокументаКорректировкиРасширеннаяПодсказка" id="15"/>
+			</InputField>
+			<CheckBoxField name="Утверждена" id="16">
+				<EditMode>EnterOnInput</EditMode>
+				<CheckBoxType>Auto</CheckBoxType>
+				<ContextMenu name="УтвержденаКонтекстноеМеню" id="17"/>
+				<ExtendedTooltip name="УтвержденаРасширеннаяПодсказка" id="18"/>
+			</CheckBoxField>
+			<InputField name="Бюджет" id="19">
+				<EditMode>EnterOnInput</EditMode>
+				<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
+				<ContextMenu name="БюджетКонтекстноеМеню" id="20"/>
+				<ExtendedTooltip name="БюджетРасширеннаяПодсказка" id="21"/>
+			</InputField>
+			<InputField name="РемонтыОборудования_ID" id="22">
+				<EditMode>EnterOnInput</EditMode>
+				<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
+				<ContextMenu name="РемонтыОборудования_IDКонтекстноеМеню" id="23"/>
+				<ExtendedTooltip name="РемонтыОборудования_IDРасширеннаяПодсказка" id="24"/>
+			</InputField>
+			<InputField name="ОбъектРемонта" id="25">
+				<EditMode>EnterOnInput</EditMode>
+				<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
+				<ContextMenu name="ОбъектРемонтаКонтекстноеМеню" id="26"/>
+				<ExtendedTooltip name="ОбъектРемонтаРасширеннаяПодсказка" id="27"/>
+			</InputField>
+			<Table name="МатериальныеЗатраты" id="28">
+				<Representation>List</Representation>
+				<AutoInsertNewRow>true</AutoInsertNewRow>
+				<EnableStartDrag>true</EnableStartDrag>
+				<EnableDrag>true</EnableDrag>
+				<RowFilter xsi:nil="true"/>
+				<ContextMenu name="МатериальныеЗатратыКонтекстноеМеню" id="29"/>
+				<AutoCommandBar name="МатериальныеЗатратыКоманднаяПанель" id="30"/>
+				<ExtendedTooltip name="МатериальныеЗатратыРасширеннаяПодсказка" id="31"/>
+				<SearchStringAddition name="МатериальныеЗатратыСтрокаПоиска" id="32">
+					<AdditionSource>
+						<Item>МатериальныеЗатраты</Item>
+						<Type>SearchStringRepresentation</Type>
+					</AdditionSource>
+					<ContextMenu name="МатериальныеЗатратыСтрокаПоискаКонтекстноеМеню" id="33"/>
+					<ExtendedTooltip name="МатериальныеЗатратыСтрокаПоискаРасширеннаяПодсказка" id="34"/>
+				</SearchStringAddition>
+				<ViewStatusAddition name="МатериальныеЗатратыСостояниеПросмотра" id="35">
+					<AdditionSource>
+						<Item>МатериальныеЗатраты</Item>
+						<Type>ViewStatusRepresentation</Type>
+					</AdditionSource>
+					<ContextMenu name="МатериальныеЗатратыСостояниеПросмотраКонтекстноеМеню" id="36"/>
+					<ExtendedTooltip name="МатериальныеЗатратыСостояниеПросмотраРасширеннаяПодсказка" id="37"/>
+				</ViewStatusAddition>
+				<SearchControlAddition name="МатериальныеЗатратыУправлениеПоиском" id="38">
+					<AdditionSource>
+						<Item>МатериальныеЗатраты</Item>
+						<Type>SearchControl</Type>
+					</AdditionSource>
+					<ContextMenu name="МатериальныеЗатратыУправлениеПоискомКонтекстноеМеню" id="39"/>
+					<ExtendedTooltip name="МатериальныеЗатратыУправлениеПоискомРасширеннаяПодсказка" id="40"/>
+				</SearchControlAddition>
+				<ChildItems>
+					<LabelField name="МатериальныеЗатратыНомерСтроки" id="41">
+						<EditMode>EnterOnInput</EditMode>
+						<ContextMenu name="МатериальныеЗатратыНомерСтрокиКонтекстноеМеню" id="42"/>
+						<ExtendedTooltip name="МатериальныеЗатратыНомерСтрокиРасширеннаяПодсказка" id="43"/>
+					</LabelField>
+					<InputField name="МатериальныеЗатратыНоменклатура" id="44">
+						<EditMode>EnterOnInput</EditMode>
+						<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
+						<ContextMenu name="МатериальныеЗатратыНоменклатураКонтекстноеМеню" id="45"/>
+						<ExtendedTooltip name="МатериальныеЗатратыНоменклатураРасширеннаяПодсказка" id="46"/>
+					</InputField>
+					<InputField name="МатериальныеЗатратыКоличество" id="47">
+						<EditMode>EnterOnInput</EditMode>
+						<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
+						<ContextMenu name="МатериальныеЗатратыКоличествоКонтекстноеМеню" id="48"/>
+						<ExtendedTooltip name="МатериальныеЗатратыКоличествоРасширеннаяПодсказка" id="49"/>
+					</InputField>
+					<InputField name="МатериальныеЗатратыСумма" id="50">
+						<EditMode>EnterOnInput</EditMode>
+						<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
+						<ContextMenu name="МатериальныеЗатратыСуммаКонтекстноеМеню" id="51"/>
+						<ExtendedTooltip name="МатериальныеЗатратыСуммаРасширеннаяПодсказка" id="52"/>
+					</InputField>
+					<CheckBoxField name="МатериальныеЗатратыИсходнаяСтрока" id="53">
+						<EditMode>EnterOnInput</EditMode>
+						<CheckBoxType>Auto</CheckBoxType>
+						<ContextMenu name="МатериальныеЗатратыИсходнаяСтрокаКонтекстноеМеню" id="54"/>
+						<ExtendedTooltip name="МатериальныеЗатратыИсходнаяСтрокаРасширеннаяПодсказка" id="55"/>
+					</CheckBoxField>
+				</ChildItems>
+			</Table>
+		</ChildItems>
+		<Attributes/>
+	</BaseForm>
+</Form>

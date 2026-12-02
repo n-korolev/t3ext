@@ -1,0 +1,22 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<MetaDataObject xmlns="http://v8.1c.ru/8.3/MDClasses" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:cmi="http://v8.1c.ru/8.2/managed-application/cmi" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xen="http://v8.1c.ru/8.3/xcf/enums" xmlns:xpr="http://v8.1c.ru/8.3/xcf/predef" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.20">
+	<Report uuid="a64905e0-4602-4006-b8da-696f87fad746">
+		<InternalInfo>
+			<xr:GeneratedType name="ReportObject.дс_КонтрольБюджетаГодовой" category="Object">
+				<xr:TypeId>99ce5df5-a39a-4105-87b3-bd6f7ea0e43f</xr:TypeId>
+				<xr:ValueId>cd79af13-8c9f-4ae0-a842-f0b3e13d4d98</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="ReportManager.дс_КонтрольБюджетаГодовой" category="Manager">
+				<xr:TypeId>ec4b4ae1-18ce-42d7-b5ce-183a972b9392</xr:TypeId>
+				<xr:ValueId>24b9f5f1-d3b6-4cb1-944b-b1f0db045868</xr:ValueId>
+			</xr:GeneratedType>
+		</InternalInfo>
+		<Properties>
+			<ObjectBelonging>Adopted</ObjectBelonging>
+			<Name>дс_КонтрольБюджетаГодовой</Name>
+			<Comment/>
+			<ExtendedConfigurationObject>f60622cd-5099-4632-84b8-7d7cb2074b67</ExtendedConfigurationObject>
+		</Properties>
+		<ChildObjects/>
+	</Report>
+</MetaDataObject>

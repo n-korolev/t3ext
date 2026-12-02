@@ -1,0 +1,44 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<MetaDataObject xmlns="http://v8.1c.ru/8.3/MDClasses" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:cmi="http://v8.1c.ru/8.2/managed-application/cmi" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xen="http://v8.1c.ru/8.3/xcf/enums" xmlns:xpr="http://v8.1c.ru/8.3/xcf/predef" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.20">
+	<InformationRegister uuid="3a491048-1bed-4e64-bef9-6d6230cc6490">
+		<InternalInfo>
+			<xr:GeneratedType name="InformationRegisterRecord.дс_РегулярноПотребляемыеМатериалы" category="Record">
+				<xr:TypeId>d01f2e4c-35b0-4b28-8a92-4bb6434b1156</xr:TypeId>
+				<xr:ValueId>9570bc58-361f-4626-b087-0bfdbd320898</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="InformationRegisterManager.дс_РегулярноПотребляемыеМатериалы" category="Manager">
+				<xr:TypeId>bec8c54a-b9e1-4281-b6e1-e1cea78fdf1a</xr:TypeId>
+				<xr:ValueId>e70d1688-5165-4c9c-80e3-6d46e4e72234</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="InformationRegisterSelection.дс_РегулярноПотребляемыеМатериалы" category="Selection">
+				<xr:TypeId>52a20ab9-e85e-4e0b-b519-228581b56a10</xr:TypeId>
+				<xr:ValueId>c399cc14-75e0-4698-b203-2b48a47818f5</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="InformationRegisterList.дс_РегулярноПотребляемыеМатериалы" category="List">
+				<xr:TypeId>2fe33a5a-e4d9-4de9-93f1-539066f43cab</xr:TypeId>
+				<xr:ValueId>13377f7c-7a9f-4288-9721-8e3487307d66</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="InformationRegisterRecordSet.дс_РегулярноПотребляемыеМатериалы" category="RecordSet">
+				<xr:TypeId>7345a752-f4aa-41a3-9179-efdc81dd89fa</xr:TypeId>
+				<xr:ValueId>8ae6c943-b4ea-44e3-ab73-e8ad2885be52</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="InformationRegisterRecordKey.дс_РегулярноПотребляемыеМатериалы" category="RecordKey">
+				<xr:TypeId>31acb564-2d04-467c-afe8-6d3bf4e368e6</xr:TypeId>
+				<xr:ValueId>505597d9-fbf0-4a9e-ac2d-4fcca5917731</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="InformationRegisterRecordManager.дс_РегулярноПотребляемыеМатериалы" category="RecordManager">
+				<xr:TypeId>713c9d54-bb49-43a6-a068-180077739f43</xr:TypeId>
+				<xr:ValueId>eefa13dd-324f-4632-824a-dc3103bb8bbb</xr:ValueId>
+			</xr:GeneratedType>
+		</InternalInfo>
+		<Properties>
+			<ObjectBelonging>Adopted</ObjectBelonging>
+			<Name>дс_РегулярноПотребляемыеМатериалы</Name>
+			<Comment/>
+			<ExtendedConfigurationObject>725cd48b-85e0-401a-8d27-8d2846b0d238</ExtendedConfigurationObject>
+			<InformationRegisterPeriodicity>Nonperiodical</InformationRegisterPeriodicity>
+			<WriteMode>Independent</WriteMode>
+		</Properties>
+		<ChildObjects/>
+	</InformationRegister>
+</MetaDataObject>

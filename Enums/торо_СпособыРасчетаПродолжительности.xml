@@ -1,0 +1,63 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<MetaDataObject xmlns="http://v8.1c.ru/8.3/MDClasses" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:cmi="http://v8.1c.ru/8.2/managed-application/cmi" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xen="http://v8.1c.ru/8.3/xcf/enums" xmlns:xpr="http://v8.1c.ru/8.3/xcf/predef" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.20">
+	<Enum uuid="403caaec-c134-424d-aebd-38e1e7b5e697">
+		<InternalInfo>
+			<xr:GeneratedType name="EnumRef.торо_СпособыРасчетаПродолжительности" category="Ref">
+				<xr:TypeId>662ec411-5687-4e15-ae55-16ccb6bedaef</xr:TypeId>
+				<xr:ValueId>8b2e14be-ca04-4e6f-bd95-f2668143623f</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="EnumManager.торо_СпособыРасчетаПродолжительности" category="Manager">
+				<xr:TypeId>296c36df-dae0-4a13-a650-263f05bf5710</xr:TypeId>
+				<xr:ValueId>762d7b7f-fc69-4471-b60e-2dd099e25699</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="EnumList.торо_СпособыРасчетаПродолжительности" category="List">
+				<xr:TypeId>db850b8b-ce56-4b13-a8d6-e016566916ce</xr:TypeId>
+				<xr:ValueId>b21a35be-74c4-44e0-9518-178c5f7295ff</xr:ValueId>
+			</xr:GeneratedType>
+		</InternalInfo>
+		<Properties>
+			<ObjectBelonging>Adopted</ObjectBelonging>
+			<Name>торо_СпособыРасчетаПродолжительности</Name>
+			<Comment/>
+			<ExtendedConfigurationObject>91603451-1eee-4403-9c8c-d594b840c92f</ExtendedConfigurationObject>
+		</Properties>
+		<ChildObjects>
+			<EnumValue uuid="ac344c2c-dabc-4631-935e-8705e07391aa">
+				<InternalInfo/>
+				<Properties>
+					<ObjectBelonging>Adopted</ObjectBelonging>
+					<Name>ПоНормамТрудозатрат</Name>
+					<Comment/>
+					<ExtendedConfigurationObject>70d9dc98-d6e2-47f5-9577-739dbff5b1a1</ExtendedConfigurationObject>
+				</Properties>
+			</EnumValue>
+			<EnumValue uuid="587a5e87-fa2e-4d2d-a96c-d75774babe97">
+				<InternalInfo/>
+				<Properties>
+					<ObjectBelonging>Adopted</ObjectBelonging>
+					<Name>ПроизвольноеЗначение</Name>
+					<Comment/>
+					<ExtendedConfigurationObject>f71f9cca-b257-4d79-974d-486e28238e9e</ExtendedConfigurationObject>
+				</Properties>
+			</EnumValue>
+			<EnumValue uuid="1b29962b-9e32-49c0-8c19-d6096967516d">
+				<InternalInfo/>
+				<Properties>
+					<ObjectBelonging>Adopted</ObjectBelonging>
+					<Name>ПоНормамВремениТехОпераций</Name>
+					<Comment/>
+					<ExtendedConfigurationObject>41236645-ba0a-4080-826f-a78992c2ff20</ExtendedConfigurationObject>
+				</Properties>
+			</EnumValue>
+			<EnumValue uuid="f0b821a6-e8a2-48f1-9281-024eeb85bd0e">
+				<InternalInfo/>
+				<Properties>
+					<ObjectBelonging>Adopted</ObjectBelonging>
+					<Name>ПоПродолжительностиОперацийРемонтов</Name>
+					<Comment/>
+					<ExtendedConfigurationObject>34a3af8f-4443-4e15-915d-fa75f1712d6c</ExtendedConfigurationObject>
+				</Properties>
+			</EnumValue>
+		</ChildObjects>
+	</Enum>
+</MetaDataObject>

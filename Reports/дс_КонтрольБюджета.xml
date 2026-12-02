@@ -1,0 +1,22 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<MetaDataObject xmlns="http://v8.1c.ru/8.3/MDClasses" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:cmi="http://v8.1c.ru/8.2/managed-application/cmi" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xen="http://v8.1c.ru/8.3/xcf/enums" xmlns:xpr="http://v8.1c.ru/8.3/xcf/predef" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.20">
+	<Report uuid="3df87fa5-79ca-4918-98a4-0c68a244719c">
+		<InternalInfo>
+			<xr:GeneratedType name="ReportObject.дс_КонтрольБюджета" category="Object">
+				<xr:TypeId>39c2eaa1-6f92-4728-95a6-da277a0929ec</xr:TypeId>
+				<xr:ValueId>69d9077d-714c-4ade-8f69-047abc2cce73</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="ReportManager.дс_КонтрольБюджета" category="Manager">
+				<xr:TypeId>e248bb32-d2bb-45f0-8f01-cdf9138b0984</xr:TypeId>
+				<xr:ValueId>980397c5-e7c9-465e-9a8c-836219756d06</xr:ValueId>
+			</xr:GeneratedType>
+		</InternalInfo>
+		<Properties>
+			<ObjectBelonging>Adopted</ObjectBelonging>
+			<Name>дс_КонтрольБюджета</Name>
+			<Comment/>
+			<ExtendedConfigurationObject>181d961d-3d8b-472a-837f-66ba791b4237</ExtendedConfigurationObject>
+		</Properties>
+		<ChildObjects/>
+	</Report>
+</MetaDataObject>

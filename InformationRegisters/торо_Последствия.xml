@@ -1,0 +1,46 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<MetaDataObject xmlns="http://v8.1c.ru/8.3/MDClasses" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:cmi="http://v8.1c.ru/8.2/managed-application/cmi" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xen="http://v8.1c.ru/8.3/xcf/enums" xmlns:xpr="http://v8.1c.ru/8.3/xcf/predef" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.20">
+	<InformationRegister uuid="bbf4e918-9324-4f40-bfdf-2d5b2f055351">
+		<InternalInfo>
+			<xr:GeneratedType name="InformationRegisterRecord.торо_Последствия" category="Record">
+				<xr:TypeId>ca35e852-5ad1-4ffa-98ca-c00acf8b0c88</xr:TypeId>
+				<xr:ValueId>e2b0d9ea-3eaa-4641-a711-f57ca8ec44fa</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="InformationRegisterManager.торо_Последствия" category="Manager">
+				<xr:TypeId>b1141cdb-5ba8-401b-b71f-4d8dac85345c</xr:TypeId>
+				<xr:ValueId>ff2bcb14-fc87-4012-a057-00ec9d7bd766</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="InformationRegisterSelection.торо_Последствия" category="Selection">
+				<xr:TypeId>f7d500bf-7f1d-4ae4-b740-db21e1602063</xr:TypeId>
+				<xr:ValueId>0b908749-3244-4ddb-892e-027230160697</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="InformationRegisterList.торо_Последствия" category="List">
+				<xr:TypeId>7c04b896-870a-47b5-b275-cfe0eb96deee</xr:TypeId>
+				<xr:ValueId>b4f9b555-5862-4159-ab5e-57e8aad15e9e</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="InformationRegisterRecordSet.торо_Последствия" category="RecordSet">
+				<xr:TypeId>ca51069e-6d30-4ed8-acb3-29eabe8f96fd</xr:TypeId>
+				<xr:ValueId>ed4adfe7-f20a-421d-b31a-983cd5deefd7</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="InformationRegisterRecordKey.торо_Последствия" category="RecordKey">
+				<xr:TypeId>a68219fa-05d1-4024-a00d-9d519463f0e9</xr:TypeId>
+				<xr:ValueId>d74568d4-1c87-4982-ba92-b00c8f8b4b6a</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="InformationRegisterRecordManager.торо_Последствия" category="RecordManager">
+				<xr:TypeId>ed96fa64-d3bf-4af7-b1e5-d4cbd0f4d851</xr:TypeId>
+				<xr:ValueId>d85c5ecb-ff5e-4a3c-89ad-8b4566c9887c</xr:ValueId>
+			</xr:GeneratedType>
+		</InternalInfo>
+		<Properties>
+			<ObjectBelonging>Adopted</ObjectBelonging>
+			<Name>торо_Последствия</Name>
+			<Comment/>
+			<ExtendedConfigurationObject>26fa38f6-2cee-4c87-bac3-27240ed396e3</ExtendedConfigurationObject>
+			<InformationRegisterPeriodicity>Nonperiodical</InformationRegisterPeriodicity>
+			<WriteMode>Independent</WriteMode>
+		</Properties>
+		<ChildObjects>
+			<Form>ФормаСписка</Form>
+		</ChildObjects>
+	</InformationRegister>
+</MetaDataObject>

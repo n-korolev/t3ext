@@ -1,0 +1,41 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<MetaDataObject xmlns="http://v8.1c.ru/8.3/MDClasses" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:cmi="http://v8.1c.ru/8.2/managed-application/cmi" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xen="http://v8.1c.ru/8.3/xcf/enums" xmlns:xpr="http://v8.1c.ru/8.3/xcf/predef" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.20">
+	<Document uuid="0080f6f3-8ba6-46db-b53c-8469d984f421">
+		<InternalInfo>
+			<xr:GeneratedType name="DocumentObject.торо_УчетНаработкиОборудования" category="Object">
+				<xr:TypeId>19befd16-35c7-41c9-ae62-dbb5086bda33</xr:TypeId>
+				<xr:ValueId>f3f712fa-961c-41b4-b5f2-94644c98ab03</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="DocumentRef.торо_УчетНаработкиОборудования" category="Ref">
+				<xr:TypeId>5215e9cb-62fa-411d-b369-7c4df528c1ff</xr:TypeId>
+				<xr:ValueId>aafd68a4-066d-4911-8690-26ce58bb0e3b</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="DocumentSelection.торо_УчетНаработкиОборудования" category="Selection">
+				<xr:TypeId>afa23c39-30be-48b7-a133-f5b8f9b1fe74</xr:TypeId>
+				<xr:ValueId>381bd7f7-5d80-44a6-a5eb-b6e9e7b497e5</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="DocumentList.торо_УчетНаработкиОборудования" category="List">
+				<xr:TypeId>85629b6b-35e5-4989-9920-6dc26cf93680</xr:TypeId>
+				<xr:ValueId>2cafc594-b7ef-443f-a508-2656a90515c7</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="DocumentManager.торо_УчетНаработкиОборудования" category="Manager">
+				<xr:TypeId>c8d723d0-2c65-4c8f-8b5f-8877c0a676e9</xr:TypeId>
+				<xr:ValueId>658d63f7-4d2f-48f2-981b-7ba9334601fb</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:PropertyState>
+				<xr:Property>ObjectModule</xr:Property>
+				<xr:State>Extended</xr:State>
+			</xr:PropertyState>
+		</InternalInfo>
+		<Properties>
+			<ObjectBelonging>Adopted</ObjectBelonging>
+			<Name>торо_УчетНаработкиОборудования</Name>
+			<Comment/>
+			<ExtendedConfigurationObject>f6d4f225-886e-46da-a5b3-a818328b1e21</ExtendedConfigurationObject>
+			<RegisterRecords/>
+		</Properties>
+		<ChildObjects>
+			<Form>ФормаДокумента</Form>
+		</ChildObjects>
+	</Document>
+</MetaDataObject>

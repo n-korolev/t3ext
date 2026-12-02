@@ -1,0 +1,44 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<MetaDataObject xmlns="http://v8.1c.ru/8.3/MDClasses" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:cmi="http://v8.1c.ru/8.2/managed-application/cmi" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xen="http://v8.1c.ru/8.3/xcf/enums" xmlns:xpr="http://v8.1c.ru/8.3/xcf/predef" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.20">
+	<InformationRegister uuid="7cf6a3a6-ec47-49f5-a981-e7e1ad54cd1b">
+		<InternalInfo>
+			<xr:GeneratedType name="InformationRegisterRecord.дс_МестонахождениеОР" category="Record">
+				<xr:TypeId>4be3a877-21fa-4cc6-8eee-8491426a9292</xr:TypeId>
+				<xr:ValueId>b764ad25-34de-4bca-a829-3de6437796ee</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="InformationRegisterManager.дс_МестонахождениеОР" category="Manager">
+				<xr:TypeId>6b69110e-6a0b-4747-b96f-49dee76166af</xr:TypeId>
+				<xr:ValueId>ce72234e-93c0-43af-a331-33b8b76d2592</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="InformationRegisterSelection.дс_МестонахождениеОР" category="Selection">
+				<xr:TypeId>67291171-ea92-4a4d-af5a-d7af7da4fef5</xr:TypeId>
+				<xr:ValueId>b0d6b1b3-13a0-4601-a3d9-999016446403</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="InformationRegisterList.дс_МестонахождениеОР" category="List">
+				<xr:TypeId>2f2ff14b-ccfa-4bd9-94f0-5f107eecc2ac</xr:TypeId>
+				<xr:ValueId>5cc7528d-4faa-4fa5-ae32-8439b1872aa1</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="InformationRegisterRecordSet.дс_МестонахождениеОР" category="RecordSet">
+				<xr:TypeId>7d8723a2-dfbd-40e4-af6e-07b2ab3dec03</xr:TypeId>
+				<xr:ValueId>a69871b5-798a-4a34-852d-984ec7d80ca4</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="InformationRegisterRecordKey.дс_МестонахождениеОР" category="RecordKey">
+				<xr:TypeId>e70e5f80-ee73-45fa-88d1-891e45216e8e</xr:TypeId>
+				<xr:ValueId>174669ac-7700-44e1-872d-803e14da1b05</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="InformationRegisterRecordManager.дс_МестонахождениеОР" category="RecordManager">
+				<xr:TypeId>fee5842f-6954-4f02-9100-40c0f6aad97b</xr:TypeId>
+				<xr:ValueId>dc1b985d-39da-490f-82e9-c122c5c6c082</xr:ValueId>
+			</xr:GeneratedType>
+		</InternalInfo>
+		<Properties>
+			<ObjectBelonging>Adopted</ObjectBelonging>
+			<Name>дс_МестонахождениеОР</Name>
+			<Comment/>
+			<ExtendedConfigurationObject>950635d1-15c2-4582-aaa9-22b152fe1b3e</ExtendedConfigurationObject>
+			<InformationRegisterPeriodicity>Second</InformationRegisterPeriodicity>
+			<WriteMode>Independent</WriteMode>
+		</Properties>
+		<ChildObjects/>
+	</InformationRegister>
+</MetaDataObject>

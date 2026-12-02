@@ -1,0 +1,36 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<MetaDataObject xmlns="http://v8.1c.ru/8.3/MDClasses" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:cmi="http://v8.1c.ru/8.2/managed-application/cmi" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xen="http://v8.1c.ru/8.3/xcf/enums" xmlns:xpr="http://v8.1c.ru/8.3/xcf/predef" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.20">
+	<Catalog uuid="546e100c-eca0-44b2-9bd2-371e5ec6c03e">
+		<InternalInfo>
+			<xr:GeneratedType name="CatalogObject.торо_КатегорииТяжестиПоследствий" category="Object">
+				<xr:TypeId>b9ba859d-ef29-4630-af09-7300f0cf23c5</xr:TypeId>
+				<xr:ValueId>32da694a-7fb9-42b4-95b7-ff3986475e30</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="CatalogRef.торо_КатегорииТяжестиПоследствий" category="Ref">
+				<xr:TypeId>9f5c343a-4485-430d-abc9-9bac599aafb8</xr:TypeId>
+				<xr:ValueId>7a292816-aa15-49a3-9690-2e8269c700de</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="CatalogSelection.торо_КатегорииТяжестиПоследствий" category="Selection">
+				<xr:TypeId>abd50227-bbdc-4dab-8758-b684594b2ae6</xr:TypeId>
+				<xr:ValueId>9e1c3f05-3189-4882-9b72-754b8a8bc107</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="CatalogList.торо_КатегорииТяжестиПоследствий" category="List">
+				<xr:TypeId>1bc477b6-8e6b-4a5b-9800-0ca2577bbad5</xr:TypeId>
+				<xr:ValueId>a4c9fb51-7db2-420b-b24f-5827589339a4</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="CatalogManager.торо_КатегорииТяжестиПоследствий" category="Manager">
+				<xr:TypeId>c19b6ad0-4ca1-413f-85fb-79e2f15e75a9</xr:TypeId>
+				<xr:ValueId>bb07dbc1-5ed0-4d51-bfc4-eaeaed0216a3</xr:ValueId>
+			</xr:GeneratedType>
+		</InternalInfo>
+		<Properties>
+			<ObjectBelonging>Adopted</ObjectBelonging>
+			<Name>торо_КатегорииТяжестиПоследствий</Name>
+			<Comment/>
+			<ExtendedConfigurationObject>2232cf11-5364-478b-a6f7-ab7b1fae92d7</ExtendedConfigurationObject>
+		</Properties>
+		<ChildObjects>
+			<Form>ФормаСписка</Form>
+		</ChildObjects>
+	</Catalog>
+</MetaDataObject>

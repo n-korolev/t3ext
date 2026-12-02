@@ -1,0 +1,34 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<MetaDataObject xmlns="http://v8.1c.ru/8.3/MDClasses" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:cmi="http://v8.1c.ru/8.2/managed-application/cmi" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xen="http://v8.1c.ru/8.3/xcf/enums" xmlns:xpr="http://v8.1c.ru/8.3/xcf/predef" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.20">
+	<Catalog uuid="ad23df8e-ab27-4855-9b8a-f5665aab3696">
+		<InternalInfo>
+			<xr:GeneratedType name="CatalogObject.торо_ПричиныЗакрытияЗаявок" category="Object">
+				<xr:TypeId>865760c1-b631-4884-8733-0662b3d33b48</xr:TypeId>
+				<xr:ValueId>6be8d972-7512-47c1-b845-7ed040e11d2b</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="CatalogRef.торо_ПричиныЗакрытияЗаявок" category="Ref">
+				<xr:TypeId>9c93d142-daba-4385-a2b2-54a620aed3d0</xr:TypeId>
+				<xr:ValueId>c7c5307b-8595-4486-99cc-060fb819508c</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="CatalogSelection.торо_ПричиныЗакрытияЗаявок" category="Selection">
+				<xr:TypeId>b19d6a12-f604-4646-beed-8d87db16badc</xr:TypeId>
+				<xr:ValueId>604bf7e5-09d9-41f0-b1fb-dcd6bd5bcdb3</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="CatalogList.торо_ПричиныЗакрытияЗаявок" category="List">
+				<xr:TypeId>0af54e88-368f-4d29-b246-72a6995be8cc</xr:TypeId>
+				<xr:ValueId>5a7060fd-cd50-4d1e-97ad-a6d8ac55cc0d</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="CatalogManager.торо_ПричиныЗакрытияЗаявок" category="Manager">
+				<xr:TypeId>c39bf0ed-ee13-4fa3-83e3-c1ff5475167f</xr:TypeId>
+				<xr:ValueId>3ffa0b54-e00a-4c80-b5f3-e1c406423737</xr:ValueId>
+			</xr:GeneratedType>
+		</InternalInfo>
+		<Properties>
+			<ObjectBelonging>Adopted</ObjectBelonging>
+			<Name>торо_ПричиныЗакрытияЗаявок</Name>
+			<Comment/>
+			<ExtendedConfigurationObject>bf010217-2c58-4df1-a9de-7ec4570b2c30</ExtendedConfigurationObject>
+		</Properties>
+		<ChildObjects/>
+	</Catalog>
+</MetaDataObject>

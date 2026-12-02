@@ -1,0 +1,44 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<MetaDataObject xmlns="http://v8.1c.ru/8.3/MDClasses" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:cmi="http://v8.1c.ru/8.2/managed-application/cmi" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xen="http://v8.1c.ru/8.3/xcf/enums" xmlns:xpr="http://v8.1c.ru/8.3/xcf/predef" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.20">
+	<InformationRegister uuid="d452288a-a055-4a52-b5f9-418d0205931a">
+		<InternalInfo>
+			<xr:GeneratedType name="InformationRegisterRecord.дс_СостояниеСотрудниковОрганизаций" category="Record">
+				<xr:TypeId>ef5398e9-f780-480a-8f17-3da0034432c4</xr:TypeId>
+				<xr:ValueId>1d1b33de-fa12-48f8-9513-45ab57075f23</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="InformationRegisterManager.дс_СостояниеСотрудниковОрганизаций" category="Manager">
+				<xr:TypeId>2b30f1cf-a513-4352-a195-96ea21603bcc</xr:TypeId>
+				<xr:ValueId>26957c91-d3b4-48b7-93f1-7ca74f88bd73</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="InformationRegisterSelection.дс_СостояниеСотрудниковОрганизаций" category="Selection">
+				<xr:TypeId>a2c9ce7b-3eeb-4a01-af80-d589d42efe84</xr:TypeId>
+				<xr:ValueId>06ae38bb-935d-45df-a204-afa48ead4e35</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="InformationRegisterList.дс_СостояниеСотрудниковОрганизаций" category="List">
+				<xr:TypeId>952befaf-2871-480b-a4ed-15ecaacd459b</xr:TypeId>
+				<xr:ValueId>1455b02a-1dc0-41f6-8ede-a6553d155236</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="InformationRegisterRecordSet.дс_СостояниеСотрудниковОрганизаций" category="RecordSet">
+				<xr:TypeId>e9c4919c-bcf8-4b3b-a672-10888279c079</xr:TypeId>
+				<xr:ValueId>ddfc0073-c225-482c-a024-c31121cca088</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="InformationRegisterRecordKey.дс_СостояниеСотрудниковОрганизаций" category="RecordKey">
+				<xr:TypeId>5cc10431-920a-4fdb-a2c9-11edd3a165cc</xr:TypeId>
+				<xr:ValueId>ad9d8bc8-c951-448f-b087-fc3495afdcd2</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="InformationRegisterRecordManager.дс_СостояниеСотрудниковОрганизаций" category="RecordManager">
+				<xr:TypeId>25a9ebe1-a0fe-4ef8-b01a-0c335a0d9501</xr:TypeId>
+				<xr:ValueId>9e4961fd-7342-4e57-865e-577fa6c70d0b</xr:ValueId>
+			</xr:GeneratedType>
+		</InternalInfo>
+		<Properties>
+			<ObjectBelonging>Adopted</ObjectBelonging>
+			<Name>дс_СостояниеСотрудниковОрганизаций</Name>
+			<Comment/>
+			<ExtendedConfigurationObject>1138d681-5251-4c9f-ae59-641336eaf7a7</ExtendedConfigurationObject>
+			<InformationRegisterPeriodicity>RecorderPosition</InformationRegisterPeriodicity>
+			<WriteMode>RecorderSubordinate</WriteMode>
+		</Properties>
+		<ChildObjects/>
+	</InformationRegister>
+</MetaDataObject>

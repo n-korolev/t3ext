@@ -1,0 +1,44 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<MetaDataObject xmlns="http://v8.1c.ru/8.3/MDClasses" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:cmi="http://v8.1c.ru/8.2/managed-application/cmi" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xen="http://v8.1c.ru/8.3/xcf/enums" xmlns:xpr="http://v8.1c.ru/8.3/xcf/predef" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.20">
+	<InformationRegister uuid="5a737dc9-1552-447f-85b7-01adcfc66e1e">
+		<InternalInfo>
+			<xr:GeneratedType name="InformationRegisterRecord.дс_СпособыСогласованияДополнительные" category="Record">
+				<xr:TypeId>52d5d19f-ebce-4635-8ab4-84d8392ba7a7</xr:TypeId>
+				<xr:ValueId>0e5e78d8-924a-4941-973c-19407778e5d1</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="InformationRegisterManager.дс_СпособыСогласованияДополнительные" category="Manager">
+				<xr:TypeId>68edaa81-0b13-4a50-b94e-328570c28a61</xr:TypeId>
+				<xr:ValueId>657511fd-7822-47b5-a036-11127dee3d13</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="InformationRegisterSelection.дс_СпособыСогласованияДополнительные" category="Selection">
+				<xr:TypeId>5274647d-fcaf-4be8-b6bf-427965fa1a31</xr:TypeId>
+				<xr:ValueId>3470ea8f-ad22-4b77-8db0-b2c35864f19c</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="InformationRegisterList.дс_СпособыСогласованияДополнительные" category="List">
+				<xr:TypeId>926bd345-1b34-483c-9a73-e6b5316ebdc1</xr:TypeId>
+				<xr:ValueId>30ae270b-2e9f-4b31-8bfa-2a11de5af42a</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="InformationRegisterRecordSet.дс_СпособыСогласованияДополнительные" category="RecordSet">
+				<xr:TypeId>8a084ee5-583e-4ee4-9a84-6079ee3e5ed6</xr:TypeId>
+				<xr:ValueId>2b16c226-cf7b-4af3-8aa8-0c81668c5359</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="InformationRegisterRecordKey.дс_СпособыСогласованияДополнительные" category="RecordKey">
+				<xr:TypeId>424dd743-6492-4755-a6dc-fcf60931ffc7</xr:TypeId>
+				<xr:ValueId>e540f3ec-2546-48c8-a0af-0dded514298b</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="InformationRegisterRecordManager.дс_СпособыСогласованияДополнительные" category="RecordManager">
+				<xr:TypeId>7b7dbe5f-4fec-4450-ae53-d443cf93f620</xr:TypeId>
+				<xr:ValueId>488275d8-b39f-49ef-a123-2526f12ab456</xr:ValueId>
+			</xr:GeneratedType>
+		</InternalInfo>
+		<Properties>
+			<ObjectBelonging>Adopted</ObjectBelonging>
+			<Name>дс_СпособыСогласованияДополнительные</Name>
+			<Comment/>
+			<ExtendedConfigurationObject>e5b6e6e0-1923-4598-bbb9-76f506a8ecf9</ExtendedConfigurationObject>
+			<InformationRegisterPeriodicity>Nonperiodical</InformationRegisterPeriodicity>
+			<WriteMode>Independent</WriteMode>
+		</Properties>
+		<ChildObjects/>
+	</InformationRegister>
+</MetaDataObject>

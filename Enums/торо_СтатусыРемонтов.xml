@@ -1,0 +1,81 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<MetaDataObject xmlns="http://v8.1c.ru/8.3/MDClasses" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:cmi="http://v8.1c.ru/8.2/managed-application/cmi" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xen="http://v8.1c.ru/8.3/xcf/enums" xmlns:xpr="http://v8.1c.ru/8.3/xcf/predef" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.20">
+	<Enum uuid="57bf8def-3d9b-4ea3-ae42-d0165b44d302">
+		<InternalInfo>
+			<xr:GeneratedType name="EnumRef.торо_СтатусыРемонтов" category="Ref">
+				<xr:TypeId>48bcbcd5-f507-44b4-a776-b526690eec2b</xr:TypeId>
+				<xr:ValueId>da78a3fb-8e51-47ef-a121-08a1b4302120</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="EnumManager.торо_СтатусыРемонтов" category="Manager">
+				<xr:TypeId>06d51535-037c-47ab-83a8-030bd0e135f0</xr:TypeId>
+				<xr:ValueId>226566c1-9f68-46a8-9efa-f7d8fca8dcee</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="EnumList.торо_СтатусыРемонтов" category="List">
+				<xr:TypeId>9bdb8e05-bdb5-4a1b-92f0-35de6753a9bd</xr:TypeId>
+				<xr:ValueId>0563f2b3-78a5-4ada-9e9a-734b412922ec</xr:ValueId>
+			</xr:GeneratedType>
+		</InternalInfo>
+		<Properties>
+			<ObjectBelonging>Adopted</ObjectBelonging>
+			<Name>торо_СтатусыРемонтов</Name>
+			<Comment/>
+			<ExtendedConfigurationObject>5421fa36-8c8d-44c7-9b8b-bd0476e8ae5b</ExtendedConfigurationObject>
+		</Properties>
+		<ChildObjects>
+			<EnumValue uuid="30862034-6dfd-4602-b981-216bf6545647">
+				<InternalInfo/>
+				<Properties>
+					<ObjectBelonging>Adopted</ObjectBelonging>
+					<Name>Выполнен</Name>
+					<Comment/>
+					<ExtendedConfigurationObject>12013120-ddb7-448d-8a52-b1a0212dd9c4</ExtendedConfigurationObject>
+				</Properties>
+			</EnumValue>
+			<EnumValue uuid="348cfcdb-522f-4d9b-a09e-5d937dd60bd3">
+				<InternalInfo/>
+				<Properties>
+					<ObjectBelonging>Adopted</ObjectBelonging>
+					<Name>Зарегистрирован</Name>
+					<Comment/>
+					<ExtendedConfigurationObject>17242492-094d-4d6f-805a-a10d65fa8670</ExtendedConfigurationObject>
+				</Properties>
+			</EnumValue>
+			<EnumValue uuid="c13d1e78-843d-435b-9103-94575317edaf">
+				<InternalInfo/>
+				<Properties>
+					<ObjectBelonging>Adopted</ObjectBelonging>
+					<Name>ВозобновленоПослеОтказа</Name>
+					<Comment/>
+					<ExtendedConfigurationObject>62ccdc8a-74d4-48f3-bfc6-e3928a0ae7cb</ExtendedConfigurationObject>
+				</Properties>
+			</EnumValue>
+			<EnumValue uuid="46c4a500-05ef-4363-a32a-14c43d0bd61c">
+				<InternalInfo/>
+				<Properties>
+					<ObjectBelonging>Adopted</ObjectBelonging>
+					<Name>ВРаботе</Name>
+					<Comment/>
+					<ExtendedConfigurationObject>98250776-0b95-4be4-aa3a-ad6064263277</ExtendedConfigurationObject>
+				</Properties>
+			</EnumValue>
+			<EnumValue uuid="2ce7043c-2353-4439-9c47-0ceb2efd7d81">
+				<InternalInfo/>
+				<Properties>
+					<ObjectBelonging>Adopted</ObjectBelonging>
+					<Name>ОтказПодразделения</Name>
+					<Comment/>
+					<ExtendedConfigurationObject>97ff8156-77b5-45f9-93d6-665a3335a2bf</ExtendedConfigurationObject>
+				</Properties>
+			</EnumValue>
+			<EnumValue uuid="76a8ee27-d7a1-4a69-9e8e-2790c89db674">
+				<InternalInfo/>
+				<Properties>
+					<ObjectBelonging>Adopted</ObjectBelonging>
+					<Name>ОтказИсполнителя</Name>
+					<Comment/>
+					<ExtendedConfigurationObject>91bc17f5-8b7c-487f-8759-3e891929fcc6</ExtendedConfigurationObject>
+				</Properties>
+			</EnumValue>
+		</ChildObjects>
+	</Enum>
+</MetaDataObject>

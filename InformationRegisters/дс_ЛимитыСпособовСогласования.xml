@@ -1,0 +1,44 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<MetaDataObject xmlns="http://v8.1c.ru/8.3/MDClasses" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:cmi="http://v8.1c.ru/8.2/managed-application/cmi" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xen="http://v8.1c.ru/8.3/xcf/enums" xmlns:xpr="http://v8.1c.ru/8.3/xcf/predef" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.20">
+	<InformationRegister uuid="a51af390-c6ae-41ae-a014-1d4e453a7826">
+		<InternalInfo>
+			<xr:GeneratedType name="InformationRegisterRecord.дс_ЛимитыСпособовСогласования" category="Record">
+				<xr:TypeId>06a26d88-4632-496e-a022-3fc1dbea3452</xr:TypeId>
+				<xr:ValueId>5c646427-3e3c-409b-a80f-676735ac0de3</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="InformationRegisterManager.дс_ЛимитыСпособовСогласования" category="Manager">
+				<xr:TypeId>cf9db3d4-8b0e-4641-859a-6a10c60a8f6e</xr:TypeId>
+				<xr:ValueId>898727b8-3f7c-411e-933c-650aae5eb439</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="InformationRegisterSelection.дс_ЛимитыСпособовСогласования" category="Selection">
+				<xr:TypeId>8f65087d-797d-46fb-b5ec-5858200cbf25</xr:TypeId>
+				<xr:ValueId>b588ae07-40e0-45eb-b226-ccb1e70f1ae1</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="InformationRegisterList.дс_ЛимитыСпособовСогласования" category="List">
+				<xr:TypeId>bfb9e818-1393-4af6-bf11-b5a1ef752da8</xr:TypeId>
+				<xr:ValueId>a45fe56b-7872-469b-83dd-b69b6943cab5</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="InformationRegisterRecordSet.дс_ЛимитыСпособовСогласования" category="RecordSet">
+				<xr:TypeId>ed6734cc-2149-4669-ba22-9e3bfdcb73fd</xr:TypeId>
+				<xr:ValueId>b789b138-c4ed-46d9-b12d-65df857d23bf</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="InformationRegisterRecordKey.дс_ЛимитыСпособовСогласования" category="RecordKey">
+				<xr:TypeId>302fafe3-d71d-4977-97ce-5389cb8b5bd6</xr:TypeId>
+				<xr:ValueId>6701535a-cf15-4dd9-8951-b2f009cf8a86</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="InformationRegisterRecordManager.дс_ЛимитыСпособовСогласования" category="RecordManager">
+				<xr:TypeId>e7c2e534-464f-4a88-9df3-90ee7041fc1e</xr:TypeId>
+				<xr:ValueId>60071b78-b5bd-4ce8-9fbb-b5e54d0f1f8c</xr:ValueId>
+			</xr:GeneratedType>
+		</InternalInfo>
+		<Properties>
+			<ObjectBelonging>Adopted</ObjectBelonging>
+			<Name>дс_ЛимитыСпособовСогласования</Name>
+			<Comment/>
+			<ExtendedConfigurationObject>dd0a6f15-ba06-44c6-aef3-a1cb46c702e5</ExtendedConfigurationObject>
+			<InformationRegisterPeriodicity>Nonperiodical</InformationRegisterPeriodicity>
+			<WriteMode>Independent</WriteMode>
+		</Properties>
+		<ChildObjects/>
+	</InformationRegister>
+</MetaDataObject>

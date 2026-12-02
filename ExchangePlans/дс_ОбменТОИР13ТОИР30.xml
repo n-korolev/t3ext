@@ -1,0 +1,35 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<MetaDataObject xmlns="http://v8.1c.ru/8.3/MDClasses" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:cmi="http://v8.1c.ru/8.2/managed-application/cmi" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xen="http://v8.1c.ru/8.3/xcf/enums" xmlns:xpr="http://v8.1c.ru/8.3/xcf/predef" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.20">
+	<ExchangePlan uuid="06140fc8-4a95-4815-8e34-40687e1a2ea8">
+		<InternalInfo>
+			<xr:ThisNode>86958f29-b34c-4c9e-96ee-b039e3ebb70f</xr:ThisNode>
+			<xr:GeneratedType name="ExchangePlanObject.дс_ОбменТОИР13ТОИР30" category="Object">
+				<xr:TypeId>9d7209da-7b28-4fb6-9da3-e1088dd80527</xr:TypeId>
+				<xr:ValueId>91dc30d2-fb39-4a33-9ce4-091235a3db28</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="ExchangePlanRef.дс_ОбменТОИР13ТОИР30" category="Ref">
+				<xr:TypeId>7e027171-a347-432c-9ecf-21706c86dd97</xr:TypeId>
+				<xr:ValueId>aa3ebbb8-89dc-4969-b45c-e23e09722fca</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="ExchangePlanSelection.дс_ОбменТОИР13ТОИР30" category="Selection">
+				<xr:TypeId>e1f45fe3-3f47-40e1-a62f-b4869b6a80e3</xr:TypeId>
+				<xr:ValueId>ffdffe74-f744-48d2-b7ef-699f5440da22</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="ExchangePlanList.дс_ОбменТОИР13ТОИР30" category="List">
+				<xr:TypeId>e76b003c-468d-417a-b97f-71c0e6e1ef32</xr:TypeId>
+				<xr:ValueId>29fb3aa2-5675-4906-90da-3105f141e2bf</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="ExchangePlanManager.дс_ОбменТОИР13ТОИР30" category="Manager">
+				<xr:TypeId>9c45f4a5-38c2-4fc0-a54c-fa7ecdf71870</xr:TypeId>
+				<xr:ValueId>51ab6814-bc6d-4d32-9689-41334e0e39af</xr:ValueId>
+			</xr:GeneratedType>
+		</InternalInfo>
+		<Properties>
+			<ObjectBelonging>Adopted</ObjectBelonging>
+			<Name>дс_ОбменТОИР13ТОИР30</Name>
+			<Comment/>
+			<ExtendedConfigurationObject>74683437-752c-4303-99a1-7eea44a15355</ExtendedConfigurationObject>
+		</Properties>
+		<ChildObjects/>
+	</ExchangePlan>
+</MetaDataObject>

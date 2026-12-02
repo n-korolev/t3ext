@@ -1,0 +1,3972 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<Form xmlns="http://v8.1c.ru/8.3/xcf/logform" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:dcscor="http://v8.1c.ru/8.1/data-composition-system/core" xmlns:dcssch="http://v8.1c.ru/8.1/data-composition-system/schema" xmlns:dcsset="http://v8.1c.ru/8.1/data-composition-system/settings" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.20">
+	<AutoTitle>false</AutoTitle>
+	<VerticalScroll>useIfNecessary</VerticalScroll>
+	<AutoTime>DontUse</AutoTime>
+	<UsePostingMode>Auto</UsePostingMode>
+	<RepostOnWrite>true</RepostOnWrite>
+	<AutoCommandBar name="ФормаКоманднаяПанель" id="-1">
+		<ChildItems>
+			<Popup name="ПодменюСоздатьНаОсновании" id="624">
+				<Title>
+					<v8:item>
+						<v8:lang>ru</v8:lang>
+						<v8:content>Создать на основании</v8:content>
+					</v8:item>
+				</Title>
+				<ToolTip>
+					<v8:item>
+						<v8:lang>ru</v8:lang>
+						<v8:content>Создать на основании</v8:content>
+					</v8:item>
+				</ToolTip>
+				<Representation>Text</Representation>
+				<ExtendedTooltip name="ПодменюСоздатьНаОснованииРасширеннаяПодсказка" id="625"/>
+			</Popup>
+			<ButtonGroup name="ФормаГлобальныеКоманды" id="626">
+				<Title>
+					<v8:item>
+						<v8:lang>ru</v8:lang>
+						<v8:content>Форма глобальные команды</v8:content>
+					</v8:item>
+				</Title>
+				<ToolTip>
+					<v8:item>
+						<v8:lang>ru</v8:lang>
+						<v8:content>Форма глобальные команды</v8:content>
+					</v8:item>
+				</ToolTip>
+				<CommandSource>FormCommandPanelGlobalCommands</CommandSource>
+				<ExtendedTooltip name="ФормаГлобальныеКомандыРасширеннаяПодсказка" id="627"/>
+			</ButtonGroup>
+			<Button name="ФормаУстановитьОценкуРМ" id="233">
+				<Type>CommandBarButton</Type>
+				<CommandName>0</CommandName>
+				<ExtendedTooltip name="ФормаУстановитьОценкуРМРасширеннаяПодсказка" id="234"/>
+			</Button>
+			<Button name="Форма4РассчитатьВФоновомРежиме" id="697">
+				<Type>CommandBarButton</Type>
+				<CommandName>0</CommandName>
+				<ExtendedTooltip name="Форма4РассчитатьВФоновомРежимеРасширеннаяПодсказка" id="698"/>
+			</Button>
+		</ChildItems>
+	</AutoCommandBar>
+	<Events>
+		<Event name="OnCreateAtServer" callType="After">дс_ПриСозданииНаСервереПосле</Event>
+	</Events>
+	<ChildItems>
+		<UsualGroup name="ДатаИНомер" id="119">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Дата и номер</v8:content>
+				</v8:item>
+			</Title>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Дата и номер</v8:content>
+				</v8:item>
+			</ToolTip>
+			<Behavior>Usual</Behavior>
+			<ShowTitle>false</ShowTitle>
+			<ExtendedTooltip name="ДатаИНомерРасширеннаяПодсказка" id="120"/>
+			<ChildItems>
+				<UsualGroup name="Группа4" id="547">
+					<Group>Horizontal</Group>
+					<Behavior>Usual</Behavior>
+					<Representation>None</Representation>
+					<ShowTitle>false</ShowTitle>
+					<ExtendedTooltip name="Группа4РасширеннаяПодсказка" id="548"/>
+					<ChildItems>
+						<InputField name="Номер" id="1">
+							<EditMode>EnterOnInput</EditMode>
+							<Width>8</Width>
+							<HorizontalStretch>false</HorizontalStretch>
+							<ContextMenu name="НомерКонтекстноеМеню" id="2"/>
+							<ExtendedTooltip name="НомерРасширеннаяПодсказка" id="3"/>
+						</InputField>
+						<InputField name="Дата" id="4">
+							<Title>
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>от</v8:content>
+								</v8:item>
+							</Title>
+							<EditMode>EnterOnInput</EditMode>
+							<Width>14</Width>
+							<ContextMenu name="ДатаКонтекстноеМеню" id="5"/>
+							<ExtendedTooltip name="ДатаРасширеннаяПодсказка" id="6"/>
+						</InputField>
+					</ChildItems>
+				</UsualGroup>
+				<UsualGroup name="Группа7" id="549">
+					<Group>Horizontal</Group>
+					<Behavior>Usual</Behavior>
+					<Representation>None</Representation>
+					<ShowTitle>false</ShowTitle>
+					<ExtendedTooltip name="Группа7РасширеннаяПодсказка" id="550"/>
+					<ChildItems>
+						<InputField name="ДатаПланирования" id="7">
+							<EditMode>EnterOnInput</EditMode>
+							<Width>10</Width>
+							<ContextMenu name="ДатаПланированияКонтекстноеМеню" id="8"/>
+							<ExtendedTooltip name="ДатаПланированияРасширеннаяПодсказка" id="9"/>
+						</InputField>
+						<InputField name="КоличествоПериодов" id="10">
+							<Title>
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>Продолжительность</v8:content>
+								</v8:item>
+							</Title>
+							<EditMode>EnterOnInput</EditMode>
+							<Width>3</Width>
+							<ContextMenu name="КоличествоПериодовКонтекстноеМеню" id="11"/>
+							<ExtendedTooltip name="КоличествоПериодовРасширеннаяПодсказка" id="12"/>
+						</InputField>
+						<InputField name="ПериодичностьДетализации" id="22">
+							<TitleLocation>None</TitleLocation>
+							<EditMode>EnterOnInput</EditMode>
+							<Width>10</Width>
+							<ContextMenu name="ПериодичностьДетализацииКонтекстноеМеню" id="23"/>
+							<ExtendedTooltip name="ПериодичностьДетализацииРасширеннаяПодсказка" id="24"/>
+						</InputField>
+						<Button name="РассчитатьПараметрыГрафика" id="603">
+							<Type>UsualButton</Type>
+							<CommandName>0</CommandName>
+							<ExtendedTooltip name="РассчитатьПараметрыГрафикаРасширеннаяПодсказка" id="604"/>
+						</Button>
+						<InputField name="ВидОперации" id="621">
+							<Visible>false</Visible>
+							<ContextMenu name="ВидОперацииКонтекстноеМеню" id="622"/>
+							<ExtendedTooltip name="ВидОперацииРасширеннаяПодсказка" id="623"/>
+						</InputField>
+					</ChildItems>
+				</UsualGroup>
+			</ChildItems>
+		</UsualGroup>
+		<InputField name="Ссылка" id="228">
+			<UserVisible>
+				<xr:Common>false</xr:Common>
+			</UserVisible>
+			<AutoMaxWidth>false</AutoMaxWidth>
+			<ContextMenu name="СсылкаКонтекстноеМеню" id="229"/>
+			<ExtendedTooltip name="СсылкаРасширеннаяПодсказка" id="230"/>
+		</InputField>
+		<UsualGroup name="ГруппаОрганизацияПодразделениеОтбор" id="545">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Группа организация подразделение отбор</v8:content>
+				</v8:item>
+			</Title>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Группа организация подразделение отбор</v8:content>
+				</v8:item>
+			</ToolTip>
+			<Group>Vertical</Group>
+			<Behavior>Usual</Behavior>
+			<Representation>None</Representation>
+			<ShowTitle>false</ShowTitle>
+			<ExtendedTooltip name="ГруппаОрганизацияПодразделениеОтборРасширеннаяПодсказка" id="546"/>
+			<ChildItems>
+				<UsualGroup name="ОрганизацияИПодразделение" id="121">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Организация и подразделение</v8:content>
+						</v8:item>
+					</Title>
+					<ToolTip>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Организация и подразделение</v8:content>
+						</v8:item>
+					</ToolTip>
+					<Group>Horizontal</Group>
+					<Behavior>Usual</Behavior>
+					<Representation>None</Representation>
+					<United>false</United>
+					<ShowTitle>false</ShowTitle>
+					<ExtendedTooltip name="ОрганизацияИПодразделениеРасширеннаяПодсказка" id="122"/>
+					<ChildItems>
+						<InputField name="Организация" id="16">
+							<EditMode>EnterOnInput</EditMode>
+							<AutoMaxWidth>false</AutoMaxWidth>
+							<ContextMenu name="ОрганизацияКонтекстноеМеню" id="17"/>
+							<ExtendedTooltip name="ОрганизацияРасширеннаяПодсказка" id="18"/>
+						</InputField>
+						<InputField name="Подразделение" id="37">
+							<EditMode>EnterOnInput</EditMode>
+							<AutoMaxWidth>false</AutoMaxWidth>
+							<ContextMenu name="ПодразделениеКонтекстноеМеню" id="38"/>
+							<ExtendedTooltip name="ПодразделениеРасширеннаяПодсказка" id="39"/>
+						</InputField>
+					</ChildItems>
+				</UsualGroup>
+				<UsualGroup name="ПараметрыОтбора" id="525">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Параметры отбора</v8:content>
+						</v8:item>
+					</Title>
+					<ToolTip>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Параметры отбора</v8:content>
+						</v8:item>
+					</ToolTip>
+					<Group>Horizontal</Group>
+					<Behavior>Usual</Behavior>
+					<Representation>None</Representation>
+					<United>false</United>
+					<ShowTitle>false</ShowTitle>
+					<ExtendedTooltip name="ПараметрыОтбораРасширеннаяПодсказка" id="526"/>
+					<ChildItems>
+						<InputField name="ОрганизацияВладелец" id="522">
+							<AutoMaxWidth>false</AutoMaxWidth>
+							<ContextMenu name="ОрганизацияВладелецКонтекстноеМеню" id="523"/>
+							<ExtendedTooltip name="ОрганизацияВладелецРасширеннаяПодсказка" id="524"/>
+						</InputField>
+						<InputField name="ПодразделениеВладелец" id="527">
+							<AutoMaxWidth>false</AutoMaxWidth>
+							<ContextMenu name="ПодразделениеВладелецКонтекстноеМеню" id="528"/>
+							<ExtendedTooltip name="ПодразделениеВладелецРасширеннаяПодсказка" id="529"/>
+						</InputField>
+					</ChildItems>
+				</UsualGroup>
+			</ChildItems>
+		</UsualGroup>
+		<CheckBoxField name="ФлагВыводДиаграммы" id="25">
+			<Visible>false</Visible>
+			<EditMode>EnterOnInput</EditMode>
+			<CheckBoxType>Auto</CheckBoxType>
+			<ContextMenu name="ФлагВыводДиаграммыКонтекстноеМеню" id="26"/>
+			<ExtendedTooltip name="ФлагВыводДиаграммыРасширеннаяПодсказка" id="27"/>
+		</CheckBoxField>
+		<InputField name="ДокументОснование" id="34">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Уточняемый план-график</v8:content>
+				</v8:item>
+			</Title>
+			<EditMode>EnterOnInput</EditMode>
+			<AutoMaxWidth>false</AutoMaxWidth>
+			<ChoiceHistoryOnInput>DontUse</ChoiceHistoryOnInput>
+			<ContextMenu name="ДокументОснованиеКонтекстноеМеню" id="35"/>
+			<ExtendedTooltip name="ДокументОснованиеРасширеннаяПодсказка" id="36"/>
+		</InputField>
+		<UsualGroup name="ГруппаСтатусСогласования" id="249">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Группа статус согласования</v8:content>
+				</v8:item>
+			</Title>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Группа статус согласования</v8:content>
+				</v8:item>
+			</ToolTip>
+			<Group>Horizontal</Group>
+			<Behavior>Usual</Behavior>
+			<ShowTitle>false</ShowTitle>
+			<ExtendedTooltip name="ГруппаСтатусСогласованияРасширеннаяПодсказка" id="250"/>
+		</UsualGroup>
+		<Pages name="Страницы" id="40">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Страницы</v8:content>
+				</v8:item>
+			</Title>
+			<PagesRepresentation>TabsOnTop</PagesRepresentation>
+			<ExtendedTooltip name="СтраницыРасширеннаяПодсказка" id="41"/>
+			<ChildItems>
+				<Page name="ГруппаПланГрафикППР" id="42">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>План-график ППР</v8:content>
+						</v8:item>
+					</Title>
+					<ToolTip>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Группа план график ППР</v8:content>
+						</v8:item>
+					</ToolTip>
+					<ExtendedTooltip name="ГруппаПланГрафикППРРасширеннаяПодсказка" id="43"/>
+					<ChildItems>
+						<UsualGroup name="Группа1" id="145">
+							<Title>
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>Дерево и план ремонтов</v8:content>
+								</v8:item>
+							</Title>
+							<Group>Horizontal</Group>
+							<Behavior>Usual</Behavior>
+							<Representation>None</Representation>
+							<ShowTitle>false</ShowTitle>
+							<ExtendedTooltip name="Группа1РасширеннаяПодсказка" id="146"/>
+							<ChildItems>
+								<Table name="ДеревоПланаГрафикаППРСУчетомПозиции" id="151">
+									<Representation>Tree</Representation>
+									<FileDragMode>AsFile</FileDragMode>
+									<RowsPicture>
+										<xr:Ref>CommonPicture.торо_КоллекцияВидыОбъектов</xr:Ref>
+										<xr:LoadTransparent>true</xr:LoadTransparent>
+									</RowsPicture>
+									<SearchStringLocation>None</SearchStringLocation>
+									<ViewStatusLocation>None</ViewStatusLocation>
+									<SearchControlLocation>None</SearchControlLocation>
+									<ContextMenu name="ДеревоПланаГрафикаППРСУчетомПозицииКонтекстноеМеню" id="152">
+										<ChildItems>
+											<Button name="ДеревоПланаГрафикаППРСУчетомПозицииКонтекстноеМенюПоказатьПолноеПоложение" id="630">
+												<Type>CommandBarButton</Type>
+												<CommandName>0</CommandName>
+												<ExtendedTooltip name="ДеревоПланаГрафикаППРСУчетомПозицииКонтекстноеМенюПоказатьПолноеПоложениеРасширеннаяПодсказка" id="631"/>
+											</Button>
+										</ChildItems>
+									</ContextMenu>
+									<AutoCommandBar name="ДеревоПланаГрафикаППРСУчетомПозицииКоманднаяПанель" id="153">
+										<ChildItems>
+											<Button name="ДеревоПланаГрафикаППРСУчетомПозицииПодбор" id="192">
+												<Type>CommandBarButton</Type>
+												<CommandName>0</CommandName>
+												<ExtendedTooltip name="ДеревоПланаГрафикаППРСУчетомПозицииПодборРасширеннаяПодсказка" id="193"/>
+											</Button>
+											<Button name="ДеревоПланаГрафикаППРСУчетомПозицииИзменитьРемонты" id="170">
+												<Type>CommandBarButton</Type>
+												<CommandName>0</CommandName>
+												<ExtendedTooltip name="ДеревоПланаГрафикаППРСУчетомПозицииИзменитьРемонтыРасширеннаяПодсказка" id="171"/>
+											</Button>
+											<ButtonGroup name="ДеревоПланаГрафикаППРСУчетомПозицииГруппаУправлениеДеревом" id="628">
+												<Title>
+													<v8:item>
+														<v8:lang>ru</v8:lang>
+														<v8:content>Дерево плана графика ППРСУчетом позиции группа управление деревом</v8:content>
+													</v8:item>
+												</Title>
+												<ToolTip>
+													<v8:item>
+														<v8:lang>ru</v8:lang>
+														<v8:content>Дерево плана графика ППРСУчетом позиции группа управление деревом</v8:content>
+													</v8:item>
+												</ToolTip>
+												<Representation>Compact</Representation>
+												<ExtendedTooltip name="ДеревоПланаГрафикаППРСУчетомПозицииГруппаУправлениеДеревомРасширеннаяПодсказка" id="629"/>
+												<ChildItems>
+													<Button name="ДеревоПланаГрафикаППРСУчетомПозицииРазвернутьВсе" id="574">
+														<Type>CommandBarButton</Type>
+														<CommandName>0</CommandName>
+														<Picture>
+															<xr:Ref>CommonPicture.торо_РазвернутьВсе</xr:Ref>
+															<xr:LoadTransparent>true</xr:LoadTransparent>
+														</Picture>
+														<ExtendedTooltip name="ДеревоПланаГрафикаППРСУчетомПозицииРазвернутьВсеРасширеннаяПодсказка" id="575"/>
+													</Button>
+													<Button name="ДеревоПланаГрафикаППРСУчетомПозицииСвернутьВсе" id="572">
+														<Type>CommandBarButton</Type>
+														<CommandName>0</CommandName>
+														<Picture>
+															<xr:Ref>CommonPicture.торо_СвернутьВсе</xr:Ref>
+															<xr:LoadTransparent>true</xr:LoadTransparent>
+														</Picture>
+														<ExtendedTooltip name="ДеревоПланаГрафикаППРСУчетомПозицииСвернутьВсеРасширеннаяПодсказка" id="573"/>
+													</Button>
+												</ChildItems>
+											</ButtonGroup>
+											<Button name="ДеревоПланаГрафикаППРСУчетомПозицииУдалить" id="172">
+												<Type>CommandBarButton</Type>
+												<Representation>Picture</Representation>
+												<CommandName>0</CommandName>
+												<Picture>
+													<xr:Ref>StdPicture.Delete</xr:Ref>
+													<xr:LoadTransparent>true</xr:LoadTransparent>
+												</Picture>
+												<LocationInCommandBar>InCommandBarAndInAdditionalSubmenu</LocationInCommandBar>
+												<ExtendedTooltip name="ДеревоПланаГрафикаППРСУчетомПозицииУдалитьРасширеннаяПодсказка" id="173"/>
+											</Button>
+											<Button name="ДеревоПланаГрафикаППРСУчетомПозицииПоказатьПолноеПоложение" id="632">
+												<Type>CommandBarButton</Type>
+												<CommandName>0</CommandName>
+												<ExtendedTooltip name="ДеревоПланаГрафикаППРСУчетомПозицииПоказатьПолноеПоложениеРасширеннаяПодсказка" id="633"/>
+											</Button>
+											<Button name="ДеревоПланаГрафикаППРСУчетомПозицииСортироватьСписокПоВозрастанию" id="178">
+												<Type>CommandBarButton</Type>
+												<CommandName>0</CommandName>
+												<ExtendedTooltip name="ДеревоПланаГрафикаППРСУчетомПозицииСортироватьСписокПоВозрастаниюРасширеннаяПодсказка" id="179"/>
+											</Button>
+											<Button name="ДеревоПланаГрафикаППРСУчетомПозицииСортироватьСписокПоУбыванию" id="184">
+												<Type>CommandBarButton</Type>
+												<CommandName>0</CommandName>
+												<ExtendedTooltip name="ДеревоПланаГрафикаППРСУчетомПозицииСортироватьСписокПоУбываниюРасширеннаяПодсказка" id="185"/>
+											</Button>
+											<Button name="ДеревоПланаГрафикаППРСУчетомПозицииПоказыватьПоложение" id="164">
+												<Type>CommandBarButton</Type>
+												<CommandName>0</CommandName>
+												<Picture>
+													<xr:Ref>CommonPicture.торо_ИерархическийПросмотр</xr:Ref>
+													<xr:LoadTransparent>true</xr:LoadTransparent>
+												</Picture>
+												<LocationInCommandBar>InAdditionalSubmenu</LocationInCommandBar>
+												<ExtendedTooltip name="ДеревоПланаГрафикаППРСУчетомПозицииПоказыватьПоложениеРасширеннаяПодсказка" id="165"/>
+											</Button>
+											<Button name="ДеревоПланаГрафикаППРСУчетомПозицииНастройкаИерархии" id="166">
+												<Type>CommandBarButton</Type>
+												<CommandName>0</CommandName>
+												<Picture>
+													<xr:Ref>CommonPicture.СписокСобытий</xr:Ref>
+													<xr:LoadTransparent>true</xr:LoadTransparent>
+												</Picture>
+												<LocationInCommandBar>InAdditionalSubmenu</LocationInCommandBar>
+												<ExtendedTooltip name="ДеревоПланаГрафикаППРСУчетомПозицииНастройкаИерархииРасширеннаяПодсказка" id="167"/>
+											</Button>
+											<Button name="ДеревоПланаГрафикаППРСУчетомПозицииВывестиСписок" id="182">
+												<Type>CommandBarButton</Type>
+												<CommandName>0</CommandName>
+												<ExtendedTooltip name="ДеревоПланаГрафикаППРСУчетомПозицииВывестиСписокРасширеннаяПодсказка" id="183"/>
+											</Button>
+											<Button name="ДеревоПланаГрафикаППРСУчетомПозицииКопироватьВБуферОбмена" id="188">
+												<Type>CommandBarButton</Type>
+												<CommandName>0</CommandName>
+												<ExtendedTooltip name="ДеревоПланаГрафикаППРСУчетомПозицииКопироватьВБуферОбменаРасширеннаяПодсказка" id="189"/>
+											</Button>
+											<Button name="ДеревоПланаГрафикаППРСУчетомПозицииВыделитьВсе" id="190">
+												<Type>CommandBarButton</Type>
+												<CommandName>0</CommandName>
+												<ExtendedTooltip name="ДеревоПланаГрафикаППРСУчетомПозицииВыделитьВсеРасширеннаяПодсказка" id="191"/>
+											</Button>
+											<Button name="ДеревоПланаГрафикаППРСУчетомПозицииКорректироватьППРПоЛимитам" id="231">
+												<Type>CommandBarButton</Type>
+												<CommandName>0</CommandName>
+												<Picture>
+													<xr:Ref>CommonPicture.торо_Взаиморасчеты</xr:Ref>
+													<xr:LoadTransparent>true</xr:LoadTransparent>
+												</Picture>
+												<ExtendedTooltip name="ДеревоПланаГрафикаППРСУчетомПозицииКорректироватьППРПоЛимитамРасширеннаяПодсказка" id="232"/>
+											</Button>
+											<Popup name="Заполнить" id="235">
+												<Title>
+													<v8:item>
+														<v8:lang>ru</v8:lang>
+														<v8:content>Заполнить</v8:content>
+													</v8:item>
+												</Title>
+												<ToolTip>
+													<v8:item>
+														<v8:lang>ru</v8:lang>
+														<v8:content>Заполнить</v8:content>
+													</v8:item>
+												</ToolTip>
+												<ExtendedTooltip name="ЗаполнитьРасширеннаяПодсказка" id="236"/>
+												<ChildItems>
+													<Popup name="ДеревоПланаГрафикаППРСУчетомПозицииГруппаРассчитать" id="551">
+														<Title>
+															<v8:item>
+																<v8:lang>ru</v8:lang>
+																<v8:content>Рассчитать план-график ППР</v8:content>
+															</v8:item>
+														</Title>
+														<ExtendedTooltip name="ДеревоПланаГрафикаППРСУчетомПозицииГруппаРассчитатьРасширеннаяПодсказка" id="552"/>
+														<ChildItems>
+															<Button name="ДеревоПланаГрафикаППРСУчетомПозицииРассчитать" id="237">
+																<Type>CommandBarButton</Type>
+																<CommandName>0</CommandName>
+																<Title>
+																	<v8:item>
+																		<v8:lang>ru</v8:lang>
+																		<v8:content>Для всех</v8:content>
+																	</v8:item>
+																</Title>
+																<ExtendedTooltip name="ДеревоПланаГрафикаППРСУчетомПозицииРассчитатьРасширеннаяПодсказка" id="238"/>
+															</Button>
+															<Button name="ДеревоПланаГрафикаППРСУчетомПозицииРассчитатьВыборочно" id="557">
+																<Type>CommandBarButton</Type>
+																<CommandName>0</CommandName>
+																<Title>
+																	<v8:item>
+																		<v8:lang>ru</v8:lang>
+																		<v8:content>Выборочно</v8:content>
+																	</v8:item>
+																</Title>
+																<ExtendedTooltip name="ДеревоПланаГрафикаППРСУчетомПозицииРассчитатьВыборочноРасширеннаяПодсказка" id="558"/>
+															</Button>
+														</ChildItems>
+													</Popup>
+													<Popup name="ДеревоПланаГрафикаППРСУчетомПозицииГруппаРассчитатьВФоне" id="553">
+														<Title>
+															<v8:item>
+																<v8:lang>ru</v8:lang>
+																<v8:content>Рассчитать план-график ППР (фоновое задание)</v8:content>
+															</v8:item>
+														</Title>
+														<ExtendedTooltip name="ДеревоПланаГрафикаППРСУчетомПозицииГруппаРассчитатьВФонеРасширеннаяПодсказка" id="554"/>
+														<ChildItems>
+															<Button name="ДеревоПланаГрафикаППРСУчетомПозицииРассчитатьВФоновомРежиме" id="239">
+																<Type>CommandBarButton</Type>
+																<CommandName>0</CommandName>
+																<Title>
+																	<v8:item>
+																		<v8:lang>ru</v8:lang>
+																		<v8:content>Для всех</v8:content>
+																	</v8:item>
+																</Title>
+																<ExtendedTooltip name="ДеревоПланаГрафикаППРСУчетомПозицииРассчитатьВФоновомРежимеРасширеннаяПодсказка" id="240"/>
+															</Button>
+															<Button name="ДеревоПланаГрафикаППРСУчетомПозицииРассчитатьВФоновомРежимеВыборочно" id="555">
+																<Type>CommandBarButton</Type>
+																<CommandName>0</CommandName>
+																<Title>
+																	<v8:item>
+																		<v8:lang>ru</v8:lang>
+																		<v8:content>Выборочно</v8:content>
+																	</v8:item>
+																</Title>
+																<ExtendedTooltip name="ДеревоПланаГрафикаППРСУчетомПозицииРассчитатьВФоновомРежимеВыборочноРасширеннаяПодсказка" id="556"/>
+															</Button>
+															<Button name="ДеревоПланаГрафикаППРСУчетомПозицииУдалитьИзОчередиНаФоновыйРасчет" id="695">
+																<Type>CommandBarButton</Type>
+																<CommandName>0</CommandName>
+																<ExtendedTooltip name="ДеревоПланаГрафикаППРСУчетомПозицииУдалитьИзОчередиНаФоновыйРасчетРасширеннаяПодсказка" id="696"/>
+															</Button>
+														</ChildItems>
+													</Popup>
+												</ChildItems>
+											</Popup>
+										</ChildItems>
+									</AutoCommandBar>
+									<ExtendedTooltip name="ДеревоПланаГрафикаППРСУчетомПозицииРасширеннаяПодсказка" id="154"/>
+									<SearchStringAddition name="ДеревоПланаГрафикаППРСУчетомПозицииСтрокаПоиска" id="342">
+										<AdditionSource>
+											<Item>ДеревоПланаГрафикаППРСУчетомПозиции</Item>
+											<Type>SearchStringRepresentation</Type>
+										</AdditionSource>
+										<ContextMenu name="ДеревоПланаГрафикаППРСУчетомПозицииСтрокаПоискаКонтекстноеМеню" id="343"/>
+										<ExtendedTooltip name="ДеревоПланаГрафикаППРСУчетомПозицииСтрокаПоискаРасширеннаяПодсказка" id="344"/>
+									</SearchStringAddition>
+									<ViewStatusAddition name="ДеревоПланаГрафикаППРСУчетомПозицииСостояниеПросмотра" id="345">
+										<AdditionSource>
+											<Item>ДеревоПланаГрафикаППРСУчетомПозиции</Item>
+											<Type>ViewStatusRepresentation</Type>
+										</AdditionSource>
+										<ContextMenu name="ДеревоПланаГрафикаППРСУчетомПозицииСостояниеПросмотраКонтекстноеМеню" id="346"/>
+										<ExtendedTooltip name="ДеревоПланаГрафикаППРСУчетомПозицииСостояниеПросмотраРасширеннаяПодсказка" id="347"/>
+									</ViewStatusAddition>
+									<SearchControlAddition name="ДеревоПланаГрафикаППРСУчетомПозицииУправлениеПоиском" id="348">
+										<AdditionSource>
+											<Item>ДеревоПланаГрафикаППРСУчетомПозиции</Item>
+											<Type>SearchControl</Type>
+										</AdditionSource>
+										<ContextMenu name="ДеревоПланаГрафикаППРСУчетомПозицииУправлениеПоискомКонтекстноеМеню" id="349"/>
+										<ExtendedTooltip name="ДеревоПланаГрафикаППРСУчетомПозицииУправлениеПоискомРасширеннаяПодсказка" id="350"/>
+									</SearchControlAddition>
+									<ChildItems>
+										<InputField name="ДеревоПланаГрафикаППРСУчетомПозицииРемонты" id="155">
+											<ToolTipRepresentation>ShowTop</ToolTipRepresentation>
+											<EditMode>EnterOnInput</EditMode>
+											<Width>33</Width>
+											<DropListButton>false</DropListButton>
+											<ChoiceButton>false</ChoiceButton>
+											<ClearButton>false</ClearButton>
+											<SpinButton>false</SpinButton>
+											<CreateButton>false</CreateButton>
+											<QuickChoice>true</QuickChoice>
+											<ChooseType>false</ChooseType>
+											<TextEdit>false</TextEdit>
+											<ChoiceHistoryOnInput>DontUse</ChoiceHistoryOnInput>
+											<ContextMenu name="ДеревоПланаГрафикаППРСУчетомПозицииРемонтыКонтекстноеМеню" id="156"/>
+											<ExtendedTooltip name="ДеревоПланаГрафикаППРСУчетомПозицииРемонтыРасширеннаяПодсказка" id="157"/>
+										</InputField>
+										<InputField name="ДеревоПланаГрафикаППРСУчетомПозицииНомер" id="607">
+											<ReadOnly>true</ReadOnly>
+											<Title>
+												<v8:item>
+													<v8:lang>ru</v8:lang>
+													<v8:content>№ п.п.</v8:content>
+												</v8:item>
+											</Title>
+											<ToolTip>
+												<v8:item>
+													<v8:lang>ru</v8:lang>
+													<v8:content>Порядковый номер</v8:content>
+												</v8:item>
+											</ToolTip>
+											<HorizontalAlign>Left</HorizontalAlign>
+											<EditMode>EnterOnInput</EditMode>
+											<HorizontalStretch>true</HorizontalStretch>
+											<ContextMenu name="ДеревоПланаГрафикаППРСУчетомПозицииНомерКонтекстноеМеню" id="608"/>
+											<ExtendedTooltip name="ДеревоПланаГрафикаППРСУчетомПозицииНомерРасширеннаяПодсказка" id="609"/>
+										</InputField>
+										<InputField name="ДеревоПланаГрафикаППРСУчетомПозицииОбъектРемонтаИнвентарныйНомер" id="579">
+											<ReadOnly>true</ReadOnly>
+											<EditMode>EnterOnInput</EditMode>
+											<ContextMenu name="ДеревоПланаГрафикаППРСУчетомПозицииОбъектРемонтаИнвентарныйНомерКонтекстноеМеню" id="580"/>
+											<ExtendedTooltip name="ДеревоПланаГрафикаППРСУчетомПозицииОбъектРемонтаИнвентарныйНомерРасширеннаяПодсказка" id="581"/>
+										</InputField>
+										<InputField name="ДеревоПланаГрафикаППРСУчетомПозицииНомерКартинки" id="161">
+											<Visible>false</Visible>
+											<EditMode>EnterOnInput</EditMode>
+											<ContextMenu name="ДеревоПланаГрафикаППРСУчетомПозицииНомерКартинкиКонтекстноеМеню" id="162"/>
+											<ExtendedTooltip name="ДеревоПланаГрафикаППРСУчетомПозицииНомерКартинкиРасширеннаяПодсказка" id="163"/>
+										</InputField>
+										<InputField name="ДеревоПланаГрафикаППРСУчетомПозицииОбъектРемонта" id="576">
+											<Visible>false</Visible>
+											<EditMode>EnterOnInput</EditMode>
+											<ContextMenu name="ДеревоПланаГрафикаППРСУчетомПозицииОбъектРемонтаКонтекстноеМеню" id="577"/>
+											<ExtendedTooltip name="ДеревоПланаГрафикаППРСУчетомПозицииОбъектРемонтаРасширеннаяПодсказка" id="578"/>
+										</InputField>
+									</ChildItems>
+								</Table>
+								<UsualGroup name="ПланРемонтовИЗаказы" id="318">
+									<Title>
+										<v8:item>
+											<v8:lang>ru</v8:lang>
+											<v8:content>План ремонтов и заказы</v8:content>
+										</v8:item>
+									</Title>
+									<ToolTip>
+										<v8:item>
+											<v8:lang>ru</v8:lang>
+											<v8:content>План ремонтов и заказы</v8:content>
+										</v8:item>
+									</ToolTip>
+									<Group>Vertical</Group>
+									<Behavior>Usual</Behavior>
+									<Representation>None</Representation>
+									<ShowTitle>false</ShowTitle>
+									<ExtendedTooltip name="ПланРемонтовИЗаказыРасширеннаяПодсказка" id="319"/>
+									<ChildItems>
+										<Table name="ПланРемонтов" id="59">
+											<Representation>List</Representation>
+											<AutoInsertNewRow>true</AutoInsertNewRow>
+											<EnableStartDrag>true</EnableStartDrag>
+											<EnableDrag>true</EnableDrag>
+											<FileDragMode>AsFile</FileDragMode>
+											<SearchStringLocation>None</SearchStringLocation>
+											<ViewStatusLocation>None</ViewStatusLocation>
+											<SearchControlLocation>None</SearchControlLocation>
+											<RowFilter xsi:nil="true"/>
+											<ContextMenu name="ПланРемонтовКонтекстноеМеню" id="60">
+												<ChildItems>
+													<Popup name="ПланРемонтовКонтекстноеМенюВводНаОсновании" id="564">
+														<EnableContentChange>true</EnableContentChange>
+														<Title>
+															<v8:item>
+																<v8:lang>ru</v8:lang>
+																<v8:content>Ввод на основании</v8:content>
+															</v8:item>
+														</Title>
+														<ToolTip>
+															<v8:item>
+																<v8:lang>ru</v8:lang>
+																<v8:content>План ремонтов ввод на основании</v8:content>
+															</v8:item>
+														</ToolTip>
+														<ExtendedTooltip name="ПланРемонтовКонтекстноеМенюВводНаОснованииРасширеннаяПодсказка" id="565"/>
+														<ChildItems>
+															<Button name="ПланРемонтовКонтекстноеМенюЗаявкаНаРемонт" id="566">
+																<Type>CommandBarButton</Type>
+																<CommandName>0</CommandName>
+																<Title>
+																	<v8:item>
+																		<v8:lang>ru</v8:lang>
+																		<v8:content>Смета ремонта (Заявка на ремонт)</v8:content>
+																	</v8:item>
+																</Title>
+																<ExtendedTooltip name="ПланРемонтовКонтекстноеМенюЗаявкаНаРемонтРасширеннаяПодсказка" id="567"/>
+															</Button>
+															<Button name="ПланРемонтовКонтекстноеМенюНарядНаВыполнениеРемонтныхРабот" id="568">
+																<Type>CommandBarButton</Type>
+																<CommandName>0</CommandName>
+																<Title>
+																	<v8:item>
+																		<v8:lang>ru</v8:lang>
+																		<v8:content>Наряд на выполнение ремонтных работ</v8:content>
+																	</v8:item>
+																</Title>
+																<ExtendedTooltip name="ПланРемонтовКонтекстноеМенюНарядНаВыполнениеРемонтныхРаботРасширеннаяПодсказка" id="569"/>
+															</Button>
+															<Button name="ПланРемонтовКонтекстноеМенюАктОВыполненииРемонтныхРабот" id="570">
+																<Type>CommandBarButton</Type>
+																<CommandName>0</CommandName>
+																<Title>
+																	<v8:item>
+																		<v8:lang>ru</v8:lang>
+																		<v8:content>Акт о выполнении этапа работ</v8:content>
+																	</v8:item>
+																</Title>
+																<ExtendedTooltip name="ПланРемонтовКонтекстноеМенюАктОВыполненииРемонтныхРаботРасширеннаяПодсказка" id="571"/>
+															</Button>
+														</ChildItems>
+													</Popup>
+												</ChildItems>
+											</ContextMenu>
+											<AutoCommandBar name="ПланРемонтовКоманднаяПанель" id="61">
+												<ChildItems>
+													<Button name="ПланРемонтовДобавить" id="222">
+														<Type>CommandBarButton</Type>
+														<Representation>Picture</Representation>
+														<CommandName>0</CommandName>
+														<ExtendedTooltip name="ПланРемонтовДобавитьРасширеннаяПодсказка" id="223"/>
+													</Button>
+													<Button name="ПланРемонтовСкопировать" id="220">
+														<Type>CommandBarButton</Type>
+														<Representation>Picture</Representation>
+														<CommandName>0</CommandName>
+														<LocationInCommandBar>InCommandBarAndInAdditionalSubmenu</LocationInCommandBar>
+														<ExtendedTooltip name="ПланРемонтовСкопироватьРасширеннаяПодсказка" id="221"/>
+													</Button>
+													<Button name="ПланРемонтовИзменить" id="218">
+														<Type>CommandBarButton</Type>
+														<Representation>Picture</Representation>
+														<CommandName>0</CommandName>
+														<LocationInCommandBar>InCommandBarAndInAdditionalSubmenu</LocationInCommandBar>
+														<ExtendedTooltip name="ПланРемонтовИзменитьРасширеннаяПодсказка" id="219"/>
+													</Button>
+													<Button name="ПланРемонтовУдалить" id="216">
+														<Type>CommandBarButton</Type>
+														<Representation>Picture</Representation>
+														<CommandName>0</CommandName>
+														<LocationInCommandBar>InCommandBarAndInAdditionalSubmenu</LocationInCommandBar>
+														<ExtendedTooltip name="ПланРемонтовУдалитьРасширеннаяПодсказка" id="217"/>
+													</Button>
+													<Button name="ПланРемонтовОтображатьЗамещенные" id="196">
+														<Type>CommandBarButton</Type>
+														<CommandName>0</CommandName>
+														<Picture>
+															<xr:Ref>CommonPicture.ИсторияВерсий</xr:Ref>
+															<xr:LoadTransparent>true</xr:LoadTransparent>
+														</Picture>
+														<LocationInCommandBar>InCommandBarAndInAdditionalSubmenu</LocationInCommandBar>
+														<ExtendedTooltip name="ПланРемонтовОтображатьЗамещенныеРасширеннаяПодсказка" id="197"/>
+													</Button>
+													<Button name="ПоказатьЛегендуПланРемонтов" id="690">
+														<Type>CommandBarButton</Type>
+														<Representation>Picture</Representation>
+														<CommandName>0</CommandName>
+														<Picture>
+															<xr:Ref>CommonPicture.торо_ЛегендаДиаграммы</xr:Ref>
+															<xr:LoadTransparent>true</xr:LoadTransparent>
+														</Picture>
+														<ExtendedTooltip name="ПоказатьЛегендуПланРемонтовРасширеннаяПодсказка" id="691"/>
+													</Button>
+													<Button name="ПланРемонтовСортироватьСписокПоВозрастанию" id="585">
+														<Type>CommandBarButton</Type>
+														<Representation>Picture</Representation>
+														<CommandName>0</CommandName>
+														<LocationInCommandBar>InCommandBarAndInAdditionalSubmenu</LocationInCommandBar>
+														<ExtendedTooltip name="ПланРемонтовСортироватьСписокПоВозрастаниюРасширеннаяПодсказка" id="586"/>
+													</Button>
+													<Button name="ПланРемонтовСортироватьСписокПоУбыванию" id="587">
+														<Type>CommandBarButton</Type>
+														<Representation>Picture</Representation>
+														<CommandName>0</CommandName>
+														<LocationInCommandBar>InCommandBarAndInAdditionalSubmenu</LocationInCommandBar>
+														<ExtendedTooltip name="ПланРемонтовСортироватьСписокПоУбываниюРасширеннаяПодсказка" id="588"/>
+													</Button>
+													<Popup name="ПланРемонтовЗаполнить" id="241">
+														<Title>
+															<v8:item>
+																<v8:lang>ru</v8:lang>
+																<v8:content>Заполнить</v8:content>
+															</v8:item>
+														</Title>
+														<ToolTip>
+															<v8:item>
+																<v8:lang>ru</v8:lang>
+																<v8:content>Заполнить</v8:content>
+															</v8:item>
+														</ToolTip>
+														<ExtendedTooltip name="ПланРемонтовЗаполнитьРасширеннаяПодсказка" id="242"/>
+														<ChildItems>
+															<Button name="ПланРемонтовЗаполнитьИсполнителей" id="194">
+																<Type>CommandBarButton</Type>
+																<CommandName>0</CommandName>
+																<LocationInCommandBar>InCommandBarAndInAdditionalSubmenu</LocationInCommandBar>
+																<ExtendedTooltip name="ПланРемонтовЗаполнитьИсполнителейРасширеннаяПодсказка" id="195"/>
+															</Button>
+															<Button name="ПланРемонтовЗаполнитьСтоимостиРемонтов" id="243">
+																<Type>CommandBarButton</Type>
+																<CommandName>0</CommandName>
+																<ExtendedTooltip name="ПланРемонтовЗаполнитьСтоимостиРемонтовРасширеннаяПодсказка" id="244"/>
+															</Button>
+														</ChildItems>
+													</Popup>
+													<Popup name="Создать" id="520">
+														<Title>
+															<v8:item>
+																<v8:lang>ru</v8:lang>
+																<v8:content>Создать</v8:content>
+															</v8:item>
+														</Title>
+														<ToolTip>
+															<v8:item>
+																<v8:lang>ru</v8:lang>
+																<v8:content>Создать</v8:content>
+															</v8:item>
+														</ToolTip>
+														<ExtendedTooltip name="СоздатьРасширеннаяПодсказка" id="521"/>
+														<ChildItems>
+															<Button name="ПланРемонтовСоздатьВнутренниеЗаказы" id="518">
+																<Type>CommandBarButton</Type>
+																<CommandName>0</CommandName>
+																<ExtendedTooltip name="ПланРемонтовСоздатьВнутренниеЗаказыРасширеннаяПодсказка" id="519"/>
+															</Button>
+														</ChildItems>
+													</Popup>
+												</ChildItems>
+											</AutoCommandBar>
+											<ExtendedTooltip name="ПланРемонтовРасширеннаяПодсказка" id="62"/>
+											<SearchStringAddition name="ПланРемонтовСтрокаПоиска" id="351">
+												<AdditionSource>
+													<Item>ПланРемонтов</Item>
+													<Type>SearchStringRepresentation</Type>
+												</AdditionSource>
+												<ContextMenu name="ПланРемонтовСтрокаПоискаКонтекстноеМеню" id="352"/>
+												<ExtendedTooltip name="ПланРемонтовСтрокаПоискаРасширеннаяПодсказка" id="353"/>
+											</SearchStringAddition>
+											<ViewStatusAddition name="ПланРемонтовСостояниеПросмотра" id="354">
+												<AdditionSource>
+													<Item>ПланРемонтов</Item>
+													<Type>ViewStatusRepresentation</Type>
+												</AdditionSource>
+												<ContextMenu name="ПланРемонтовСостояниеПросмотраКонтекстноеМеню" id="355"/>
+												<ExtendedTooltip name="ПланРемонтовСостояниеПросмотраРасширеннаяПодсказка" id="356"/>
+											</ViewStatusAddition>
+											<SearchControlAddition name="ПланРемонтовУправлениеПоиском" id="357">
+												<AdditionSource>
+													<Item>ПланРемонтов</Item>
+													<Type>SearchControl</Type>
+												</AdditionSource>
+												<ContextMenu name="ПланРемонтовУправлениеПоискомКонтекстноеМеню" id="358"/>
+												<ExtendedTooltip name="ПланРемонтовУправлениеПоискомРасширеннаяПодсказка" id="359"/>
+											</SearchControlAddition>
+											<ChildItems>
+												<LabelField name="ПланРемонтовНомерСтроки" id="63">
+													<Visible>false</Visible>
+													<EditMode>EnterOnInput</EditMode>
+													<ContextMenu name="ПланРемонтовНомерСтрокиКонтекстноеМеню" id="64"/>
+													<ExtendedTooltip name="ПланРемонтовНомерСтрокиРасширеннаяПодсказка" id="65"/>
+												</LabelField>
+												<InputField name="ПланРемонтовОбъектРемонтныхРабот" id="84">
+													<Title>
+														<v8:item>
+															<v8:lang>ru</v8:lang>
+															<v8:content>Объект ремонта</v8:content>
+														</v8:item>
+													</Title>
+													<EditMode>EnterOnInput</EditMode>
+													<Width>20</Width>
+													<DropListButton>false</DropListButton>
+													<ChoiceButton>false</ChoiceButton>
+													<ClearButton>false</ClearButton>
+													<SpinButton>false</SpinButton>
+													<OpenButton>true</OpenButton>
+													<CreateButton>false</CreateButton>
+													<AutoMarkIncomplete>true</AutoMarkIncomplete>
+													<ChooseType>false</ChooseType>
+													<TextEdit>false</TextEdit>
+													<ChoiceHistoryOnInput>DontUse</ChoiceHistoryOnInput>
+													<ContextMenu name="ПланРемонтовОбъектРемонтныхРаботКонтекстноеМеню" id="85"/>
+													<ExtendedTooltip name="ПланРемонтовОбъектРемонтныхРаботРасширеннаяПодсказка" id="86"/>
+												</InputField>
+												<InputField name="ПланРемонтовID" id="66">
+													<Visible>false</Visible>
+													<EditMode>EnterOnInput</EditMode>
+													<ContextMenu name="ПланРемонтовIDКонтекстноеМеню" id="67"/>
+													<ExtendedTooltip name="ПланРемонтовIDРасширеннаяПодсказка" id="68"/>
+												</InputField>
+												<InputField name="ПланРемонтовВидРемонтныхРабот" id="69">
+													<EditMode>EnterOnInput</EditMode>
+													<Width>20</Width>
+													<DropListButton>false</DropListButton>
+													<ChoiceButton>false</ChoiceButton>
+													<ClearButton>false</ClearButton>
+													<SpinButton>false</SpinButton>
+													<OpenButton>true</OpenButton>
+													<CreateButton>false</CreateButton>
+													<AutoMarkIncomplete>true</AutoMarkIncomplete>
+													<ChooseType>false</ChooseType>
+													<TextEdit>false</TextEdit>
+													<ChoiceHistoryOnInput>DontUse</ChoiceHistoryOnInput>
+													<ContextMenu name="ПланРемонтовВидРемонтныхРаботКонтекстноеМеню" id="70"/>
+													<ExtendedTooltip name="ПланРемонтовВидРемонтныхРаботРасширеннаяПодсказка" id="71"/>
+												</InputField>
+												<ColumnGroup name="ПериодСт" id="147">
+													<Title>
+														<v8:item>
+															<v8:lang>ru</v8:lang>
+															<v8:content>Период</v8:content>
+														</v8:item>
+													</Title>
+													<ToolTip>
+														<v8:item>
+															<v8:lang>ru</v8:lang>
+															<v8:content>Период ст</v8:content>
+														</v8:item>
+													</ToolTip>
+													<Group>Horizontal</Group>
+													<ShowInHeader>true</ShowInHeader>
+													<ExtendedTooltip name="ПериодСтРасширеннаяПодсказка" id="148"/>
+													<ChildItems>
+														<InputField name="ПланРемонтовДатаНачСт" id="105">
+															<ReadOnly>true</ReadOnly>
+															<EditMode>EnterOnInput</EditMode>
+															<ShowInHeader>false</ShowInHeader>
+															<Width>12</Width>
+															<ChoiceButton>false</ChoiceButton>
+															<OpenButton>false</OpenButton>
+															<TextEdit>false</TextEdit>
+															<ContextMenu name="ПланРемонтовДатаНачСтКонтекстноеМеню" id="106"/>
+															<ExtendedTooltip name="ПланРемонтовДатаНачСтРасширеннаяПодсказка" id="107"/>
+														</InputField>
+														<InputField name="ПланРемонтовДатаКонСт" id="108">
+															<ReadOnly>true</ReadOnly>
+															<EditMode>EnterOnInput</EditMode>
+															<ShowInHeader>false</ShowInHeader>
+															<Width>12</Width>
+															<ChoiceButton>false</ChoiceButton>
+															<OpenButton>false</OpenButton>
+															<TextEdit>false</TextEdit>
+															<ContextMenu name="ПланРемонтовДатаКонСтКонтекстноеМеню" id="109"/>
+															<ExtendedTooltip name="ПланРемонтовДатаКонСтРасширеннаяПодсказка" id="110"/>
+														</InputField>
+													</ChildItems>
+												</ColumnGroup>
+												<ColumnGroup name="Период" id="149">
+													<Title>
+														<v8:item>
+															<v8:lang>ru</v8:lang>
+															<v8:content>Период</v8:content>
+														</v8:item>
+													</Title>
+													<ToolTip>
+														<v8:item>
+															<v8:lang>ru</v8:lang>
+															<v8:content>Период</v8:content>
+														</v8:item>
+													</ToolTip>
+													<Group>Horizontal</Group>
+													<ShowInHeader>true</ShowInHeader>
+													<ExtendedTooltip name="ПериодРасширеннаяПодсказка" id="150"/>
+													<ChildItems>
+														<InputField name="ПланРемонтовДатаНач" id="75">
+															<EditMode>EnterOnInput</EditMode>
+															<ShowInHeader>false</ShowInHeader>
+															<Width>12</Width>
+															<AutoMarkIncomplete>true</AutoMarkIncomplete>
+															<ContextMenu name="ПланРемонтовДатаНачКонтекстноеМеню" id="76"/>
+															<ExtendedTooltip name="ПланРемонтовДатаНачРасширеннаяПодсказка" id="77"/>
+														</InputField>
+														<InputField name="ПланРемонтовДатаКон" id="72">
+															<TitleLocation>None</TitleLocation>
+															<EditMode>EnterOnInput</EditMode>
+															<ShowInHeader>false</ShowInHeader>
+															<Width>12</Width>
+															<AutoMarkIncomplete>true</AutoMarkIncomplete>
+															<ContextMenu name="ПланРемонтовДатаКонКонтекстноеМеню" id="73"/>
+															<ExtendedTooltip name="ПланРемонтовДатаКонРасширеннаяПодсказка" id="74"/>
+														</InputField>
+													</ChildItems>
+												</ColumnGroup>
+												<InputField name="ПланРемонтовСрокПоНормативу" id="597">
+													<ReadOnly>true</ReadOnly>
+													<EditMode>EnterOnInput</EditMode>
+													<ContextMenu name="ПланРемонтовСрокПоНормативуКонтекстноеМеню" id="598"/>
+													<ExtendedTooltip name="ПланРемонтовСрокПоНормативуРасширеннаяПодсказка" id="599"/>
+												</InputField>
+												<InputField name="ПланРемонтовСпособВыполнения" id="87">
+													<EditMode>EnterOnInput</EditMode>
+													<Width>15</Width>
+													<AutoMarkIncomplete>true</AutoMarkIncomplete>
+													<ContextMenu name="ПланРемонтовСпособВыполненияКонтекстноеМеню" id="88"/>
+													<ExtendedTooltip name="ПланРемонтовСпособВыполненияРасширеннаяПодсказка" id="89"/>
+												</InputField>
+												<InputField name="ПланРемонтовИсполнитель" id="81">
+													<EditMode>EnterOnInput</EditMode>
+													<Width>15</Width>
+													<AutoMarkIncomplete>true</AutoMarkIncomplete>
+													<ChoiceHistoryOnInput>DontUse</ChoiceHistoryOnInput>
+													<ContextMenu name="ПланРемонтовИсполнительКонтекстноеМеню" id="82"/>
+													<ExtendedTooltip name="ПланРемонтовИсполнительРасширеннаяПодсказка" id="83"/>
+												</InputField>
+												<CheckBoxField name="ПланРемонтовОтменен" id="90">
+													<EditMode>EnterOnInput</EditMode>
+													<CheckBoxType>Auto</CheckBoxType>
+													<ContextMenu name="ПланРемонтовОтмененКонтекстноеМеню" id="91"/>
+													<ExtendedTooltip name="ПланРемонтовОтмененРасширеннаяПодсказка" id="92"/>
+												</CheckBoxField>
+												<ColumnGroup name="ПланРемонтовСкладГруппа" id="610">
+													<ToolTip>
+														<v8:item>
+															<v8:lang>ru</v8:lang>
+															<v8:content>План ремонтов склад группа</v8:content>
+														</v8:item>
+													</ToolTip>
+													<Group>InCell</Group>
+													<ExtendedTooltip name="ПланРемонтовСкладГруппаРасширеннаяПодсказка" id="611"/>
+													<ChildItems>
+														<InputField name="ПланРемонтовСклад" id="93">
+															<Title>
+																<v8:item>
+																	<v8:lang>ru</v8:lang>
+																	<v8:content>Склад внутреннего заказа</v8:content>
+																</v8:item>
+															</Title>
+															<TitleLocation>None</TitleLocation>
+															<EditMode>EnterOnInput</EditMode>
+															<Width>5</Width>
+															<HorizontalStretch>false</HorizontalStretch>
+															<ContextMenu name="ПланРемонтовСкладКонтекстноеМеню" id="94"/>
+															<ExtendedTooltip name="ПланРемонтовСкладРасширеннаяПодсказка" id="95"/>
+														</InputField>
+														<LabelField name="ПланРемонтовСкладОбеспеченияМТР" id="612">
+															<Title>
+																<v8:item>
+																	<v8:lang>ru</v8:lang>
+																	<v8:content>Склад</v8:content>
+																</v8:item>
+															</Title>
+															<EditMode>EnterOnInput</EditMode>
+															<ContextMenu name="ПланРемонтовСкладОбеспеченияМТРКонтекстноеМеню" id="613"/>
+															<ExtendedTooltip name="ПланРемонтовСкладОбеспеченияМТРРасширеннаяПодсказка" id="614"/>
+														</LabelField>
+													</ChildItems>
+												</ColumnGroup>
+												<CheckBoxField name="ПланРемонтовЗамещен" id="96">
+													<ReadOnly>true</ReadOnly>
+													<EditMode>EnterOnInput</EditMode>
+													<CheckBoxType>Auto</CheckBoxType>
+													<ContextMenu name="ПланРемонтовЗамещенКонтекстноеМеню" id="97"/>
+													<ExtendedTooltip name="ПланРемонтовЗамещенРасширеннаяПодсказка" id="98"/>
+												</CheckBoxField>
+												<InputField name="ПланРемонтовID_базы_расчета" id="99">
+													<Visible>false</Visible>
+													<EditMode>EnterOnInput</EditMode>
+													<ContextMenu name="ПланРемонтовID_базы_расчетаКонтекстноеМеню" id="100"/>
+													<ExtendedTooltip name="ПланРемонтовID_базы_расчетаРасширеннаяПодсказка" id="101"/>
+												</InputField>
+												<InputField name="ПланРемонтовID_замещающего" id="102">
+													<Visible>false</Visible>
+													<EditMode>EnterOnInput</EditMode>
+													<ContextMenu name="ПланРемонтовID_замещающегоКонтекстноеМеню" id="103"/>
+													<ExtendedTooltip name="ПланРемонтовID_замещающегоРасширеннаяПодсказка" id="104"/>
+												</InputField>
+												<InputField name="ПланРемонтовСуммаРемонта" id="114">
+													<EditMode>EnterOnInput</EditMode>
+													<ContextMenu name="ПланРемонтовСуммаРемонтаКонтекстноеМеню" id="115"/>
+													<ExtendedTooltip name="ПланРемонтовСуммаРемонтаРасширеннаяПодсказка" id="116"/>
+												</InputField>
+												<InputField name="ПланРемонтовВРамкахОстановочного" id="515">
+													<ReadOnly>true</ReadOnly>
+													<EditMode>EnterOnInput</EditMode>
+													<ContextMenu name="ПланРемонтовВРамкахОстановочногоКонтекстноеМеню" id="516"/>
+													<ExtendedTooltip name="ПланРемонтовВРамкахОстановочногоРасширеннаяПодсказка" id="517"/>
+												</InputField>
+												<CheckBoxField name="ПланРемонтовПеренесенный" id="582">
+													<EditMode>EnterOnInput</EditMode>
+													<CheckBoxType>Auto</CheckBoxType>
+													<ContextMenu name="ПланРемонтовПеренесенныйКонтекстноеМеню" id="583"/>
+													<ExtendedTooltip name="ПланРемонтовПеренесенныйРасширеннаяПодсказка" id="584"/>
+												</CheckBoxField>
+												<CheckBoxField name="ПланРемонтовСодержитВыходные" id="600">
+													<UserVisible>
+														<xr:Common>false</xr:Common>
+													</UserVisible>
+													<EditMode>EnterOnInput</EditMode>
+													<CheckBoxType>Auto</CheckBoxType>
+													<ContextMenu name="ПланРемонтовСодержитВыходныеКонтекстноеМеню" id="601"/>
+													<ExtendedTooltip name="ПланРемонтовСодержитВыходныеРасширеннаяПодсказка" id="602"/>
+												</CheckBoxField>
+												<LabelField name="ПланРемонтовОбъектРемонтныхРаботРодитель" id="591">
+													<Visible>false</Visible>
+													<UserVisible>
+														<xr:Common>false</xr:Common>
+													</UserVisible>
+													<EditMode>EnterOnInput</EditMode>
+													<ContextMenu name="ПланРемонтовОбъектРемонтныхРаботРодительКонтекстноеМеню" id="592"/>
+													<ExtendedTooltip name="ПланРемонтовОбъектРемонтныхРаботРодительРасширеннаяПодсказка" id="593"/>
+												</LabelField>
+												<InputField name="ПланРемонтовПричинаЗакрытия" id="615">
+													<EditMode>EnterOnInput</EditMode>
+													<ContextMenu name="ПланРемонтовПричинаЗакрытияКонтекстноеМеню" id="616"/>
+													<ExtendedTooltip name="ПланРемонтовПричинаЗакрытияРасширеннаяПодсказка" id="617"/>
+												</InputField>
+												<CheckBoxField name="ПланРемонтовИзмененВручную" id="692">
+													<Enabled>false</Enabled>
+													<EditMode>EnterOnInput</EditMode>
+													<CheckBoxType>Auto</CheckBoxType>
+													<ContextMenu name="ПланРемонтовИзмененВручнуюКонтекстноеМеню" id="693"/>
+													<ExtendedTooltip name="ПланРемонтовИзмененВручнуюРасширеннаяПодсказка" id="694"/>
+												</CheckBoxField>
+											</ChildItems>
+										</Table>
+										<UsualGroup name="ЛегендаПланРемонтов" id="634">
+											<Title>
+												<v8:item>
+													<v8:lang>ru</v8:lang>
+													<v8:content>Легенда План ремонтов</v8:content>
+												</v8:item>
+											</Title>
+											<ToolTip>
+												<v8:item>
+													<v8:lang>ru</v8:lang>
+													<v8:content>Легенда План ремонтов</v8:content>
+												</v8:item>
+											</ToolTip>
+											<Group>Horizontal</Group>
+											<Behavior>Usual</Behavior>
+											<Representation>None</Representation>
+											<ShowTitle>false</ShowTitle>
+											<ExtendedTooltip name="ЛегендаПланРемонтовРасширеннаяПодсказка" id="635"/>
+											<ChildItems>
+												<UsualGroup name="Группа23" id="636">
+													<Group>Vertical</Group>
+													<Behavior>Usual</Behavior>
+													<Representation>None</Representation>
+													<ShowTitle>false</ShowTitle>
+													<ExtendedTooltip name="Группа23РасширеннаяПодсказка" id="637"/>
+													<ChildItems>
+														<UsualGroup name="Группа24" id="638">
+															<Group>Horizontal</Group>
+															<Behavior>Usual</Behavior>
+															<Representation>None</Representation>
+															<ShowTitle>false</ShowTitle>
+															<ExtendedTooltip name="Группа24РасширеннаяПодсказка" id="639"/>
+															<ChildItems>
+																<LabelDecoration name="Декорация25" id="640">
+																	<Width>2</Width>
+																	<BackColor>web:Black</BackColor>
+																	<ContextMenu name="Декорация25КонтекстноеМеню" id="641"/>
+																	<ExtendedTooltip name="Декорация25РасширеннаяПодсказка" id="642"/>
+																</LabelDecoration>
+																<LabelDecoration name="Декорация26" id="643">
+																	<Title formatted="false">
+																		<v8:item>
+																			<v8:lang>ru</v8:lang>
+																			<v8:content>Запланированный</v8:content>
+																		</v8:item>
+																	</Title>
+																	<ContextMenu name="Декорация26КонтекстноеМеню" id="644"/>
+																	<ExtendedTooltip name="Декорация26РасширеннаяПодсказка" id="645"/>
+																</LabelDecoration>
+															</ChildItems>
+														</UsualGroup>
+														<UsualGroup name="Группа25" id="646">
+															<Group>Horizontal</Group>
+															<Behavior>Usual</Behavior>
+															<Representation>None</Representation>
+															<ShowTitle>false</ShowTitle>
+															<ExtendedTooltip name="Группа25РасширеннаяПодсказка" id="647"/>
+															<ChildItems>
+																<LabelDecoration name="Декорация27" id="648">
+																	<Width>2</Width>
+																	<BackColor>web:Orange</BackColor>
+																	<ContextMenu name="Декорация27КонтекстноеМеню" id="649"/>
+																	<ExtendedTooltip name="Декорация27РасширеннаяПодсказка" id="650"/>
+																</LabelDecoration>
+																<LabelDecoration name="Декорация28" id="651">
+																	<Title formatted="false">
+																		<v8:item>
+																			<v8:lang>ru</v8:lang>
+																			<v8:content>Измененный</v8:content>
+																		</v8:item>
+																	</Title>
+																	<ContextMenu name="Декорация28КонтекстноеМеню" id="652"/>
+																	<ExtendedTooltip name="Декорация28РасширеннаяПодсказка" id="653"/>
+																</LabelDecoration>
+															</ChildItems>
+														</UsualGroup>
+													</ChildItems>
+												</UsualGroup>
+												<UsualGroup name="Группа26" id="654">
+													<Group>Vertical</Group>
+													<Behavior>Usual</Behavior>
+													<Representation>None</Representation>
+													<ShowTitle>false</ShowTitle>
+													<ExtendedTooltip name="Группа26РасширеннаяПодсказка" id="655"/>
+													<ChildItems>
+														<UsualGroup name="Группа27" id="656">
+															<Group>Horizontal</Group>
+															<Behavior>Usual</Behavior>
+															<Representation>None</Representation>
+															<ShowTitle>false</ShowTitle>
+															<ExtendedTooltip name="Группа27РасширеннаяПодсказка" id="657"/>
+															<ChildItems>
+																<LabelDecoration name="Декорация29" id="658">
+																	<Width>2</Width>
+																	<BackColor>web:LightGray</BackColor>
+																	<ContextMenu name="Декорация29КонтекстноеМеню" id="659"/>
+																	<ExtendedTooltip name="Декорация29РасширеннаяПодсказка" id="660"/>
+																</LabelDecoration>
+																<LabelDecoration name="Декорация30" id="661">
+																	<Title formatted="false">
+																		<v8:item>
+																			<v8:lang>ru</v8:lang>
+																			<v8:content>Замещенный</v8:content>
+																		</v8:item>
+																	</Title>
+																	<ContextMenu name="Декорация30КонтекстноеМеню" id="662"/>
+																	<ExtendedTooltip name="Декорация30РасширеннаяПодсказка" id="663"/>
+																</LabelDecoration>
+															</ChildItems>
+														</UsualGroup>
+														<UsualGroup name="Группа28" id="664">
+															<Group>Horizontal</Group>
+															<Behavior>Usual</Behavior>
+															<Representation>None</Representation>
+															<ShowTitle>false</ShowTitle>
+															<ExtendedTooltip name="Группа28РасширеннаяПодсказка" id="665"/>
+															<ChildItems>
+																<LabelDecoration name="Декорация31" id="666">
+																	<Width>2</Width>
+																	<BackColor>web:Red</BackColor>
+																	<ContextMenu name="Декорация31КонтекстноеМеню" id="667"/>
+																	<ExtendedTooltip name="Декорация31РасширеннаяПодсказка" id="668"/>
+																</LabelDecoration>
+																<LabelDecoration name="Декорация32" id="669">
+																	<Title formatted="false">
+																		<v8:item>
+																			<v8:lang>ru</v8:lang>
+																			<v8:content>Отмененный</v8:content>
+																		</v8:item>
+																	</Title>
+																	<ContextMenu name="Декорация32КонтекстноеМеню" id="670"/>
+																	<ExtendedTooltip name="Декорация32РасширеннаяПодсказка" id="671"/>
+																</LabelDecoration>
+															</ChildItems>
+														</UsualGroup>
+													</ChildItems>
+												</UsualGroup>
+												<UsualGroup name="Группа29" id="672">
+													<Group>Vertical</Group>
+													<Behavior>Usual</Behavior>
+													<Representation>None</Representation>
+													<ShowTitle>false</ShowTitle>
+													<ExtendedTooltip name="Группа29РасширеннаяПодсказка" id="673"/>
+													<ChildItems>
+														<UsualGroup name="Группа30" id="674">
+															<Group>Horizontal</Group>
+															<Behavior>Usual</Behavior>
+															<Representation>None</Representation>
+															<ShowTitle>false</ShowTitle>
+															<ExtendedTooltip name="Группа30РасширеннаяПодсказка" id="675"/>
+															<ChildItems>
+																<LabelDecoration name="Декорация33" id="676">
+																	<Width>2</Width>
+																	<BackColor>web:CornFlowerBlue</BackColor>
+																	<ContextMenu name="Декорация33КонтекстноеМеню" id="677"/>
+																	<ExtendedTooltip name="Декорация33РасширеннаяПодсказка" id="678"/>
+																</LabelDecoration>
+																<LabelDecoration name="Декорация34" id="679">
+																	<Title formatted="false">
+																		<v8:item>
+																			<v8:lang>ru</v8:lang>
+																			<v8:content>Прошедший по времени</v8:content>
+																		</v8:item>
+																	</Title>
+																	<ContextMenu name="Декорация34КонтекстноеМеню" id="680"/>
+																	<ExtendedTooltip name="Декорация34РасширеннаяПодсказка" id="681"/>
+																</LabelDecoration>
+															</ChildItems>
+														</UsualGroup>
+														<UsualGroup name="Группа31" id="682">
+															<Group>Horizontal</Group>
+															<Behavior>Usual</Behavior>
+															<Representation>None</Representation>
+															<ShowTitle>false</ShowTitle>
+															<ExtendedTooltip name="Группа31РасширеннаяПодсказка" id="683"/>
+															<ChildItems>
+																<LabelDecoration name="Декорация35" id="684">
+																	<Width>2</Width>
+																	<BackColor>web:BlueViolet</BackColor>
+																	<ContextMenu name="Декорация35КонтекстноеМеню" id="685"/>
+																	<ExtendedTooltip name="Декорация35РасширеннаяПодсказка" id="686"/>
+																</LabelDecoration>
+																<LabelDecoration name="Декорация36" id="687">
+																	<Title formatted="false">
+																		<v8:item>
+																			<v8:lang>ru</v8:lang>
+																			<v8:content>Нередактируемый</v8:content>
+																		</v8:item>
+																	</Title>
+																	<ContextMenu name="Декорация36КонтекстноеМеню" id="688"/>
+																	<ExtendedTooltip name="Декорация36РасширеннаяПодсказка" id="689"/>
+																</LabelDecoration>
+															</ChildItems>
+														</UsualGroup>
+													</ChildItems>
+												</UsualGroup>
+											</ChildItems>
+										</UsualGroup>
+										<Table name="ДокументыЗаказНаВнПотребление" id="320">
+											<Representation>List</Representation>
+											<ChangeRowSet>false</ChangeRowSet>
+											<RowSelectionMode>Row</RowSelectionMode>
+											<AutoInsertNewRow>true</AutoInsertNewRow>
+											<EnableStartDrag>true</EnableStartDrag>
+											<EnableDrag>true</EnableDrag>
+											<FileDragMode>AsFile</FileDragMode>
+											<RowsPicture>
+												<xr:Ref>CommonPicture.КоллекцияПиктограммСостоянияЗадач</xr:Ref>
+												<xr:LoadTransparent>true</xr:LoadTransparent>
+											</RowsPicture>
+											<SearchStringLocation>None</SearchStringLocation>
+											<ViewStatusLocation>None</ViewStatusLocation>
+											<SearchControlLocation>None</SearchControlLocation>
+											<RowFilter xsi:nil="true"/>
+											<ContextMenu name="ДокументыЗаказНаВнПотреблениеКонтекстноеМеню" id="321"/>
+											<AutoCommandBar name="ДокументыЗаказНаВнПотреблениеКоманднаяПанель" id="322">
+												<ChildItems>
+													<Button name="ДокументыЗаказНаВнПотреблениеДобавитьЗаказ" id="336">
+														<Type>CommandBarButton</Type>
+														<Representation>PictureAndText</Representation>
+														<CommandName>0</CommandName>
+														<Picture>
+															<xr:Ref>StdPicture.CreateListItem</xr:Ref>
+															<xr:LoadTransparent>true</xr:LoadTransparent>
+														</Picture>
+														<Title>
+															<v8:item>
+																<v8:lang>ru</v8:lang>
+																<v8:content>Добавить заказ на внутреннее потребление</v8:content>
+															</v8:item>
+														</Title>
+														<ExtendedTooltip name="ДокументыЗаказНаВнПотреблениеДобавитьЗаказРасширеннаяПодсказка" id="337"/>
+													</Button>
+													<Button name="ДокументыЗаказНаВнПотреблениеУдалитьЗаказНаВнПотребление" id="338">
+														<Type>CommandBarButton</Type>
+														<CommandName>0</CommandName>
+														<Title>
+															<v8:item>
+																<v8:lang>ru</v8:lang>
+																<v8:content>Удалить заказ на внутреннее потребление</v8:content>
+															</v8:item>
+														</Title>
+														<ExtendedTooltip name="ДокументыЗаказНаВнПотреблениеУдалитьЗаказНаВнПотреблениеРасширеннаяПодсказка" id="339"/>
+													</Button>
+												</ChildItems>
+											</AutoCommandBar>
+											<ExtendedTooltip name="ДокументыЗаказНаВнПотреблениеРасширеннаяПодсказка" id="323"/>
+											<SearchStringAddition name="ДокументыЗаказНаВнПотреблениеСтрокаПоиска" id="360">
+												<AdditionSource>
+													<Item>ДокументыЗаказНаВнПотребление</Item>
+													<Type>SearchStringRepresentation</Type>
+												</AdditionSource>
+												<ContextMenu name="ДокументыЗаказНаВнПотреблениеСтрокаПоискаКонтекстноеМеню" id="361"/>
+												<ExtendedTooltip name="ДокументыЗаказНаВнПотреблениеСтрокаПоискаРасширеннаяПодсказка" id="362"/>
+											</SearchStringAddition>
+											<ViewStatusAddition name="ДокументыЗаказНаВнПотреблениеСостояниеПросмотра" id="363">
+												<AdditionSource>
+													<Item>ДокументыЗаказНаВнПотребление</Item>
+													<Type>ViewStatusRepresentation</Type>
+												</AdditionSource>
+												<ContextMenu name="ДокументыЗаказНаВнПотреблениеСостояниеПросмотраКонтекстноеМеню" id="364"/>
+												<ExtendedTooltip name="ДокументыЗаказНаВнПотреблениеСостояниеПросмотраРасширеннаяПодсказка" id="365"/>
+											</ViewStatusAddition>
+											<SearchControlAddition name="ДокументыЗаказНаВнПотреблениеУправлениеПоиском" id="366">
+												<AdditionSource>
+													<Item>ДокументыЗаказНаВнПотребление</Item>
+													<Type>SearchControl</Type>
+												</AdditionSource>
+												<ContextMenu name="ДокументыЗаказНаВнПотреблениеУправлениеПоискомКонтекстноеМеню" id="367"/>
+												<ExtendedTooltip name="ДокументыЗаказНаВнПотреблениеУправлениеПоискомРасширеннаяПодсказка" id="368"/>
+											</SearchControlAddition>
+											<ChildItems>
+												<InputField name="ДокументыЗаказНаВнПотреблениеЗаказНаВнутреннееПотребление" id="327">
+													<ReadOnly>true</ReadOnly>
+													<EditMode>EnterOnInput</EditMode>
+													<ContextMenu name="ДокументыЗаказНаВнПотреблениеЗаказНаВнутреннееПотреблениеКонтекстноеМеню" id="328"/>
+													<ExtendedTooltip name="ДокументыЗаказНаВнПотреблениеЗаказНаВнутреннееПотреблениеРасширеннаяПодсказка" id="329"/>
+												</InputField>
+												<InputField name="ДокументыЗаказНаВнПотреблениеЗаказНаВнутреннееПотреблениеДатаОтгрузки" id="333">
+													<EditMode>EnterOnInput</EditMode>
+													<ContextMenu name="ДокументыЗаказНаВнПотреблениеЗаказНаВнутреннееПотреблениеДатаОтгрузкиКонтекстноеМеню" id="334"/>
+													<ExtendedTooltip name="ДокументыЗаказНаВнПотреблениеЗаказНаВнутреннееПотреблениеДатаОтгрузкиРасширеннаяПодсказка" id="335"/>
+												</InputField>
+												<InputField name="ДокументыЗаказНаВнПотреблениеЗаказНаВнутреннееПотреблениеСклад" id="330">
+													<EditMode>EnterOnInput</EditMode>
+													<ContextMenu name="ДокументыЗаказНаВнПотреблениеЗаказНаВнутреннееПотреблениеСкладКонтекстноеМеню" id="331"/>
+													<ExtendedTooltip name="ДокументыЗаказНаВнПотреблениеЗаказНаВнутреннееПотреблениеСкладРасширеннаяПодсказка" id="332"/>
+												</InputField>
+											</ChildItems>
+										</Table>
+									</ChildItems>
+								</UsualGroup>
+							</ChildItems>
+						</UsualGroup>
+					</ChildItems>
+				</Page>
+				<Page name="ГруппаСогласование" id="257">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Согласование</v8:content>
+						</v8:item>
+					</Title>
+					<ToolTip>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Группа согласование</v8:content>
+						</v8:item>
+					</ToolTip>
+					<Group>Horizontal</Group>
+					<ExtendedTooltip name="ГруппаСогласованиеРасширеннаяПодсказка" id="258"/>
+				</Page>
+				<Page name="ГруппаДополнительно" id="123">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Дополнительно</v8:content>
+						</v8:item>
+					</Title>
+					<ToolTip>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Группа дополнительно</v8:content>
+						</v8:item>
+					</ToolTip>
+					<ExtendedTooltip name="ГруппаДополнительноРасширеннаяПодсказка" id="124"/>
+					<ChildItems>
+						<InputField name="РассчитаноНаВерсииППР" id="594">
+							<ReadOnly>true</ReadOnly>
+							<ContextMenu name="РассчитаноНаВерсииППРКонтекстноеМеню" id="595"/>
+							<ExtendedTooltip name="РассчитаноНаВерсииППРРасширеннаяПодсказка" id="596"/>
+						</InputField>
+					</ChildItems>
+				</Page>
+				<Page name="ДиаграммаРемонтов" id="198">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Диаграмма ремонтов</v8:content>
+						</v8:item>
+					</Title>
+					<ToolTip>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Диаграмма ремонтов</v8:content>
+						</v8:item>
+					</ToolTip>
+					<ExtendedTooltip name="ДиаграммаРемонтовРасширеннаяПодсказка" id="199"/>
+					<ChildItems>
+						<UsualGroup name="Группа3" id="212">
+							<Title>
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>Командная панель</v8:content>
+								</v8:item>
+							</Title>
+							<Group>Horizontal</Group>
+							<Behavior>Usual</Behavior>
+							<Representation>None</Representation>
+							<ShowTitle>false</ShowTitle>
+							<ExtendedTooltip name="Группа3РасширеннаяПодсказка" id="213"/>
+							<ChildItems>
+								<CommandBar name="Группа6" id="391">
+									<HorizontalStretch>false</HorizontalStretch>
+									<ExtendedTooltip name="Группа6РасширеннаяПодсказка" id="392"/>
+									<ChildItems>
+										<Button name="ПостроитьДиаграммуГанта" id="208">
+											<Type>CommandBarButton</Type>
+											<Representation>PictureAndText</Representation>
+											<CommandName>0</CommandName>
+											<Picture>
+												<xr:Ref>CommonPicture.торо_Перерасчитать</xr:Ref>
+												<xr:LoadTransparent>true</xr:LoadTransparent>
+											</Picture>
+											<Title>
+												<v8:item>
+													<v8:lang>ru</v8:lang>
+													<v8:content>Построить / Обновить</v8:content>
+												</v8:item>
+											</Title>
+											<ExtendedTooltip name="ПостроитьДиаграммуГантаРасширеннаяПодсказка" id="209"/>
+										</Button>
+										<Button name="РазвернутьВсе" id="389">
+											<Type>CommandBarButton</Type>
+											<Representation>Picture</Representation>
+											<CommandName>0</CommandName>
+											<Picture>
+												<xr:Ref>CommonPicture.торо_РазвернутьВсе</xr:Ref>
+												<xr:LoadTransparent>true</xr:LoadTransparent>
+											</Picture>
+											<ExtendedTooltip name="РазвернутьВсеРасширеннаяПодсказка" id="390"/>
+										</Button>
+										<Button name="СвернутьВсе" id="387">
+											<Type>CommandBarButton</Type>
+											<Representation>Picture</Representation>
+											<CommandName>0</CommandName>
+											<Picture>
+												<xr:Ref>CommonPicture.торо_СвернутьВсе</xr:Ref>
+												<xr:LoadTransparent>true</xr:LoadTransparent>
+											</Picture>
+											<ExtendedTooltip name="СвернутьВсеРасширеннаяПодсказка" id="388"/>
+										</Button>
+										<Button name="ПоказатьЛегенду" id="513">
+											<Type>CommandBarButton</Type>
+											<Representation>Picture</Representation>
+											<CommandName>0</CommandName>
+											<Picture>
+												<xr:Ref>CommonPicture.торо_ЛегендаДиаграммы</xr:Ref>
+												<xr:LoadTransparent>true</xr:LoadTransparent>
+											</Picture>
+											<ExtendedTooltip name="ПоказатьЛегендуРасширеннаяПодсказка" id="514"/>
+										</Button>
+										<Button name="СортироватьПоНаименованию" id="210">
+											<Type>CommandBarButton</Type>
+											<Representation>Picture</Representation>
+											<CommandName>0</CommandName>
+											<Picture>
+												<xr:Ref>CommonPicture.торо_СортироватьСписок</xr:Ref>
+												<xr:LoadTransparent>true</xr:LoadTransparent>
+											</Picture>
+											<ExtendedTooltip name="СортироватьПоНаименованиюРасширеннаяПодсказка" id="211"/>
+										</Button>
+										<Button name="ОчиститьДиаграмму" id="605">
+											<Type>CommandBarButton</Type>
+											<CommandName>0</CommandName>
+											<ExtendedTooltip name="ОчиститьДиаграммуРасширеннаяПодсказка" id="606"/>
+										</Button>
+									</ChildItems>
+								</CommandBar>
+								<UsualGroup name="Группа2" id="206">
+									<Title>
+										<v8:item>
+											<v8:lang>ru</v8:lang>
+											<v8:content>Полоса регулирования</v8:content>
+										</v8:item>
+									</Title>
+									<Group>Horizontal</Group>
+									<Behavior>Usual</Behavior>
+									<Representation>None</Representation>
+									<ShowTitle>false</ShowTitle>
+									<ExtendedTooltip name="Группа2РасширеннаяПодсказка" id="207"/>
+									<ChildItems>
+										<TrackBarField name="ПолосаРегулированияДиаграммыГанта" id="203">
+											<TitleLocation>None</TitleLocation>
+											<Height>1</Height>
+											<MarkingAppearance>DontShow</MarkingAppearance>
+											<ContextMenu name="ПолосаРегулированияДиаграммыГантаКонтекстноеМеню" id="204"/>
+											<ExtendedTooltip name="ПолосаРегулированияДиаграммыГантаРасширеннаяПодсказка" id="205"/>
+										</TrackBarField>
+									</ChildItems>
+								</UsualGroup>
+							</ChildItems>
+						</UsualGroup>
+						<GanttChartField name="ДиаграммаГантаППР" id="200">
+							<DefaultItem>true</DefaultItem>
+							<TitleLocation>None</TitleLocation>
+							<ContextMenu name="ДиаграммаГантаППРКонтекстноеМеню" id="201"/>
+							<ExtendedTooltip name="ДиаграммаГантаППРРасширеннаяПодсказка" id="202"/>
+						</GanttChartField>
+						<UsualGroup name="ЛегендаДиаграммы" id="393">
+							<Title>
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>Легенда диаграммы</v8:content>
+								</v8:item>
+							</Title>
+							<ToolTip>
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>Легенда диаграммы</v8:content>
+								</v8:item>
+							</ToolTip>
+							<Group>Horizontal</Group>
+							<Behavior>Usual</Behavior>
+							<Representation>None</Representation>
+							<ShowTitle>false</ShowTitle>
+							<ExtendedTooltip name="ЛегендаДиаграммыРасширеннаяПодсказка" id="394"/>
+							<ChildItems>
+								<UsualGroup name="Группа14" id="457">
+									<Group>Vertical</Group>
+									<Behavior>Usual</Behavior>
+									<Representation>None</Representation>
+									<ShowTitle>false</ShowTitle>
+									<ExtendedTooltip name="Группа14РасширеннаяПодсказка" id="458"/>
+									<ChildItems>
+										<UsualGroup name="Группа13" id="449">
+											<Group>Horizontal</Group>
+											<Behavior>Usual</Behavior>
+											<Representation>None</Representation>
+											<ShowTitle>false</ShowTitle>
+											<ExtendedTooltip name="Группа13РасширеннаяПодсказка" id="450"/>
+											<ChildItems>
+												<LabelDecoration name="Декорация13" id="451">
+													<Width>2</Width>
+													<BackColor>web:Black</BackColor>
+													<ContextMenu name="Декорация13КонтекстноеМеню" id="452"/>
+													<ExtendedTooltip name="Декорация13РасширеннаяПодсказка" id="453"/>
+												</LabelDecoration>
+												<LabelDecoration name="Декорация14" id="454">
+													<Title formatted="false">
+														<v8:item>
+															<v8:lang>ru</v8:lang>
+															<v8:content>Запланированный</v8:content>
+														</v8:item>
+													</Title>
+													<ContextMenu name="Декорация14КонтекстноеМеню" id="455"/>
+													<ExtendedTooltip name="Декорация14РасширеннаяПодсказка" id="456"/>
+												</LabelDecoration>
+											</ChildItems>
+										</UsualGroup>
+										<UsualGroup name="Группа12" id="441">
+											<Group>Horizontal</Group>
+											<Behavior>Usual</Behavior>
+											<Representation>None</Representation>
+											<ShowTitle>false</ShowTitle>
+											<ExtendedTooltip name="Группа12РасширеннаяПодсказка" id="442"/>
+											<ChildItems>
+												<LabelDecoration name="Декорация11" id="443">
+													<Width>2</Width>
+													<BackColor>web:Orange</BackColor>
+													<ContextMenu name="Декорация11КонтекстноеМеню" id="444"/>
+													<ExtendedTooltip name="Декорация11РасширеннаяПодсказка" id="445"/>
+												</LabelDecoration>
+												<LabelDecoration name="Декорация12" id="446">
+													<Title formatted="false">
+														<v8:item>
+															<v8:lang>ru</v8:lang>
+															<v8:content>Измененный</v8:content>
+														</v8:item>
+													</Title>
+													<ContextMenu name="Декорация12КонтекстноеМеню" id="447"/>
+													<ExtendedTooltip name="Декорация12РасширеннаяПодсказка" id="448"/>
+												</LabelDecoration>
+											</ChildItems>
+										</UsualGroup>
+									</ChildItems>
+								</UsualGroup>
+								<UsualGroup name="Группа15" id="459">
+									<Group>Vertical</Group>
+									<Behavior>Usual</Behavior>
+									<Representation>None</Representation>
+									<ShowTitle>false</ShowTitle>
+									<ExtendedTooltip name="Группа15РасширеннаяПодсказка" id="460"/>
+									<ChildItems>
+										<UsualGroup name="Группа16" id="461">
+											<Group>Horizontal</Group>
+											<Behavior>Usual</Behavior>
+											<Representation>None</Representation>
+											<ShowTitle>false</ShowTitle>
+											<ExtendedTooltip name="Группа16РасширеннаяПодсказка" id="462"/>
+											<ChildItems>
+												<LabelDecoration name="Декорация15" id="463">
+													<Width>2</Width>
+													<BackColor>web:LightGray</BackColor>
+													<ContextMenu name="Декорация15КонтекстноеМеню" id="464"/>
+													<ExtendedTooltip name="Декорация15РасширеннаяПодсказка" id="465"/>
+												</LabelDecoration>
+												<LabelDecoration name="Декорация16" id="466">
+													<Title formatted="false">
+														<v8:item>
+															<v8:lang>ru</v8:lang>
+															<v8:content>Замещенный</v8:content>
+														</v8:item>
+													</Title>
+													<ContextMenu name="Декорация16КонтекстноеМеню" id="467"/>
+													<ExtendedTooltip name="Декорация16РасширеннаяПодсказка" id="468"/>
+												</LabelDecoration>
+											</ChildItems>
+										</UsualGroup>
+										<UsualGroup name="Группа17" id="469">
+											<Group>Horizontal</Group>
+											<Behavior>Usual</Behavior>
+											<Representation>None</Representation>
+											<ShowTitle>false</ShowTitle>
+											<ExtendedTooltip name="Группа17РасширеннаяПодсказка" id="470"/>
+											<ChildItems>
+												<LabelDecoration name="Декорация17" id="471">
+													<Width>2</Width>
+													<BackColor>web:Red</BackColor>
+													<ContextMenu name="Декорация17КонтекстноеМеню" id="472"/>
+													<ExtendedTooltip name="Декорация17РасширеннаяПодсказка" id="473"/>
+												</LabelDecoration>
+												<LabelDecoration name="Декорация18" id="474">
+													<Title formatted="false">
+														<v8:item>
+															<v8:lang>ru</v8:lang>
+															<v8:content>Отмененный</v8:content>
+														</v8:item>
+													</Title>
+													<ContextMenu name="Декорация18КонтекстноеМеню" id="475"/>
+													<ExtendedTooltip name="Декорация18РасширеннаяПодсказка" id="476"/>
+												</LabelDecoration>
+											</ChildItems>
+										</UsualGroup>
+									</ChildItems>
+								</UsualGroup>
+								<UsualGroup name="Группа18" id="477">
+									<Group>Vertical</Group>
+									<Behavior>Usual</Behavior>
+									<Representation>None</Representation>
+									<ShowTitle>false</ShowTitle>
+									<ExtendedTooltip name="Группа18РасширеннаяПодсказка" id="478"/>
+									<ChildItems>
+										<UsualGroup name="Группа19" id="479">
+											<Group>Horizontal</Group>
+											<Behavior>Usual</Behavior>
+											<Representation>None</Representation>
+											<ShowTitle>false</ShowTitle>
+											<ExtendedTooltip name="Группа19РасширеннаяПодсказка" id="480"/>
+											<ChildItems>
+												<LabelDecoration name="Декорация19" id="481">
+													<Width>2</Width>
+													<BackColor>web:CornFlowerBlue</BackColor>
+													<ContextMenu name="Декорация19КонтекстноеМеню" id="482"/>
+													<ExtendedTooltip name="Декорация19РасширеннаяПодсказка" id="483"/>
+												</LabelDecoration>
+												<LabelDecoration name="Декорация20" id="484">
+													<Title formatted="false">
+														<v8:item>
+															<v8:lang>ru</v8:lang>
+															<v8:content>Прошедший по времени</v8:content>
+														</v8:item>
+													</Title>
+													<ContextMenu name="Декорация20КонтекстноеМеню" id="485"/>
+													<ExtendedTooltip name="Декорация20РасширеннаяПодсказка" id="486"/>
+												</LabelDecoration>
+											</ChildItems>
+										</UsualGroup>
+										<UsualGroup name="Группа20" id="487">
+											<Group>Horizontal</Group>
+											<Behavior>Usual</Behavior>
+											<Representation>None</Representation>
+											<ShowTitle>false</ShowTitle>
+											<ExtendedTooltip name="Группа20РасширеннаяПодсказка" id="488"/>
+											<ChildItems>
+												<LabelDecoration name="Декорация21" id="489">
+													<Width>2</Width>
+													<BackColor>web:ForestGreen</BackColor>
+													<ContextMenu name="Декорация21КонтекстноеМеню" id="490"/>
+													<ExtendedTooltip name="Декорация21РасширеннаяПодсказка" id="491"/>
+												</LabelDecoration>
+												<LabelDecoration name="Декорация22" id="492">
+													<Title formatted="false">
+														<v8:item>
+															<v8:lang>ru</v8:lang>
+															<v8:content>Пересекающийся</v8:content>
+														</v8:item>
+													</Title>
+													<ContextMenu name="Декорация22КонтекстноеМеню" id="493"/>
+													<ExtendedTooltip name="Декорация22РасширеннаяПодсказка" id="494"/>
+												</LabelDecoration>
+											</ChildItems>
+										</UsualGroup>
+									</ChildItems>
+								</UsualGroup>
+								<UsualGroup name="Группа21" id="495">
+									<Group>Vertical</Group>
+									<Behavior>Usual</Behavior>
+									<Representation>None</Representation>
+									<ShowTitle>false</ShowTitle>
+									<ExtendedTooltip name="Группа21РасширеннаяПодсказка" id="496"/>
+									<ChildItems>
+										<UsualGroup name="Группа22" id="497">
+											<Group>Horizontal</Group>
+											<Behavior>Usual</Behavior>
+											<Representation>None</Representation>
+											<ShowTitle>false</ShowTitle>
+											<ExtendedTooltip name="Группа22РасширеннаяПодсказка" id="498"/>
+											<ChildItems>
+												<LabelDecoration name="Декорация23" id="499">
+													<Width>2</Width>
+													<BackColor>web:BlueViolet</BackColor>
+													<ContextMenu name="Декорация23КонтекстноеМеню" id="500"/>
+													<ExtendedTooltip name="Декорация23РасширеннаяПодсказка" id="501"/>
+												</LabelDecoration>
+												<LabelDecoration name="Декорация24" id="502">
+													<Title formatted="false">
+														<v8:item>
+															<v8:lang>ru</v8:lang>
+															<v8:content>Нередактируемый</v8:content>
+														</v8:item>
+													</Title>
+													<ContextMenu name="Декорация24КонтекстноеМеню" id="503"/>
+													<ExtendedTooltip name="Декорация24РасширеннаяПодсказка" id="504"/>
+												</LabelDecoration>
+											</ChildItems>
+										</UsualGroup>
+									</ChildItems>
+								</UsualGroup>
+							</ChildItems>
+						</UsualGroup>
+					</ChildItems>
+				</Page>
+				<Page name="ГруппаДополнительныеРеквизиты" id="562">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Дополнительные реквизиты</v8:content>
+						</v8:item>
+					</Title>
+					<ToolTip>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Дополнительные реквизиты</v8:content>
+						</v8:item>
+					</ToolTip>
+					<ExtendedTooltip name="ГруппаДополнительныеРеквизитыРасширеннаяПодсказка" id="563"/>
+				</Page>
+			</ChildItems>
+		</Pages>
+		<UsualGroup name="КомментарийИОтветственный" id="589">
+			<Height>1</Height>
+			<GroupVerticalAlign>Center</GroupVerticalAlign>
+			<Group>AlwaysHorizontal</Group>
+			<VerticalAlign>Center</VerticalAlign>
+			<Behavior>Usual</Behavior>
+			<Representation>None</Representation>
+			<ShowTitle>false</ShowTitle>
+			<ExtendedTooltip name="КомментарийИОтветственныйРасширеннаяПодсказка" id="590"/>
+			<ChildItems>
+				<InputField name="Комментарий" id="13">
+					<TitleLocation>Left</TitleLocation>
+					<EditMode>EnterOnInput</EditMode>
+					<AutoMaxWidth>false</AutoMaxWidth>
+					<Height>1</Height>
+					<AutoMaxHeight>false</AutoMaxHeight>
+					<MaxHeight>1</MaxHeight>
+					<ChoiceButton>true</ChoiceButton>
+					<ContextMenu name="КомментарийКонтекстноеМеню" id="14"/>
+					<ExtendedTooltip name="КомментарийРасширеннаяПодсказка" id="15"/>
+				</InputField>
+				<InputField name="Ответственный" id="19">
+					<EditMode>EnterOnInput</EditMode>
+					<AutoMaxWidth>false</AutoMaxWidth>
+					<ContextMenu name="ОтветственныйКонтекстноеМеню" id="20"/>
+					<ExtendedTooltip name="ОтветственныйРасширеннаяПодсказка" id="21"/>
+				</InputField>
+				<InputField name="Автор" id="618">
+					<Enabled>false</Enabled>
+					<ContextMenu name="АвторКонтекстноеМеню" id="619"/>
+					<ExtendedTooltip name="АвторРасширеннаяПодсказка" id="620"/>
+				</InputField>
+			</ChildItems>
+		</UsualGroup>
+	</ChildItems>
+	<Attributes>
+		<ConditionalAppearance>
+			<dcsset:item>
+				<dcsset:selection>
+					<dcsset:item>
+						<dcsset:field>ПланРемонтовДатаНач</dcsset:field>
+					</dcsset:item>
+					<dcsset:item>
+						<dcsset:field>ПланРемонтовДатаКон</dcsset:field>
+					</dcsset:item>
+				</dcsset:selection>
+				<dcsset:filter>
+					<dcsset:item xsi:type="dcsset:FilterItemComparison">
+						<dcsset:left xsi:type="dcscor:Field">Объект.ПланРемонтов.Отменен</dcsset:left>
+						<dcsset:comparisonType>Equal</dcsset:comparisonType>
+						<dcsset:right xsi:type="xs:boolean">true</dcsset:right>
+					</dcsset:item>
+				</dcsset:filter>
+				<dcsset:appearance>
+					<dcscor:item xsi:type="dcsset:SettingsParameterValue">
+						<dcscor:parameter>ТолькоПросмотр</dcscor:parameter>
+						<dcscor:value xsi:type="xs:boolean">true</dcscor:value>
+					</dcscor:item>
+				</dcsset:appearance>
+			</dcsset:item>
+			<dcsset:item>
+				<dcsset:selection>
+					<dcsset:item>
+						<dcsset:field>ФормаУстановитьОценкуРМ</dcsset:field>
+					</dcsset:item>
+				</dcsset:selection>
+				<dcsset:filter>
+					<dcsset:item xsi:type="dcsset:FilterItemComparison">
+						<dcsset:left xsi:type="dcscor:Field">Объект.ВидОперации</dcsset:left>
+						<dcsset:comparisonType>NotEqual</dcsset:comparisonType>
+						<dcsset:right xsi:type="dcscor:DesignTimeValue">Перечисление.торо_ВидыОперацийПланаГрафикаППР.ПланРабот</dcsset:right>
+					</dcsset:item>
+				</dcsset:filter>
+				<dcsset:appearance>
+					<dcscor:item xsi:type="dcsset:SettingsParameterValue">
+						<dcscor:parameter>Видимость</dcscor:parameter>
+						<dcscor:value xsi:type="xs:boolean">false</dcscor:value>
+					</dcscor:item>
+				</dcsset:appearance>
+			</dcsset:item>
+			<dcsset:item>
+				<dcsset:selection>
+					<dcsset:item>
+						<dcsset:field>ДеревоПланаГрафикаППРСУчетомПозицииКорректироватьППРПоЛимитам</dcsset:field>
+					</dcsset:item>
+				</dcsset:selection>
+				<dcsset:filter>
+					<dcsset:item xsi:type="dcsset:FilterItemComparison">
+						<dcsset:left xsi:type="dcscor:Field">Объект.ВидОперации</dcsset:left>
+						<dcsset:comparisonType>NotEqual</dcsset:comparisonType>
+						<dcsset:right xsi:type="dcscor:DesignTimeValue">Перечисление.торо_ВидыОперацийПланаГрафикаППР.Корректировка</dcsset:right>
+					</dcsset:item>
+				</dcsset:filter>
+				<dcsset:appearance>
+					<dcscor:item xsi:type="dcsset:SettingsParameterValue">
+						<dcscor:parameter>Видимость</dcscor:parameter>
+						<dcscor:value xsi:type="xs:boolean">false</dcscor:value>
+					</dcscor:item>
+				</dcsset:appearance>
+			</dcsset:item>
+			<dcsset:item>
+				<dcsset:selection>
+					<dcsset:item>
+						<dcsset:field>ПланРемонтовСкладОбеспеченияМТР</dcsset:field>
+					</dcsset:item>
+				</dcsset:selection>
+				<dcsset:filter>
+					<dcsset:item xsi:type="dcsset:FilterItemComparison">
+						<dcsset:left xsi:type="dcscor:Field">Объект.ПланРемонтов.Склад</dcsset:left>
+						<dcsset:comparisonType>Filled</dcsset:comparisonType>
+					</dcsset:item>
+				</dcsset:filter>
+				<dcsset:appearance>
+					<dcscor:item xsi:type="dcsset:SettingsParameterValue">
+						<dcscor:parameter>Отображать</dcscor:parameter>
+						<dcscor:value xsi:type="xs:boolean">false</dcscor:value>
+					</dcscor:item>
+				</dcsset:appearance>
+			</dcsset:item>
+			<dcsset:item>
+				<dcsset:selection>
+					<dcsset:item>
+						<dcsset:field>ПланРемонтовСкладОбеспеченияМТР</dcsset:field>
+					</dcsset:item>
+				</dcsset:selection>
+				<dcsset:filter>
+					<dcsset:item xsi:type="dcsset:FilterItemComparison">
+						<dcsset:left xsi:type="dcscor:Field">Объект.ПланРемонтов.Склад</dcsset:left>
+						<dcsset:comparisonType>NotFilled</dcsset:comparisonType>
+					</dcsset:item>
+				</dcsset:filter>
+				<dcsset:appearance>
+					<dcscor:item xsi:type="dcsset:SettingsParameterValue">
+						<dcscor:parameter>ЦветТекста</dcscor:parameter>
+						<dcscor:value xsi:type="v8ui:Color">#C0C0C0</dcscor:value>
+					</dcscor:item>
+				</dcsset:appearance>
+			</dcsset:item>
+			<dcsset:item>
+				<dcsset:selection>
+					<dcsset:item>
+						<dcsset:field>ПланРемонтовПричинаЗакрытия</dcsset:field>
+					</dcsset:item>
+				</dcsset:selection>
+				<dcsset:filter>
+					<dcsset:item xsi:type="dcsset:FilterItemComparison">
+						<dcsset:left xsi:type="dcscor:Field">Объект.ПланРемонтов.Отменен</dcsset:left>
+						<dcsset:comparisonType>Equal</dcsset:comparisonType>
+						<dcsset:right xsi:type="xs:boolean">false</dcsset:right>
+					</dcsset:item>
+					<dcsset:item xsi:type="dcsset:FilterItemComparison">
+						<dcsset:left xsi:type="dcscor:Field">Объект.ПланРемонтов.Перенесенный</dcsset:left>
+						<dcsset:comparisonType>Equal</dcsset:comparisonType>
+						<dcsset:right xsi:type="xs:boolean">false</dcsset:right>
+					</dcsset:item>
+				</dcsset:filter>
+				<dcsset:appearance>
+					<dcscor:item xsi:type="dcsset:SettingsParameterValue">
+						<dcscor:parameter>ТолькоПросмотр</dcscor:parameter>
+						<dcscor:value xsi:type="xs:boolean">true</dcscor:value>
+					</dcscor:item>
+				</dcsset:appearance>
+			</dcsset:item>
+		</ConditionalAppearance>
+	</Attributes>
+	<BaseForm version="2.20">
+		<AutoTitle>false</AutoTitle>
+		<VerticalScroll>useIfNecessary</VerticalScroll>
+		<AutoTime>DontUse</AutoTime>
+		<UsePostingMode>Auto</UsePostingMode>
+		<RepostOnWrite>true</RepostOnWrite>
+		<AutoCommandBar name="ФормаКоманднаяПанель" id="-1">
+			<ChildItems>
+				<Popup name="ПодменюСоздатьНаОсновании" id="624">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Создать на основании</v8:content>
+						</v8:item>
+					</Title>
+					<ToolTip>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Создать на основании</v8:content>
+						</v8:item>
+					</ToolTip>
+					<Representation>Text</Representation>
+					<ExtendedTooltip name="ПодменюСоздатьНаОснованииРасширеннаяПодсказка" id="625"/>
+				</Popup>
+				<ButtonGroup name="ФормаГлобальныеКоманды" id="626">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Форма глобальные команды</v8:content>
+						</v8:item>
+					</Title>
+					<ToolTip>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Форма глобальные команды</v8:content>
+						</v8:item>
+					</ToolTip>
+					<CommandSource>FormCommandPanelGlobalCommands</CommandSource>
+					<ExtendedTooltip name="ФормаГлобальныеКомандыРасширеннаяПодсказка" id="627"/>
+				</ButtonGroup>
+				<Button name="ФормаУстановитьОценкуРМ" id="233">
+					<Type>CommandBarButton</Type>
+					<CommandName>0</CommandName>
+					<ExtendedTooltip name="ФормаУстановитьОценкуРМРасширеннаяПодсказка" id="234"/>
+				</Button>
+				<Button name="Форма4РассчитатьВФоновомРежиме" id="697">
+					<Type>CommandBarButton</Type>
+					<CommandName>0</CommandName>
+					<ExtendedTooltip name="Форма4РассчитатьВФоновомРежимеРасширеннаяПодсказка" id="698"/>
+				</Button>
+			</ChildItems>
+		</AutoCommandBar>
+		<ChildItems>
+			<UsualGroup name="ДатаИНомер" id="119">
+				<Title>
+					<v8:item>
+						<v8:lang>ru</v8:lang>
+						<v8:content>Дата и номер</v8:content>
+					</v8:item>
+				</Title>
+				<ToolTip>
+					<v8:item>
+						<v8:lang>ru</v8:lang>
+						<v8:content>Дата и номер</v8:content>
+					</v8:item>
+				</ToolTip>
+				<Behavior>Usual</Behavior>
+				<ShowTitle>false</ShowTitle>
+				<ExtendedTooltip name="ДатаИНомерРасширеннаяПодсказка" id="120"/>
+				<ChildItems>
+					<UsualGroup name="Группа4" id="547">
+						<Group>Horizontal</Group>
+						<Behavior>Usual</Behavior>
+						<Representation>None</Representation>
+						<ShowTitle>false</ShowTitle>
+						<ExtendedTooltip name="Группа4РасширеннаяПодсказка" id="548"/>
+						<ChildItems>
+							<InputField name="Номер" id="1">
+								<EditMode>EnterOnInput</EditMode>
+								<Width>8</Width>
+								<HorizontalStretch>false</HorizontalStretch>
+								<ContextMenu name="НомерКонтекстноеМеню" id="2"/>
+								<ExtendedTooltip name="НомерРасширеннаяПодсказка" id="3"/>
+							</InputField>
+							<InputField name="Дата" id="4">
+								<Title>
+									<v8:item>
+										<v8:lang>ru</v8:lang>
+										<v8:content>от</v8:content>
+									</v8:item>
+								</Title>
+								<EditMode>EnterOnInput</EditMode>
+								<Width>14</Width>
+								<ContextMenu name="ДатаКонтекстноеМеню" id="5"/>
+								<ExtendedTooltip name="ДатаРасширеннаяПодсказка" id="6"/>
+							</InputField>
+						</ChildItems>
+					</UsualGroup>
+					<UsualGroup name="Группа7" id="549">
+						<Group>Horizontal</Group>
+						<Behavior>Usual</Behavior>
+						<Representation>None</Representation>
+						<ShowTitle>false</ShowTitle>
+						<ExtendedTooltip name="Группа7РасширеннаяПодсказка" id="550"/>
+						<ChildItems>
+							<InputField name="ДатаПланирования" id="7">
+								<EditMode>EnterOnInput</EditMode>
+								<Width>10</Width>
+								<ContextMenu name="ДатаПланированияКонтекстноеМеню" id="8"/>
+								<ExtendedTooltip name="ДатаПланированияРасширеннаяПодсказка" id="9"/>
+							</InputField>
+							<InputField name="КоличествоПериодов" id="10">
+								<Title>
+									<v8:item>
+										<v8:lang>ru</v8:lang>
+										<v8:content>Продолжительность</v8:content>
+									</v8:item>
+								</Title>
+								<EditMode>EnterOnInput</EditMode>
+								<Width>3</Width>
+								<ContextMenu name="КоличествоПериодовКонтекстноеМеню" id="11"/>
+								<ExtendedTooltip name="КоличествоПериодовРасширеннаяПодсказка" id="12"/>
+							</InputField>
+							<InputField name="ПериодичностьДетализации" id="22">
+								<TitleLocation>None</TitleLocation>
+								<EditMode>EnterOnInput</EditMode>
+								<Width>10</Width>
+								<ContextMenu name="ПериодичностьДетализацииКонтекстноеМеню" id="23"/>
+								<ExtendedTooltip name="ПериодичностьДетализацииРасширеннаяПодсказка" id="24"/>
+							</InputField>
+							<Button name="РассчитатьПараметрыГрафика" id="603">
+								<Type>UsualButton</Type>
+								<CommandName>0</CommandName>
+								<ExtendedTooltip name="РассчитатьПараметрыГрафикаРасширеннаяПодсказка" id="604"/>
+							</Button>
+							<InputField name="ВидОперации" id="621">
+								<Visible>false</Visible>
+								<ContextMenu name="ВидОперацииКонтекстноеМеню" id="622"/>
+								<ExtendedTooltip name="ВидОперацииРасширеннаяПодсказка" id="623"/>
+							</InputField>
+						</ChildItems>
+					</UsualGroup>
+				</ChildItems>
+			</UsualGroup>
+			<InputField name="Ссылка" id="228">
+				<UserVisible>
+					<xr:Common>false</xr:Common>
+				</UserVisible>
+				<AutoMaxWidth>false</AutoMaxWidth>
+				<ContextMenu name="СсылкаКонтекстноеМеню" id="229"/>
+				<ExtendedTooltip name="СсылкаРасширеннаяПодсказка" id="230"/>
+			</InputField>
+			<UsualGroup name="ГруппаОрганизацияПодразделениеОтбор" id="545">
+				<Title>
+					<v8:item>
+						<v8:lang>ru</v8:lang>
+						<v8:content>Группа организация подразделение отбор</v8:content>
+					</v8:item>
+				</Title>
+				<ToolTip>
+					<v8:item>
+						<v8:lang>ru</v8:lang>
+						<v8:content>Группа организация подразделение отбор</v8:content>
+					</v8:item>
+				</ToolTip>
+				<Group>Vertical</Group>
+				<Behavior>Usual</Behavior>
+				<Representation>None</Representation>
+				<ShowTitle>false</ShowTitle>
+				<ExtendedTooltip name="ГруппаОрганизацияПодразделениеОтборРасширеннаяПодсказка" id="546"/>
+				<ChildItems>
+					<UsualGroup name="ОрганизацияИПодразделение" id="121">
+						<Title>
+							<v8:item>
+								<v8:lang>ru</v8:lang>
+								<v8:content>Организация и подразделение</v8:content>
+							</v8:item>
+						</Title>
+						<ToolTip>
+							<v8:item>
+								<v8:lang>ru</v8:lang>
+								<v8:content>Организация и подразделение</v8:content>
+							</v8:item>
+						</ToolTip>
+						<Group>Horizontal</Group>
+						<Behavior>Usual</Behavior>
+						<Representation>None</Representation>
+						<United>false</United>
+						<ShowTitle>false</ShowTitle>
+						<ExtendedTooltip name="ОрганизацияИПодразделениеРасширеннаяПодсказка" id="122"/>
+						<ChildItems>
+							<InputField name="Организация" id="16">
+								<EditMode>EnterOnInput</EditMode>
+								<AutoMaxWidth>false</AutoMaxWidth>
+								<ContextMenu name="ОрганизацияКонтекстноеМеню" id="17"/>
+								<ExtendedTooltip name="ОрганизацияРасширеннаяПодсказка" id="18"/>
+							</InputField>
+							<InputField name="Подразделение" id="37">
+								<EditMode>EnterOnInput</EditMode>
+								<AutoMaxWidth>false</AutoMaxWidth>
+								<ContextMenu name="ПодразделениеКонтекстноеМеню" id="38"/>
+								<ExtendedTooltip name="ПодразделениеРасширеннаяПодсказка" id="39"/>
+							</InputField>
+						</ChildItems>
+					</UsualGroup>
+					<UsualGroup name="ПараметрыОтбора" id="525">
+						<Title>
+							<v8:item>
+								<v8:lang>ru</v8:lang>
+								<v8:content>Параметры отбора</v8:content>
+							</v8:item>
+						</Title>
+						<ToolTip>
+							<v8:item>
+								<v8:lang>ru</v8:lang>
+								<v8:content>Параметры отбора</v8:content>
+							</v8:item>
+						</ToolTip>
+						<Group>Horizontal</Group>
+						<Behavior>Usual</Behavior>
+						<Representation>None</Representation>
+						<United>false</United>
+						<ShowTitle>false</ShowTitle>
+						<ExtendedTooltip name="ПараметрыОтбораРасширеннаяПодсказка" id="526"/>
+						<ChildItems>
+							<InputField name="ОрганизацияВладелец" id="522">
+								<AutoMaxWidth>false</AutoMaxWidth>
+								<ContextMenu name="ОрганизацияВладелецКонтекстноеМеню" id="523"/>
+								<ExtendedTooltip name="ОрганизацияВладелецРасширеннаяПодсказка" id="524"/>
+							</InputField>
+							<InputField name="ПодразделениеВладелец" id="527">
+								<AutoMaxWidth>false</AutoMaxWidth>
+								<ContextMenu name="ПодразделениеВладелецКонтекстноеМеню" id="528"/>
+								<ExtendedTooltip name="ПодразделениеВладелецРасширеннаяПодсказка" id="529"/>
+							</InputField>
+						</ChildItems>
+					</UsualGroup>
+				</ChildItems>
+			</UsualGroup>
+			<CheckBoxField name="ФлагВыводДиаграммы" id="25">
+				<Visible>false</Visible>
+				<EditMode>EnterOnInput</EditMode>
+				<CheckBoxType>Auto</CheckBoxType>
+				<ContextMenu name="ФлагВыводДиаграммыКонтекстноеМеню" id="26"/>
+				<ExtendedTooltip name="ФлагВыводДиаграммыРасширеннаяПодсказка" id="27"/>
+			</CheckBoxField>
+			<InputField name="ДокументОснование" id="34">
+				<Title>
+					<v8:item>
+						<v8:lang>ru</v8:lang>
+						<v8:content>Уточняемый план-график</v8:content>
+					</v8:item>
+				</Title>
+				<EditMode>EnterOnInput</EditMode>
+				<AutoMaxWidth>false</AutoMaxWidth>
+				<ChoiceHistoryOnInput>DontUse</ChoiceHistoryOnInput>
+				<ContextMenu name="ДокументОснованиеКонтекстноеМеню" id="35"/>
+				<ExtendedTooltip name="ДокументОснованиеРасширеннаяПодсказка" id="36"/>
+			</InputField>
+			<UsualGroup name="ГруппаСтатусСогласования" id="249">
+				<Title>
+					<v8:item>
+						<v8:lang>ru</v8:lang>
+						<v8:content>Группа статус согласования</v8:content>
+					</v8:item>
+				</Title>
+				<ToolTip>
+					<v8:item>
+						<v8:lang>ru</v8:lang>
+						<v8:content>Группа статус согласования</v8:content>
+					</v8:item>
+				</ToolTip>
+				<Group>Horizontal</Group>
+				<Behavior>Usual</Behavior>
+				<ShowTitle>false</ShowTitle>
+				<ExtendedTooltip name="ГруппаСтатусСогласованияРасширеннаяПодсказка" id="250"/>
+			</UsualGroup>
+			<Pages name="Страницы" id="40">
+				<Title>
+					<v8:item>
+						<v8:lang>ru</v8:lang>
+						<v8:content>Страницы</v8:content>
+					</v8:item>
+				</Title>
+				<PagesRepresentation>TabsOnTop</PagesRepresentation>
+				<ExtendedTooltip name="СтраницыРасширеннаяПодсказка" id="41"/>
+				<ChildItems>
+					<Page name="ГруппаПланГрафикППР" id="42">
+						<Title>
+							<v8:item>
+								<v8:lang>ru</v8:lang>
+								<v8:content>План-график ППР</v8:content>
+							</v8:item>
+						</Title>
+						<ToolTip>
+							<v8:item>
+								<v8:lang>ru</v8:lang>
+								<v8:content>Группа план график ППР</v8:content>
+							</v8:item>
+						</ToolTip>
+						<ExtendedTooltip name="ГруппаПланГрафикППРРасширеннаяПодсказка" id="43"/>
+						<ChildItems>
+							<UsualGroup name="Группа1" id="145">
+								<Title>
+									<v8:item>
+										<v8:lang>ru</v8:lang>
+										<v8:content>Дерево и план ремонтов</v8:content>
+									</v8:item>
+								</Title>
+								<Group>Horizontal</Group>
+								<Behavior>Usual</Behavior>
+								<Representation>None</Representation>
+								<ShowTitle>false</ShowTitle>
+								<ExtendedTooltip name="Группа1РасширеннаяПодсказка" id="146"/>
+								<ChildItems>
+									<Table name="ДеревоПланаГрафикаППРСУчетомПозиции" id="151">
+										<Representation>Tree</Representation>
+										<FileDragMode>AsFile</FileDragMode>
+										<RowsPicture>
+											<xr:Ref>CommonPicture.торо_КоллекцияВидыОбъектов</xr:Ref>
+											<xr:LoadTransparent>true</xr:LoadTransparent>
+										</RowsPicture>
+										<SearchStringLocation>None</SearchStringLocation>
+										<ViewStatusLocation>None</ViewStatusLocation>
+										<SearchControlLocation>None</SearchControlLocation>
+										<ContextMenu name="ДеревоПланаГрафикаППРСУчетомПозицииКонтекстноеМеню" id="152">
+											<ChildItems>
+												<Button name="ДеревоПланаГрафикаППРСУчетомПозицииКонтекстноеМенюПоказатьПолноеПоложение" id="630">
+													<Type>CommandBarButton</Type>
+													<CommandName>0</CommandName>
+													<ExtendedTooltip name="ДеревоПланаГрафикаППРСУчетомПозицииКонтекстноеМенюПоказатьПолноеПоложениеРасширеннаяПодсказка" id="631"/>
+												</Button>
+											</ChildItems>
+										</ContextMenu>
+										<AutoCommandBar name="ДеревоПланаГрафикаППРСУчетомПозицииКоманднаяПанель" id="153">
+											<ChildItems>
+												<Button name="ДеревоПланаГрафикаППРСУчетомПозицииПодбор" id="192">
+													<Type>CommandBarButton</Type>
+													<CommandName>0</CommandName>
+													<ExtendedTooltip name="ДеревоПланаГрафикаППРСУчетомПозицииПодборРасширеннаяПодсказка" id="193"/>
+												</Button>
+												<Button name="ДеревоПланаГрафикаППРСУчетомПозицииИзменитьРемонты" id="170">
+													<Type>CommandBarButton</Type>
+													<CommandName>0</CommandName>
+													<ExtendedTooltip name="ДеревоПланаГрафикаППРСУчетомПозицииИзменитьРемонтыРасширеннаяПодсказка" id="171"/>
+												</Button>
+												<ButtonGroup name="ДеревоПланаГрафикаППРСУчетомПозицииГруппаУправлениеДеревом" id="628">
+													<Title>
+														<v8:item>
+															<v8:lang>ru</v8:lang>
+															<v8:content>Дерево плана графика ППРСУчетом позиции группа управление деревом</v8:content>
+														</v8:item>
+													</Title>
+													<ToolTip>
+														<v8:item>
+															<v8:lang>ru</v8:lang>
+															<v8:content>Дерево плана графика ППРСУчетом позиции группа управление деревом</v8:content>
+														</v8:item>
+													</ToolTip>
+													<Representation>Compact</Representation>
+													<ExtendedTooltip name="ДеревоПланаГрафикаППРСУчетомПозицииГруппаУправлениеДеревомРасширеннаяПодсказка" id="629"/>
+													<ChildItems>
+														<Button name="ДеревоПланаГрафикаППРСУчетомПозицииРазвернутьВсе" id="574">
+															<Type>CommandBarButton</Type>
+															<CommandName>0</CommandName>
+															<Picture>
+																<xr:Ref>CommonPicture.торо_РазвернутьВсе</xr:Ref>
+																<xr:LoadTransparent>true</xr:LoadTransparent>
+															</Picture>
+															<ExtendedTooltip name="ДеревоПланаГрафикаППРСУчетомПозицииРазвернутьВсеРасширеннаяПодсказка" id="575"/>
+														</Button>
+														<Button name="ДеревоПланаГрафикаППРСУчетомПозицииСвернутьВсе" id="572">
+															<Type>CommandBarButton</Type>
+															<CommandName>0</CommandName>
+															<Picture>
+																<xr:Ref>CommonPicture.торо_СвернутьВсе</xr:Ref>
+																<xr:LoadTransparent>true</xr:LoadTransparent>
+															</Picture>
+															<ExtendedTooltip name="ДеревоПланаГрафикаППРСУчетомПозицииСвернутьВсеРасширеннаяПодсказка" id="573"/>
+														</Button>
+													</ChildItems>
+												</ButtonGroup>
+												<Button name="ДеревоПланаГрафикаППРСУчетомПозицииУдалить" id="172">
+													<Type>CommandBarButton</Type>
+													<Representation>Picture</Representation>
+													<CommandName>0</CommandName>
+													<Picture>
+														<xr:Ref>StdPicture.Delete</xr:Ref>
+														<xr:LoadTransparent>true</xr:LoadTransparent>
+													</Picture>
+													<LocationInCommandBar>InCommandBarAndInAdditionalSubmenu</LocationInCommandBar>
+													<ExtendedTooltip name="ДеревоПланаГрафикаППРСУчетомПозицииУдалитьРасширеннаяПодсказка" id="173"/>
+												</Button>
+												<Button name="ДеревоПланаГрафикаППРСУчетомПозицииПоказатьПолноеПоложение" id="632">
+													<Type>CommandBarButton</Type>
+													<CommandName>0</CommandName>
+													<ExtendedTooltip name="ДеревоПланаГрафикаППРСУчетомПозицииПоказатьПолноеПоложениеРасширеннаяПодсказка" id="633"/>
+												</Button>
+												<Button name="ДеревоПланаГрафикаППРСУчетомПозицииСортироватьСписокПоВозрастанию" id="178">
+													<Type>CommandBarButton</Type>
+													<CommandName>0</CommandName>
+													<ExtendedTooltip name="ДеревоПланаГрафикаППРСУчетомПозицииСортироватьСписокПоВозрастаниюРасширеннаяПодсказка" id="179"/>
+												</Button>
+												<Button name="ДеревоПланаГрафикаППРСУчетомПозицииСортироватьСписокПоУбыванию" id="184">
+													<Type>CommandBarButton</Type>
+													<CommandName>0</CommandName>
+													<ExtendedTooltip name="ДеревоПланаГрафикаППРСУчетомПозицииСортироватьСписокПоУбываниюРасширеннаяПодсказка" id="185"/>
+												</Button>
+												<Button name="ДеревоПланаГрафикаППРСУчетомПозицииПоказыватьПоложение" id="164">
+													<Type>CommandBarButton</Type>
+													<CommandName>0</CommandName>
+													<Picture>
+														<xr:Ref>CommonPicture.торо_ИерархическийПросмотр</xr:Ref>
+														<xr:LoadTransparent>true</xr:LoadTransparent>
+													</Picture>
+													<LocationInCommandBar>InAdditionalSubmenu</LocationInCommandBar>
+													<ExtendedTooltip name="ДеревоПланаГрафикаППРСУчетомПозицииПоказыватьПоложениеРасширеннаяПодсказка" id="165"/>
+												</Button>
+												<Button name="ДеревоПланаГрафикаППРСУчетомПозицииНастройкаИерархии" id="166">
+													<Type>CommandBarButton</Type>
+													<CommandName>0</CommandName>
+													<Picture>
+														<xr:Ref>CommonPicture.СписокСобытий</xr:Ref>
+														<xr:LoadTransparent>true</xr:LoadTransparent>
+													</Picture>
+													<LocationInCommandBar>InAdditionalSubmenu</LocationInCommandBar>
+													<ExtendedTooltip name="ДеревоПланаГрафикаППРСУчетомПозицииНастройкаИерархииРасширеннаяПодсказка" id="167"/>
+												</Button>
+												<Button name="ДеревоПланаГрафикаППРСУчетомПозицииВывестиСписок" id="182">
+													<Type>CommandBarButton</Type>
+													<CommandName>0</CommandName>
+													<ExtendedTooltip name="ДеревоПланаГрафикаППРСУчетомПозицииВывестиСписокРасширеннаяПодсказка" id="183"/>
+												</Button>
+												<Button name="ДеревоПланаГрафикаППРСУчетомПозицииКопироватьВБуферОбмена" id="188">
+													<Type>CommandBarButton</Type>
+													<CommandName>0</CommandName>
+													<ExtendedTooltip name="ДеревоПланаГрафикаППРСУчетомПозицииКопироватьВБуферОбменаРасширеннаяПодсказка" id="189"/>
+												</Button>
+												<Button name="ДеревоПланаГрафикаППРСУчетомПозицииВыделитьВсе" id="190">
+													<Type>CommandBarButton</Type>
+													<CommandName>0</CommandName>
+													<ExtendedTooltip name="ДеревоПланаГрафикаППРСУчетомПозицииВыделитьВсеРасширеннаяПодсказка" id="191"/>
+												</Button>
+												<Button name="ДеревоПланаГрафикаППРСУчетомПозицииКорректироватьППРПоЛимитам" id="231">
+													<Type>CommandBarButton</Type>
+													<CommandName>0</CommandName>
+													<Picture>
+														<xr:Ref>CommonPicture.торо_Взаиморасчеты</xr:Ref>
+														<xr:LoadTransparent>true</xr:LoadTransparent>
+													</Picture>
+													<ExtendedTooltip name="ДеревоПланаГрафикаППРСУчетомПозицииКорректироватьППРПоЛимитамРасширеннаяПодсказка" id="232"/>
+												</Button>
+												<Popup name="Заполнить" id="235">
+													<Title>
+														<v8:item>
+															<v8:lang>ru</v8:lang>
+															<v8:content>Заполнить</v8:content>
+														</v8:item>
+													</Title>
+													<ToolTip>
+														<v8:item>
+															<v8:lang>ru</v8:lang>
+															<v8:content>Заполнить</v8:content>
+														</v8:item>
+													</ToolTip>
+													<ExtendedTooltip name="ЗаполнитьРасширеннаяПодсказка" id="236"/>
+													<ChildItems>
+														<Popup name="ДеревоПланаГрафикаППРСУчетомПозицииГруппаРассчитать" id="551">
+															<Title>
+																<v8:item>
+																	<v8:lang>ru</v8:lang>
+																	<v8:content>Рассчитать план-график ППР</v8:content>
+																</v8:item>
+															</Title>
+															<ExtendedTooltip name="ДеревоПланаГрафикаППРСУчетомПозицииГруппаРассчитатьРасширеннаяПодсказка" id="552"/>
+															<ChildItems>
+																<Button name="ДеревоПланаГрафикаППРСУчетомПозицииРассчитать" id="237">
+																	<Type>CommandBarButton</Type>
+																	<CommandName>0</CommandName>
+																	<Title>
+																		<v8:item>
+																			<v8:lang>ru</v8:lang>
+																			<v8:content>Для всех</v8:content>
+																		</v8:item>
+																	</Title>
+																	<ExtendedTooltip name="ДеревоПланаГрафикаППРСУчетомПозицииРассчитатьРасширеннаяПодсказка" id="238"/>
+																</Button>
+																<Button name="ДеревоПланаГрафикаППРСУчетомПозицииРассчитатьВыборочно" id="557">
+																	<Type>CommandBarButton</Type>
+																	<CommandName>0</CommandName>
+																	<Title>
+																		<v8:item>
+																			<v8:lang>ru</v8:lang>
+																			<v8:content>Выборочно</v8:content>
+																		</v8:item>
+																	</Title>
+																	<ExtendedTooltip name="ДеревоПланаГрафикаППРСУчетомПозицииРассчитатьВыборочноРасширеннаяПодсказка" id="558"/>
+																</Button>
+															</ChildItems>
+														</Popup>
+														<Popup name="ДеревоПланаГрафикаППРСУчетомПозицииГруппаРассчитатьВФоне" id="553">
+															<Title>
+																<v8:item>
+																	<v8:lang>ru</v8:lang>
+																	<v8:content>Рассчитать план-график ППР (фоновое задание)</v8:content>
+																</v8:item>
+															</Title>
+															<ExtendedTooltip name="ДеревоПланаГрафикаППРСУчетомПозицииГруппаРассчитатьВФонеРасширеннаяПодсказка" id="554"/>
+															<ChildItems>
+																<Button name="ДеревоПланаГрафикаППРСУчетомПозицииРассчитатьВФоновомРежиме" id="239">
+																	<Type>CommandBarButton</Type>
+																	<CommandName>0</CommandName>
+																	<Title>
+																		<v8:item>
+																			<v8:lang>ru</v8:lang>
+																			<v8:content>Для всех</v8:content>
+																		</v8:item>
+																	</Title>
+																	<ExtendedTooltip name="ДеревоПланаГрафикаППРСУчетомПозицииРассчитатьВФоновомРежимеРасширеннаяПодсказка" id="240"/>
+																</Button>
+																<Button name="ДеревоПланаГрафикаППРСУчетомПозицииРассчитатьВФоновомРежимеВыборочно" id="555">
+																	<Type>CommandBarButton</Type>
+																	<CommandName>0</CommandName>
+																	<Title>
+																		<v8:item>
+																			<v8:lang>ru</v8:lang>
+																			<v8:content>Выборочно</v8:content>
+																		</v8:item>
+																	</Title>
+																	<ExtendedTooltip name="ДеревоПланаГрафикаППРСУчетомПозицииРассчитатьВФоновомРежимеВыборочноРасширеннаяПодсказка" id="556"/>
+																</Button>
+																<Button name="ДеревоПланаГрафикаППРСУчетомПозицииУдалитьИзОчередиНаФоновыйРасчет" id="695">
+																	<Type>CommandBarButton</Type>
+																	<CommandName>0</CommandName>
+																	<ExtendedTooltip name="ДеревоПланаГрафикаППРСУчетомПозицииУдалитьИзОчередиНаФоновыйРасчетРасширеннаяПодсказка" id="696"/>
+																</Button>
+															</ChildItems>
+														</Popup>
+													</ChildItems>
+												</Popup>
+											</ChildItems>
+										</AutoCommandBar>
+										<ExtendedTooltip name="ДеревоПланаГрафикаППРСУчетомПозицииРасширеннаяПодсказка" id="154"/>
+										<SearchStringAddition name="ДеревоПланаГрафикаППРСУчетомПозицииСтрокаПоиска" id="342">
+											<AdditionSource>
+												<Item>ДеревоПланаГрафикаППРСУчетомПозиции</Item>
+												<Type>SearchStringRepresentation</Type>
+											</AdditionSource>
+											<ContextMenu name="ДеревоПланаГрафикаППРСУчетомПозицииСтрокаПоискаКонтекстноеМеню" id="343"/>
+											<ExtendedTooltip name="ДеревоПланаГрафикаППРСУчетомПозицииСтрокаПоискаРасширеннаяПодсказка" id="344"/>
+										</SearchStringAddition>
+										<ViewStatusAddition name="ДеревоПланаГрафикаППРСУчетомПозицииСостояниеПросмотра" id="345">
+											<AdditionSource>
+												<Item>ДеревоПланаГрафикаППРСУчетомПозиции</Item>
+												<Type>ViewStatusRepresentation</Type>
+											</AdditionSource>
+											<ContextMenu name="ДеревоПланаГрафикаППРСУчетомПозицииСостояниеПросмотраКонтекстноеМеню" id="346"/>
+											<ExtendedTooltip name="ДеревоПланаГрафикаППРСУчетомПозицииСостояниеПросмотраРасширеннаяПодсказка" id="347"/>
+										</ViewStatusAddition>
+										<SearchControlAddition name="ДеревоПланаГрафикаППРСУчетомПозицииУправлениеПоиском" id="348">
+											<AdditionSource>
+												<Item>ДеревоПланаГрафикаППРСУчетомПозиции</Item>
+												<Type>SearchControl</Type>
+											</AdditionSource>
+											<ContextMenu name="ДеревоПланаГрафикаППРСУчетомПозицииУправлениеПоискомКонтекстноеМеню" id="349"/>
+											<ExtendedTooltip name="ДеревоПланаГрафикаППРСУчетомПозицииУправлениеПоискомРасширеннаяПодсказка" id="350"/>
+										</SearchControlAddition>
+										<ChildItems>
+											<InputField name="ДеревоПланаГрафикаППРСУчетомПозицииРемонты" id="155">
+												<ToolTipRepresentation>ShowTop</ToolTipRepresentation>
+												<EditMode>EnterOnInput</EditMode>
+												<Width>33</Width>
+												<DropListButton>false</DropListButton>
+												<ChoiceButton>false</ChoiceButton>
+												<ClearButton>false</ClearButton>
+												<SpinButton>false</SpinButton>
+												<CreateButton>false</CreateButton>
+												<QuickChoice>true</QuickChoice>
+												<ChooseType>false</ChooseType>
+												<TextEdit>false</TextEdit>
+												<ChoiceHistoryOnInput>DontUse</ChoiceHistoryOnInput>
+												<ContextMenu name="ДеревоПланаГрафикаППРСУчетомПозицииРемонтыКонтекстноеМеню" id="156"/>
+												<ExtendedTooltip name="ДеревоПланаГрафикаППРСУчетомПозицииРемонтыРасширеннаяПодсказка" id="157"/>
+											</InputField>
+											<InputField name="ДеревоПланаГрафикаППРСУчетомПозицииНомер" id="607">
+												<ReadOnly>true</ReadOnly>
+												<Title>
+													<v8:item>
+														<v8:lang>ru</v8:lang>
+														<v8:content>№ п.п.</v8:content>
+													</v8:item>
+												</Title>
+												<ToolTip>
+													<v8:item>
+														<v8:lang>ru</v8:lang>
+														<v8:content>Порядковый номер</v8:content>
+													</v8:item>
+												</ToolTip>
+												<HorizontalAlign>Left</HorizontalAlign>
+												<EditMode>EnterOnInput</EditMode>
+												<HorizontalStretch>true</HorizontalStretch>
+												<ContextMenu name="ДеревоПланаГрафикаППРСУчетомПозицииНомерКонтекстноеМеню" id="608"/>
+												<ExtendedTooltip name="ДеревоПланаГрафикаППРСУчетомПозицииНомерРасширеннаяПодсказка" id="609"/>
+											</InputField>
+											<InputField name="ДеревоПланаГрафикаППРСУчетомПозицииОбъектРемонтаИнвентарныйНомер" id="579">
+												<ReadOnly>true</ReadOnly>
+												<EditMode>EnterOnInput</EditMode>
+												<ContextMenu name="ДеревоПланаГрафикаППРСУчетомПозицииОбъектРемонтаИнвентарныйНомерКонтекстноеМеню" id="580"/>
+												<ExtendedTooltip name="ДеревоПланаГрафикаППРСУчетомПозицииОбъектРемонтаИнвентарныйНомерРасширеннаяПодсказка" id="581"/>
+											</InputField>
+											<InputField name="ДеревоПланаГрафикаППРСУчетомПозицииНомерКартинки" id="161">
+												<Visible>false</Visible>
+												<EditMode>EnterOnInput</EditMode>
+												<ContextMenu name="ДеревоПланаГрафикаППРСУчетомПозицииНомерКартинкиКонтекстноеМеню" id="162"/>
+												<ExtendedTooltip name="ДеревоПланаГрафикаППРСУчетомПозицииНомерКартинкиРасширеннаяПодсказка" id="163"/>
+											</InputField>
+											<InputField name="ДеревоПланаГрафикаППРСУчетомПозицииОбъектРемонта" id="576">
+												<Visible>false</Visible>
+												<EditMode>EnterOnInput</EditMode>
+												<ContextMenu name="ДеревоПланаГрафикаППРСУчетомПозицииОбъектРемонтаКонтекстноеМеню" id="577"/>
+												<ExtendedTooltip name="ДеревоПланаГрафикаППРСУчетомПозицииОбъектРемонтаРасширеннаяПодсказка" id="578"/>
+											</InputField>
+										</ChildItems>
+									</Table>
+									<UsualGroup name="ПланРемонтовИЗаказы" id="318">
+										<Title>
+											<v8:item>
+												<v8:lang>ru</v8:lang>
+												<v8:content>План ремонтов и заказы</v8:content>
+											</v8:item>
+										</Title>
+										<ToolTip>
+											<v8:item>
+												<v8:lang>ru</v8:lang>
+												<v8:content>План ремонтов и заказы</v8:content>
+											</v8:item>
+										</ToolTip>
+										<Group>Vertical</Group>
+										<Behavior>Usual</Behavior>
+										<Representation>None</Representation>
+										<ShowTitle>false</ShowTitle>
+										<ExtendedTooltip name="ПланРемонтовИЗаказыРасширеннаяПодсказка" id="319"/>
+										<ChildItems>
+											<Table name="ПланРемонтов" id="59">
+												<Representation>List</Representation>
+												<AutoInsertNewRow>true</AutoInsertNewRow>
+												<EnableStartDrag>true</EnableStartDrag>
+												<EnableDrag>true</EnableDrag>
+												<FileDragMode>AsFile</FileDragMode>
+												<SearchStringLocation>None</SearchStringLocation>
+												<ViewStatusLocation>None</ViewStatusLocation>
+												<SearchControlLocation>None</SearchControlLocation>
+												<RowFilter xsi:nil="true"/>
+												<ContextMenu name="ПланРемонтовКонтекстноеМеню" id="60">
+													<ChildItems>
+														<Popup name="ПланРемонтовКонтекстноеМенюВводНаОсновании" id="564">
+															<EnableContentChange>true</EnableContentChange>
+															<Title>
+																<v8:item>
+																	<v8:lang>ru</v8:lang>
+																	<v8:content>Ввод на основании</v8:content>
+																</v8:item>
+															</Title>
+															<ToolTip>
+																<v8:item>
+																	<v8:lang>ru</v8:lang>
+																	<v8:content>План ремонтов ввод на основании</v8:content>
+																</v8:item>
+															</ToolTip>
+															<ExtendedTooltip name="ПланРемонтовКонтекстноеМенюВводНаОснованииРасширеннаяПодсказка" id="565"/>
+															<ChildItems>
+																<Button name="ПланРемонтовКонтекстноеМенюЗаявкаНаРемонт" id="566">
+																	<Type>CommandBarButton</Type>
+																	<CommandName>0</CommandName>
+																	<Title>
+																		<v8:item>
+																			<v8:lang>ru</v8:lang>
+																			<v8:content>Смета ремонта (Заявка на ремонт)</v8:content>
+																		</v8:item>
+																	</Title>
+																	<ExtendedTooltip name="ПланРемонтовКонтекстноеМенюЗаявкаНаРемонтРасширеннаяПодсказка" id="567"/>
+																</Button>
+																<Button name="ПланРемонтовКонтекстноеМенюНарядНаВыполнениеРемонтныхРабот" id="568">
+																	<Type>CommandBarButton</Type>
+																	<CommandName>0</CommandName>
+																	<Title>
+																		<v8:item>
+																			<v8:lang>ru</v8:lang>
+																			<v8:content>Наряд на выполнение ремонтных работ</v8:content>
+																		</v8:item>
+																	</Title>
+																	<ExtendedTooltip name="ПланРемонтовКонтекстноеМенюНарядНаВыполнениеРемонтныхРаботРасширеннаяПодсказка" id="569"/>
+																</Button>
+																<Button name="ПланРемонтовКонтекстноеМенюАктОВыполненииРемонтныхРабот" id="570">
+																	<Type>CommandBarButton</Type>
+																	<CommandName>0</CommandName>
+																	<Title>
+																		<v8:item>
+																			<v8:lang>ru</v8:lang>
+																			<v8:content>Акт о выполнении этапа работ</v8:content>
+																		</v8:item>
+																	</Title>
+																	<ExtendedTooltip name="ПланРемонтовКонтекстноеМенюАктОВыполненииРемонтныхРаботРасширеннаяПодсказка" id="571"/>
+																</Button>
+															</ChildItems>
+														</Popup>
+													</ChildItems>
+												</ContextMenu>
+												<AutoCommandBar name="ПланРемонтовКоманднаяПанель" id="61">
+													<ChildItems>
+														<Button name="ПланРемонтовДобавить" id="222">
+															<Type>CommandBarButton</Type>
+															<Representation>Picture</Representation>
+															<CommandName>0</CommandName>
+															<ExtendedTooltip name="ПланРемонтовДобавитьРасширеннаяПодсказка" id="223"/>
+														</Button>
+														<Button name="ПланРемонтовСкопировать" id="220">
+															<Type>CommandBarButton</Type>
+															<Representation>Picture</Representation>
+															<CommandName>0</CommandName>
+															<LocationInCommandBar>InCommandBarAndInAdditionalSubmenu</LocationInCommandBar>
+															<ExtendedTooltip name="ПланРемонтовСкопироватьРасширеннаяПодсказка" id="221"/>
+														</Button>
+														<Button name="ПланРемонтовИзменить" id="218">
+															<Type>CommandBarButton</Type>
+															<Representation>Picture</Representation>
+															<CommandName>0</CommandName>
+															<LocationInCommandBar>InCommandBarAndInAdditionalSubmenu</LocationInCommandBar>
+															<ExtendedTooltip name="ПланРемонтовИзменитьРасширеннаяПодсказка" id="219"/>
+														</Button>
+														<Button name="ПланРемонтовУдалить" id="216">
+															<Type>CommandBarButton</Type>
+															<Representation>Picture</Representation>
+															<CommandName>0</CommandName>
+															<LocationInCommandBar>InCommandBarAndInAdditionalSubmenu</LocationInCommandBar>
+															<ExtendedTooltip name="ПланРемонтовУдалитьРасширеннаяПодсказка" id="217"/>
+														</Button>
+														<Button name="ПланРемонтовОтображатьЗамещенные" id="196">
+															<Type>CommandBarButton</Type>
+															<CommandName>0</CommandName>
+															<Picture>
+																<xr:Ref>CommonPicture.ИсторияВерсий</xr:Ref>
+																<xr:LoadTransparent>true</xr:LoadTransparent>
+															</Picture>
+															<LocationInCommandBar>InCommandBarAndInAdditionalSubmenu</LocationInCommandBar>
+															<ExtendedTooltip name="ПланРемонтовОтображатьЗамещенныеРасширеннаяПодсказка" id="197"/>
+														</Button>
+														<Button name="ПоказатьЛегендуПланРемонтов" id="690">
+															<Type>CommandBarButton</Type>
+															<Representation>Picture</Representation>
+															<CommandName>0</CommandName>
+															<Picture>
+																<xr:Ref>CommonPicture.торо_ЛегендаДиаграммы</xr:Ref>
+																<xr:LoadTransparent>true</xr:LoadTransparent>
+															</Picture>
+															<ExtendedTooltip name="ПоказатьЛегендуПланРемонтовРасширеннаяПодсказка" id="691"/>
+														</Button>
+														<Button name="ПланРемонтовСортироватьСписокПоВозрастанию" id="585">
+															<Type>CommandBarButton</Type>
+															<Representation>Picture</Representation>
+															<CommandName>0</CommandName>
+															<LocationInCommandBar>InCommandBarAndInAdditionalSubmenu</LocationInCommandBar>
+															<ExtendedTooltip name="ПланРемонтовСортироватьСписокПоВозрастаниюРасширеннаяПодсказка" id="586"/>
+														</Button>
+														<Button name="ПланРемонтовСортироватьСписокПоУбыванию" id="587">
+															<Type>CommandBarButton</Type>
+															<Representation>Picture</Representation>
+															<CommandName>0</CommandName>
+															<LocationInCommandBar>InCommandBarAndInAdditionalSubmenu</LocationInCommandBar>
+															<ExtendedTooltip name="ПланРемонтовСортироватьСписокПоУбываниюРасширеннаяПодсказка" id="588"/>
+														</Button>
+														<Popup name="ПланРемонтовЗаполнить" id="241">
+															<Title>
+																<v8:item>
+																	<v8:lang>ru</v8:lang>
+																	<v8:content>Заполнить</v8:content>
+																</v8:item>
+															</Title>
+															<ToolTip>
+																<v8:item>
+																	<v8:lang>ru</v8:lang>
+																	<v8:content>Заполнить</v8:content>
+																</v8:item>
+															</ToolTip>
+															<ExtendedTooltip name="ПланРемонтовЗаполнитьРасширеннаяПодсказка" id="242"/>
+															<ChildItems>
+																<Button name="ПланРемонтовЗаполнитьИсполнителей" id="194">
+																	<Type>CommandBarButton</Type>
+																	<CommandName>0</CommandName>
+																	<LocationInCommandBar>InCommandBarAndInAdditionalSubmenu</LocationInCommandBar>
+																	<ExtendedTooltip name="ПланРемонтовЗаполнитьИсполнителейРасширеннаяПодсказка" id="195"/>
+																</Button>
+																<Button name="ПланРемонтовЗаполнитьСтоимостиРемонтов" id="243">
+																	<Type>CommandBarButton</Type>
+																	<CommandName>0</CommandName>
+																	<ExtendedTooltip name="ПланРемонтовЗаполнитьСтоимостиРемонтовРасширеннаяПодсказка" id="244"/>
+																</Button>
+															</ChildItems>
+														</Popup>
+														<Popup name="Создать" id="520">
+															<Title>
+																<v8:item>
+																	<v8:lang>ru</v8:lang>
+																	<v8:content>Создать</v8:content>
+																</v8:item>
+															</Title>
+															<ToolTip>
+																<v8:item>
+																	<v8:lang>ru</v8:lang>
+																	<v8:content>Создать</v8:content>
+																</v8:item>
+															</ToolTip>
+															<ExtendedTooltip name="СоздатьРасширеннаяПодсказка" id="521"/>
+															<ChildItems>
+																<Button name="ПланРемонтовСоздатьВнутренниеЗаказы" id="518">
+																	<Type>CommandBarButton</Type>
+																	<CommandName>0</CommandName>
+																	<ExtendedTooltip name="ПланРемонтовСоздатьВнутренниеЗаказыРасширеннаяПодсказка" id="519"/>
+																</Button>
+															</ChildItems>
+														</Popup>
+													</ChildItems>
+												</AutoCommandBar>
+												<ExtendedTooltip name="ПланРемонтовРасширеннаяПодсказка" id="62"/>
+												<SearchStringAddition name="ПланРемонтовСтрокаПоиска" id="351">
+													<AdditionSource>
+														<Item>ПланРемонтов</Item>
+														<Type>SearchStringRepresentation</Type>
+													</AdditionSource>
+													<ContextMenu name="ПланРемонтовСтрокаПоискаКонтекстноеМеню" id="352"/>
+													<ExtendedTooltip name="ПланРемонтовСтрокаПоискаРасширеннаяПодсказка" id="353"/>
+												</SearchStringAddition>
+												<ViewStatusAddition name="ПланРемонтовСостояниеПросмотра" id="354">
+													<AdditionSource>
+														<Item>ПланРемонтов</Item>
+														<Type>ViewStatusRepresentation</Type>
+													</AdditionSource>
+													<ContextMenu name="ПланРемонтовСостояниеПросмотраКонтекстноеМеню" id="355"/>
+													<ExtendedTooltip name="ПланРемонтовСостояниеПросмотраРасширеннаяПодсказка" id="356"/>
+												</ViewStatusAddition>
+												<SearchControlAddition name="ПланРемонтовУправлениеПоиском" id="357">
+													<AdditionSource>
+														<Item>ПланРемонтов</Item>
+														<Type>SearchControl</Type>
+													</AdditionSource>
+													<ContextMenu name="ПланРемонтовУправлениеПоискомКонтекстноеМеню" id="358"/>
+													<ExtendedTooltip name="ПланРемонтовУправлениеПоискомРасширеннаяПодсказка" id="359"/>
+												</SearchControlAddition>
+												<ChildItems>
+													<LabelField name="ПланРемонтовНомерСтроки" id="63">
+														<Visible>false</Visible>
+														<EditMode>EnterOnInput</EditMode>
+														<ContextMenu name="ПланРемонтовНомерСтрокиКонтекстноеМеню" id="64"/>
+														<ExtendedTooltip name="ПланРемонтовНомерСтрокиРасширеннаяПодсказка" id="65"/>
+													</LabelField>
+													<InputField name="ПланРемонтовОбъектРемонтныхРабот" id="84">
+														<Title>
+															<v8:item>
+																<v8:lang>ru</v8:lang>
+																<v8:content>Объект ремонта</v8:content>
+															</v8:item>
+														</Title>
+														<EditMode>EnterOnInput</EditMode>
+														<Width>20</Width>
+														<DropListButton>false</DropListButton>
+														<ChoiceButton>false</ChoiceButton>
+														<ClearButton>false</ClearButton>
+														<SpinButton>false</SpinButton>
+														<OpenButton>true</OpenButton>
+														<CreateButton>false</CreateButton>
+														<AutoMarkIncomplete>true</AutoMarkIncomplete>
+														<ChooseType>false</ChooseType>
+														<TextEdit>false</TextEdit>
+														<ChoiceHistoryOnInput>DontUse</ChoiceHistoryOnInput>
+														<ContextMenu name="ПланРемонтовОбъектРемонтныхРаботКонтекстноеМеню" id="85"/>
+														<ExtendedTooltip name="ПланРемонтовОбъектРемонтныхРаботРасширеннаяПодсказка" id="86"/>
+													</InputField>
+													<InputField name="ПланРемонтовID" id="66">
+														<Visible>false</Visible>
+														<EditMode>EnterOnInput</EditMode>
+														<ContextMenu name="ПланРемонтовIDКонтекстноеМеню" id="67"/>
+														<ExtendedTooltip name="ПланРемонтовIDРасширеннаяПодсказка" id="68"/>
+													</InputField>
+													<InputField name="ПланРемонтовВидРемонтныхРабот" id="69">
+														<EditMode>EnterOnInput</EditMode>
+														<Width>20</Width>
+														<DropListButton>false</DropListButton>
+														<ChoiceButton>false</ChoiceButton>
+														<ClearButton>false</ClearButton>
+														<SpinButton>false</SpinButton>
+														<OpenButton>true</OpenButton>
+														<CreateButton>false</CreateButton>
+														<AutoMarkIncomplete>true</AutoMarkIncomplete>
+														<ChooseType>false</ChooseType>
+														<TextEdit>false</TextEdit>
+														<ChoiceHistoryOnInput>DontUse</ChoiceHistoryOnInput>
+														<ContextMenu name="ПланРемонтовВидРемонтныхРаботКонтекстноеМеню" id="70"/>
+														<ExtendedTooltip name="ПланРемонтовВидРемонтныхРаботРасширеннаяПодсказка" id="71"/>
+													</InputField>
+													<ColumnGroup name="ПериодСт" id="147">
+														<Title>
+															<v8:item>
+																<v8:lang>ru</v8:lang>
+																<v8:content>Период</v8:content>
+															</v8:item>
+														</Title>
+														<ToolTip>
+															<v8:item>
+																<v8:lang>ru</v8:lang>
+																<v8:content>Период ст</v8:content>
+															</v8:item>
+														</ToolTip>
+														<Group>Horizontal</Group>
+														<ShowInHeader>true</ShowInHeader>
+														<ExtendedTooltip name="ПериодСтРасширеннаяПодсказка" id="148"/>
+														<ChildItems>
+															<InputField name="ПланРемонтовДатаНачСт" id="105">
+																<ReadOnly>true</ReadOnly>
+																<EditMode>EnterOnInput</EditMode>
+																<ShowInHeader>false</ShowInHeader>
+																<Width>12</Width>
+																<ChoiceButton>false</ChoiceButton>
+																<OpenButton>false</OpenButton>
+																<TextEdit>false</TextEdit>
+																<ContextMenu name="ПланРемонтовДатаНачСтКонтекстноеМеню" id="106"/>
+																<ExtendedTooltip name="ПланРемонтовДатаНачСтРасширеннаяПодсказка" id="107"/>
+															</InputField>
+															<InputField name="ПланРемонтовДатаКонСт" id="108">
+																<ReadOnly>true</ReadOnly>
+																<EditMode>EnterOnInput</EditMode>
+																<ShowInHeader>false</ShowInHeader>
+																<Width>12</Width>
+																<ChoiceButton>false</ChoiceButton>
+																<OpenButton>false</OpenButton>
+																<TextEdit>false</TextEdit>
+																<ContextMenu name="ПланРемонтовДатаКонСтКонтекстноеМеню" id="109"/>
+																<ExtendedTooltip name="ПланРемонтовДатаКонСтРасширеннаяПодсказка" id="110"/>
+															</InputField>
+														</ChildItems>
+													</ColumnGroup>
+													<ColumnGroup name="Период" id="149">
+														<Title>
+															<v8:item>
+																<v8:lang>ru</v8:lang>
+																<v8:content>Период</v8:content>
+															</v8:item>
+														</Title>
+														<ToolTip>
+															<v8:item>
+																<v8:lang>ru</v8:lang>
+																<v8:content>Период</v8:content>
+															</v8:item>
+														</ToolTip>
+														<Group>Horizontal</Group>
+														<ShowInHeader>true</ShowInHeader>
+														<ExtendedTooltip name="ПериодРасширеннаяПодсказка" id="150"/>
+														<ChildItems>
+															<InputField name="ПланРемонтовДатаНач" id="75">
+																<EditMode>EnterOnInput</EditMode>
+																<ShowInHeader>false</ShowInHeader>
+																<Width>12</Width>
+																<AutoMarkIncomplete>true</AutoMarkIncomplete>
+																<ContextMenu name="ПланРемонтовДатаНачКонтекстноеМеню" id="76"/>
+																<ExtendedTooltip name="ПланРемонтовДатаНачРасширеннаяПодсказка" id="77"/>
+															</InputField>
+															<InputField name="ПланРемонтовДатаКон" id="72">
+																<TitleLocation>None</TitleLocation>
+																<EditMode>EnterOnInput</EditMode>
+																<ShowInHeader>false</ShowInHeader>
+																<Width>12</Width>
+																<AutoMarkIncomplete>true</AutoMarkIncomplete>
+																<ContextMenu name="ПланРемонтовДатаКонКонтекстноеМеню" id="73"/>
+																<ExtendedTooltip name="ПланРемонтовДатаКонРасширеннаяПодсказка" id="74"/>
+															</InputField>
+														</ChildItems>
+													</ColumnGroup>
+													<InputField name="ПланРемонтовСрокПоНормативу" id="597">
+														<ReadOnly>true</ReadOnly>
+														<EditMode>EnterOnInput</EditMode>
+														<ContextMenu name="ПланРемонтовСрокПоНормативуКонтекстноеМеню" id="598"/>
+														<ExtendedTooltip name="ПланРемонтовСрокПоНормативуРасширеннаяПодсказка" id="599"/>
+													</InputField>
+													<InputField name="ПланРемонтовСпособВыполнения" id="87">
+														<EditMode>EnterOnInput</EditMode>
+														<Width>15</Width>
+														<AutoMarkIncomplete>true</AutoMarkIncomplete>
+														<ContextMenu name="ПланРемонтовСпособВыполненияКонтекстноеМеню" id="88"/>
+														<ExtendedTooltip name="ПланРемонтовСпособВыполненияРасширеннаяПодсказка" id="89"/>
+													</InputField>
+													<InputField name="ПланРемонтовИсполнитель" id="81">
+														<EditMode>EnterOnInput</EditMode>
+														<Width>15</Width>
+														<AutoMarkIncomplete>true</AutoMarkIncomplete>
+														<ChoiceHistoryOnInput>DontUse</ChoiceHistoryOnInput>
+														<ContextMenu name="ПланРемонтовИсполнительКонтекстноеМеню" id="82"/>
+														<ExtendedTooltip name="ПланРемонтовИсполнительРасширеннаяПодсказка" id="83"/>
+													</InputField>
+													<CheckBoxField name="ПланРемонтовОтменен" id="90">
+														<EditMode>EnterOnInput</EditMode>
+														<CheckBoxType>Auto</CheckBoxType>
+														<ContextMenu name="ПланРемонтовОтмененКонтекстноеМеню" id="91"/>
+														<ExtendedTooltip name="ПланРемонтовОтмененРасширеннаяПодсказка" id="92"/>
+													</CheckBoxField>
+													<ColumnGroup name="ПланРемонтовСкладГруппа" id="610">
+														<ToolTip>
+															<v8:item>
+																<v8:lang>ru</v8:lang>
+																<v8:content>План ремонтов склад группа</v8:content>
+															</v8:item>
+														</ToolTip>
+														<Group>InCell</Group>
+														<ExtendedTooltip name="ПланРемонтовСкладГруппаРасширеннаяПодсказка" id="611"/>
+														<ChildItems>
+															<InputField name="ПланРемонтовСклад" id="93">
+																<Title>
+																	<v8:item>
+																		<v8:lang>ru</v8:lang>
+																		<v8:content>Склад внутреннего заказа</v8:content>
+																	</v8:item>
+																</Title>
+																<TitleLocation>None</TitleLocation>
+																<EditMode>EnterOnInput</EditMode>
+																<Width>5</Width>
+																<HorizontalStretch>false</HorizontalStretch>
+																<ContextMenu name="ПланРемонтовСкладКонтекстноеМеню" id="94"/>
+																<ExtendedTooltip name="ПланРемонтовСкладРасширеннаяПодсказка" id="95"/>
+															</InputField>
+															<LabelField name="ПланРемонтовСкладОбеспеченияМТР" id="612">
+																<Title>
+																	<v8:item>
+																		<v8:lang>ru</v8:lang>
+																		<v8:content>Склад</v8:content>
+																	</v8:item>
+																</Title>
+																<EditMode>EnterOnInput</EditMode>
+																<ContextMenu name="ПланРемонтовСкладОбеспеченияМТРКонтекстноеМеню" id="613"/>
+																<ExtendedTooltip name="ПланРемонтовСкладОбеспеченияМТРРасширеннаяПодсказка" id="614"/>
+															</LabelField>
+														</ChildItems>
+													</ColumnGroup>
+													<CheckBoxField name="ПланРемонтовЗамещен" id="96">
+														<ReadOnly>true</ReadOnly>
+														<EditMode>EnterOnInput</EditMode>
+														<CheckBoxType>Auto</CheckBoxType>
+														<ContextMenu name="ПланРемонтовЗамещенКонтекстноеМеню" id="97"/>
+														<ExtendedTooltip name="ПланРемонтовЗамещенРасширеннаяПодсказка" id="98"/>
+													</CheckBoxField>
+													<InputField name="ПланРемонтовID_базы_расчета" id="99">
+														<Visible>false</Visible>
+														<EditMode>EnterOnInput</EditMode>
+														<ContextMenu name="ПланРемонтовID_базы_расчетаКонтекстноеМеню" id="100"/>
+														<ExtendedTooltip name="ПланРемонтовID_базы_расчетаРасширеннаяПодсказка" id="101"/>
+													</InputField>
+													<InputField name="ПланРемонтовID_замещающего" id="102">
+														<Visible>false</Visible>
+														<EditMode>EnterOnInput</EditMode>
+														<ContextMenu name="ПланРемонтовID_замещающегоКонтекстноеМеню" id="103"/>
+														<ExtendedTooltip name="ПланРемонтовID_замещающегоРасширеннаяПодсказка" id="104"/>
+													</InputField>
+													<InputField name="ПланРемонтовСуммаРемонта" id="114">
+														<EditMode>EnterOnInput</EditMode>
+														<ContextMenu name="ПланРемонтовСуммаРемонтаКонтекстноеМеню" id="115"/>
+														<ExtendedTooltip name="ПланРемонтовСуммаРемонтаРасширеннаяПодсказка" id="116"/>
+													</InputField>
+													<InputField name="ПланРемонтовВРамкахОстановочного" id="515">
+														<ReadOnly>true</ReadOnly>
+														<EditMode>EnterOnInput</EditMode>
+														<ContextMenu name="ПланРемонтовВРамкахОстановочногоКонтекстноеМеню" id="516"/>
+														<ExtendedTooltip name="ПланРемонтовВРамкахОстановочногоРасширеннаяПодсказка" id="517"/>
+													</InputField>
+													<CheckBoxField name="ПланРемонтовПеренесенный" id="582">
+														<EditMode>EnterOnInput</EditMode>
+														<CheckBoxType>Auto</CheckBoxType>
+														<ContextMenu name="ПланРемонтовПеренесенныйКонтекстноеМеню" id="583"/>
+														<ExtendedTooltip name="ПланРемонтовПеренесенныйРасширеннаяПодсказка" id="584"/>
+													</CheckBoxField>
+													<CheckBoxField name="ПланРемонтовСодержитВыходные" id="600">
+														<UserVisible>
+															<xr:Common>false</xr:Common>
+														</UserVisible>
+														<EditMode>EnterOnInput</EditMode>
+														<CheckBoxType>Auto</CheckBoxType>
+														<ContextMenu name="ПланРемонтовСодержитВыходныеКонтекстноеМеню" id="601"/>
+														<ExtendedTooltip name="ПланРемонтовСодержитВыходныеРасширеннаяПодсказка" id="602"/>
+													</CheckBoxField>
+													<LabelField name="ПланРемонтовОбъектРемонтныхРаботРодитель" id="591">
+														<Visible>false</Visible>
+														<UserVisible>
+															<xr:Common>false</xr:Common>
+														</UserVisible>
+														<EditMode>EnterOnInput</EditMode>
+														<ContextMenu name="ПланРемонтовОбъектРемонтныхРаботРодительКонтекстноеМеню" id="592"/>
+														<ExtendedTooltip name="ПланРемонтовОбъектРемонтныхРаботРодительРасширеннаяПодсказка" id="593"/>
+													</LabelField>
+													<InputField name="ПланРемонтовПричинаЗакрытия" id="615">
+														<EditMode>EnterOnInput</EditMode>
+														<ContextMenu name="ПланРемонтовПричинаЗакрытияКонтекстноеМеню" id="616"/>
+														<ExtendedTooltip name="ПланРемонтовПричинаЗакрытияРасширеннаяПодсказка" id="617"/>
+													</InputField>
+													<CheckBoxField name="ПланРемонтовИзмененВручную" id="692">
+														<Enabled>false</Enabled>
+														<EditMode>EnterOnInput</EditMode>
+														<CheckBoxType>Auto</CheckBoxType>
+														<ContextMenu name="ПланРемонтовИзмененВручнуюКонтекстноеМеню" id="693"/>
+														<ExtendedTooltip name="ПланРемонтовИзмененВручнуюРасширеннаяПодсказка" id="694"/>
+													</CheckBoxField>
+												</ChildItems>
+											</Table>
+											<UsualGroup name="ЛегендаПланРемонтов" id="634">
+												<Title>
+													<v8:item>
+														<v8:lang>ru</v8:lang>
+														<v8:content>Легенда План ремонтов</v8:content>
+													</v8:item>
+												</Title>
+												<ToolTip>
+													<v8:item>
+														<v8:lang>ru</v8:lang>
+														<v8:content>Легенда План ремонтов</v8:content>
+													</v8:item>
+												</ToolTip>
+												<Group>Horizontal</Group>
+												<Behavior>Usual</Behavior>
+												<Representation>None</Representation>
+												<ShowTitle>false</ShowTitle>
+												<ExtendedTooltip name="ЛегендаПланРемонтовРасширеннаяПодсказка" id="635"/>
+												<ChildItems>
+													<UsualGroup name="Группа23" id="636">
+														<Group>Vertical</Group>
+														<Behavior>Usual</Behavior>
+														<Representation>None</Representation>
+														<ShowTitle>false</ShowTitle>
+														<ExtendedTooltip name="Группа23РасширеннаяПодсказка" id="637"/>
+														<ChildItems>
+															<UsualGroup name="Группа24" id="638">
+																<Group>Horizontal</Group>
+																<Behavior>Usual</Behavior>
+																<Representation>None</Representation>
+																<ShowTitle>false</ShowTitle>
+																<ExtendedTooltip name="Группа24РасширеннаяПодсказка" id="639"/>
+																<ChildItems>
+																	<LabelDecoration name="Декорация25" id="640">
+																		<Width>2</Width>
+																		<BackColor>web:Black</BackColor>
+																		<ContextMenu name="Декорация25КонтекстноеМеню" id="641"/>
+																		<ExtendedTooltip name="Декорация25РасширеннаяПодсказка" id="642"/>
+																	</LabelDecoration>
+																	<LabelDecoration name="Декорация26" id="643">
+																		<Title formatted="false">
+																			<v8:item>
+																				<v8:lang>ru</v8:lang>
+																				<v8:content>Запланированный</v8:content>
+																			</v8:item>
+																		</Title>
+																		<ContextMenu name="Декорация26КонтекстноеМеню" id="644"/>
+																		<ExtendedTooltip name="Декорация26РасширеннаяПодсказка" id="645"/>
+																	</LabelDecoration>
+																</ChildItems>
+															</UsualGroup>
+															<UsualGroup name="Группа25" id="646">
+																<Group>Horizontal</Group>
+																<Behavior>Usual</Behavior>
+																<Representation>None</Representation>
+																<ShowTitle>false</ShowTitle>
+																<ExtendedTooltip name="Группа25РасширеннаяПодсказка" id="647"/>
+																<ChildItems>
+																	<LabelDecoration name="Декорация27" id="648">
+																		<Width>2</Width>
+																		<BackColor>web:Orange</BackColor>
+																		<ContextMenu name="Декорация27КонтекстноеМеню" id="649"/>
+																		<ExtendedTooltip name="Декорация27РасширеннаяПодсказка" id="650"/>
+																	</LabelDecoration>
+																	<LabelDecoration name="Декорация28" id="651">
+																		<Title formatted="false">
+																			<v8:item>
+																				<v8:lang>ru</v8:lang>
+																				<v8:content>Измененный</v8:content>
+																			</v8:item>
+																		</Title>
+																		<ContextMenu name="Декорация28КонтекстноеМеню" id="652"/>
+																		<ExtendedTooltip name="Декорация28РасширеннаяПодсказка" id="653"/>
+																	</LabelDecoration>
+																</ChildItems>
+															</UsualGroup>
+														</ChildItems>
+													</UsualGroup>
+													<UsualGroup name="Группа26" id="654">
+														<Group>Vertical</Group>
+														<Behavior>Usual</Behavior>
+														<Representation>None</Representation>
+														<ShowTitle>false</ShowTitle>
+														<ExtendedTooltip name="Группа26РасширеннаяПодсказка" id="655"/>
+														<ChildItems>
+															<UsualGroup name="Группа27" id="656">
+																<Group>Horizontal</Group>
+																<Behavior>Usual</Behavior>
+																<Representation>None</Representation>
+																<ShowTitle>false</ShowTitle>
+																<ExtendedTooltip name="Группа27РасширеннаяПодсказка" id="657"/>
+																<ChildItems>
+																	<LabelDecoration name="Декорация29" id="658">
+																		<Width>2</Width>
+																		<BackColor>web:LightGray</BackColor>
+																		<ContextMenu name="Декорация29КонтекстноеМеню" id="659"/>
+																		<ExtendedTooltip name="Декорация29РасширеннаяПодсказка" id="660"/>
+																	</LabelDecoration>
+																	<LabelDecoration name="Декорация30" id="661">
+																		<Title formatted="false">
+																			<v8:item>
+																				<v8:lang>ru</v8:lang>
+																				<v8:content>Замещенный</v8:content>
+																			</v8:item>
+																		</Title>
+																		<ContextMenu name="Декорация30КонтекстноеМеню" id="662"/>
+																		<ExtendedTooltip name="Декорация30РасширеннаяПодсказка" id="663"/>
+																	</LabelDecoration>
+																</ChildItems>
+															</UsualGroup>
+															<UsualGroup name="Группа28" id="664">
+																<Group>Horizontal</Group>
+																<Behavior>Usual</Behavior>
+																<Representation>None</Representation>
+																<ShowTitle>false</ShowTitle>
+																<ExtendedTooltip name="Группа28РасширеннаяПодсказка" id="665"/>
+																<ChildItems>
+																	<LabelDecoration name="Декорация31" id="666">
+																		<Width>2</Width>
+																		<BackColor>web:Red</BackColor>
+																		<ContextMenu name="Декорация31КонтекстноеМеню" id="667"/>
+																		<ExtendedTooltip name="Декорация31РасширеннаяПодсказка" id="668"/>
+																	</LabelDecoration>
+																	<LabelDecoration name="Декорация32" id="669">
+																		<Title formatted="false">
+																			<v8:item>
+																				<v8:lang>ru</v8:lang>
+																				<v8:content>Отмененный</v8:content>
+																			</v8:item>
+																		</Title>
+																		<ContextMenu name="Декорация32КонтекстноеМеню" id="670"/>
+																		<ExtendedTooltip name="Декорация32РасширеннаяПодсказка" id="671"/>
+																	</LabelDecoration>
+																</ChildItems>
+															</UsualGroup>
+														</ChildItems>
+													</UsualGroup>
+													<UsualGroup name="Группа29" id="672">
+														<Group>Vertical</Group>
+														<Behavior>Usual</Behavior>
+														<Representation>None</Representation>
+														<ShowTitle>false</ShowTitle>
+														<ExtendedTooltip name="Группа29РасширеннаяПодсказка" id="673"/>
+														<ChildItems>
+															<UsualGroup name="Группа30" id="674">
+																<Group>Horizontal</Group>
+																<Behavior>Usual</Behavior>
+																<Representation>None</Representation>
+																<ShowTitle>false</ShowTitle>
+																<ExtendedTooltip name="Группа30РасширеннаяПодсказка" id="675"/>
+																<ChildItems>
+																	<LabelDecoration name="Декорация33" id="676">
+																		<Width>2</Width>
+																		<BackColor>web:CornFlowerBlue</BackColor>
+																		<ContextMenu name="Декорация33КонтекстноеМеню" id="677"/>
+																		<ExtendedTooltip name="Декорация33РасширеннаяПодсказка" id="678"/>
+																	</LabelDecoration>
+																	<LabelDecoration name="Декорация34" id="679">
+																		<Title formatted="false">
+																			<v8:item>
+																				<v8:lang>ru</v8:lang>
+																				<v8:content>Прошедший по времени</v8:content>
+																			</v8:item>
+																		</Title>
+																		<ContextMenu name="Декорация34КонтекстноеМеню" id="680"/>
+																		<ExtendedTooltip name="Декорация34РасширеннаяПодсказка" id="681"/>
+																	</LabelDecoration>
+																</ChildItems>
+															</UsualGroup>
+															<UsualGroup name="Группа31" id="682">
+																<Group>Horizontal</Group>
+																<Behavior>Usual</Behavior>
+																<Representation>None</Representation>
+																<ShowTitle>false</ShowTitle>
+																<ExtendedTooltip name="Группа31РасширеннаяПодсказка" id="683"/>
+																<ChildItems>
+																	<LabelDecoration name="Декорация35" id="684">
+																		<Width>2</Width>
+																		<BackColor>web:BlueViolet</BackColor>
+																		<ContextMenu name="Декорация35КонтекстноеМеню" id="685"/>
+																		<ExtendedTooltip name="Декорация35РасширеннаяПодсказка" id="686"/>
+																	</LabelDecoration>
+																	<LabelDecoration name="Декорация36" id="687">
+																		<Title formatted="false">
+																			<v8:item>
+																				<v8:lang>ru</v8:lang>
+																				<v8:content>Нередактируемый</v8:content>
+																			</v8:item>
+																		</Title>
+																		<ContextMenu name="Декорация36КонтекстноеМеню" id="688"/>
+																		<ExtendedTooltip name="Декорация36РасширеннаяПодсказка" id="689"/>
+																	</LabelDecoration>
+																</ChildItems>
+															</UsualGroup>
+														</ChildItems>
+													</UsualGroup>
+												</ChildItems>
+											</UsualGroup>
+											<Table name="ДокументыЗаказНаВнПотребление" id="320">
+												<Representation>List</Representation>
+												<ChangeRowSet>false</ChangeRowSet>
+												<RowSelectionMode>Row</RowSelectionMode>
+												<AutoInsertNewRow>true</AutoInsertNewRow>
+												<EnableStartDrag>true</EnableStartDrag>
+												<EnableDrag>true</EnableDrag>
+												<FileDragMode>AsFile</FileDragMode>
+												<RowsPicture>
+													<xr:Ref>CommonPicture.КоллекцияПиктограммСостоянияЗадач</xr:Ref>
+													<xr:LoadTransparent>true</xr:LoadTransparent>
+												</RowsPicture>
+												<SearchStringLocation>None</SearchStringLocation>
+												<ViewStatusLocation>None</ViewStatusLocation>
+												<SearchControlLocation>None</SearchControlLocation>
+												<RowFilter xsi:nil="true"/>
+												<ContextMenu name="ДокументыЗаказНаВнПотреблениеКонтекстноеМеню" id="321"/>
+												<AutoCommandBar name="ДокументыЗаказНаВнПотреблениеКоманднаяПанель" id="322">
+													<ChildItems>
+														<Button name="ДокументыЗаказНаВнПотреблениеДобавитьЗаказ" id="336">
+															<Type>CommandBarButton</Type>
+															<Representation>PictureAndText</Representation>
+															<CommandName>0</CommandName>
+															<Picture>
+																<xr:Ref>StdPicture.CreateListItem</xr:Ref>
+																<xr:LoadTransparent>true</xr:LoadTransparent>
+															</Picture>
+															<Title>
+																<v8:item>
+																	<v8:lang>ru</v8:lang>
+																	<v8:content>Добавить заказ на внутреннее потребление</v8:content>
+																</v8:item>
+															</Title>
+															<ExtendedTooltip name="ДокументыЗаказНаВнПотреблениеДобавитьЗаказРасширеннаяПодсказка" id="337"/>
+														</Button>
+														<Button name="ДокументыЗаказНаВнПотреблениеУдалитьЗаказНаВнПотребление" id="338">
+															<Type>CommandBarButton</Type>
+															<CommandName>0</CommandName>
+															<Title>
+																<v8:item>
+																	<v8:lang>ru</v8:lang>
+																	<v8:content>Удалить заказ на внутреннее потребление</v8:content>
+																</v8:item>
+															</Title>
+															<ExtendedTooltip name="ДокументыЗаказНаВнПотреблениеУдалитьЗаказНаВнПотреблениеРасширеннаяПодсказка" id="339"/>
+														</Button>
+													</ChildItems>
+												</AutoCommandBar>
+												<ExtendedTooltip name="ДокументыЗаказНаВнПотреблениеРасширеннаяПодсказка" id="323"/>
+												<SearchStringAddition name="ДокументыЗаказНаВнПотреблениеСтрокаПоиска" id="360">
+													<AdditionSource>
+														<Item>ДокументыЗаказНаВнПотребление</Item>
+														<Type>SearchStringRepresentation</Type>
+													</AdditionSource>
+													<ContextMenu name="ДокументыЗаказНаВнПотреблениеСтрокаПоискаКонтекстноеМеню" id="361"/>
+													<ExtendedTooltip name="ДокументыЗаказНаВнПотреблениеСтрокаПоискаРасширеннаяПодсказка" id="362"/>
+												</SearchStringAddition>
+												<ViewStatusAddition name="ДокументыЗаказНаВнПотреблениеСостояниеПросмотра" id="363">
+													<AdditionSource>
+														<Item>ДокументыЗаказНаВнПотребление</Item>
+														<Type>ViewStatusRepresentation</Type>
+													</AdditionSource>
+													<ContextMenu name="ДокументыЗаказНаВнПотреблениеСостояниеПросмотраКонтекстноеМеню" id="364"/>
+													<ExtendedTooltip name="ДокументыЗаказНаВнПотреблениеСостояниеПросмотраРасширеннаяПодсказка" id="365"/>
+												</ViewStatusAddition>
+												<SearchControlAddition name="ДокументыЗаказНаВнПотреблениеУправлениеПоиском" id="366">
+													<AdditionSource>
+														<Item>ДокументыЗаказНаВнПотребление</Item>
+														<Type>SearchControl</Type>
+													</AdditionSource>
+													<ContextMenu name="ДокументыЗаказНаВнПотреблениеУправлениеПоискомКонтекстноеМеню" id="367"/>
+													<ExtendedTooltip name="ДокументыЗаказНаВнПотреблениеУправлениеПоискомРасширеннаяПодсказка" id="368"/>
+												</SearchControlAddition>
+												<ChildItems>
+													<InputField name="ДокументыЗаказНаВнПотреблениеЗаказНаВнутреннееПотребление" id="327">
+														<ReadOnly>true</ReadOnly>
+														<EditMode>EnterOnInput</EditMode>
+														<ContextMenu name="ДокументыЗаказНаВнПотреблениеЗаказНаВнутреннееПотреблениеКонтекстноеМеню" id="328"/>
+														<ExtendedTooltip name="ДокументыЗаказНаВнПотреблениеЗаказНаВнутреннееПотреблениеРасширеннаяПодсказка" id="329"/>
+													</InputField>
+													<InputField name="ДокументыЗаказНаВнПотреблениеЗаказНаВнутреннееПотреблениеДатаОтгрузки" id="333">
+														<EditMode>EnterOnInput</EditMode>
+														<ContextMenu name="ДокументыЗаказНаВнПотреблениеЗаказНаВнутреннееПотреблениеДатаОтгрузкиКонтекстноеМеню" id="334"/>
+														<ExtendedTooltip name="ДокументыЗаказНаВнПотреблениеЗаказНаВнутреннееПотреблениеДатаОтгрузкиРасширеннаяПодсказка" id="335"/>
+													</InputField>
+													<InputField name="ДокументыЗаказНаВнПотреблениеЗаказНаВнутреннееПотреблениеСклад" id="330">
+														<EditMode>EnterOnInput</EditMode>
+														<ContextMenu name="ДокументыЗаказНаВнПотреблениеЗаказНаВнутреннееПотреблениеСкладКонтекстноеМеню" id="331"/>
+														<ExtendedTooltip name="ДокументыЗаказНаВнПотреблениеЗаказНаВнутреннееПотреблениеСкладРасширеннаяПодсказка" id="332"/>
+													</InputField>
+												</ChildItems>
+											</Table>
+										</ChildItems>
+									</UsualGroup>
+								</ChildItems>
+							</UsualGroup>
+						</ChildItems>
+					</Page>
+					<Page name="ГруппаСогласование" id="257">
+						<Title>
+							<v8:item>
+								<v8:lang>ru</v8:lang>
+								<v8:content>Согласование</v8:content>
+							</v8:item>
+						</Title>
+						<ToolTip>
+							<v8:item>
+								<v8:lang>ru</v8:lang>
+								<v8:content>Группа согласование</v8:content>
+							</v8:item>
+						</ToolTip>
+						<Group>Horizontal</Group>
+						<ExtendedTooltip name="ГруппаСогласованиеРасширеннаяПодсказка" id="258"/>
+					</Page>
+					<Page name="ГруппаДополнительно" id="123">
+						<Title>
+							<v8:item>
+								<v8:lang>ru</v8:lang>
+								<v8:content>Дополнительно</v8:content>
+							</v8:item>
+						</Title>
+						<ToolTip>
+							<v8:item>
+								<v8:lang>ru</v8:lang>
+								<v8:content>Группа дополнительно</v8:content>
+							</v8:item>
+						</ToolTip>
+						<ExtendedTooltip name="ГруппаДополнительноРасширеннаяПодсказка" id="124"/>
+						<ChildItems>
+							<InputField name="РассчитаноНаВерсииППР" id="594">
+								<ReadOnly>true</ReadOnly>
+								<ContextMenu name="РассчитаноНаВерсииППРКонтекстноеМеню" id="595"/>
+								<ExtendedTooltip name="РассчитаноНаВерсииППРРасширеннаяПодсказка" id="596"/>
+							</InputField>
+						</ChildItems>
+					</Page>
+					<Page name="ДиаграммаРемонтов" id="198">
+						<Title>
+							<v8:item>
+								<v8:lang>ru</v8:lang>
+								<v8:content>Диаграмма ремонтов</v8:content>
+							</v8:item>
+						</Title>
+						<ToolTip>
+							<v8:item>
+								<v8:lang>ru</v8:lang>
+								<v8:content>Диаграмма ремонтов</v8:content>
+							</v8:item>
+						</ToolTip>
+						<ExtendedTooltip name="ДиаграммаРемонтовРасширеннаяПодсказка" id="199"/>
+						<ChildItems>
+							<UsualGroup name="Группа3" id="212">
+								<Title>
+									<v8:item>
+										<v8:lang>ru</v8:lang>
+										<v8:content>Командная панель</v8:content>
+									</v8:item>
+								</Title>
+								<Group>Horizontal</Group>
+								<Behavior>Usual</Behavior>
+								<Representation>None</Representation>
+								<ShowTitle>false</ShowTitle>
+								<ExtendedTooltip name="Группа3РасширеннаяПодсказка" id="213"/>
+								<ChildItems>
+									<CommandBar name="Группа6" id="391">
+										<HorizontalStretch>false</HorizontalStretch>
+										<ExtendedTooltip name="Группа6РасширеннаяПодсказка" id="392"/>
+										<ChildItems>
+											<Button name="ПостроитьДиаграммуГанта" id="208">
+												<Type>CommandBarButton</Type>
+												<Representation>PictureAndText</Representation>
+												<CommandName>0</CommandName>
+												<Picture>
+													<xr:Ref>CommonPicture.торо_Перерасчитать</xr:Ref>
+													<xr:LoadTransparent>true</xr:LoadTransparent>
+												</Picture>
+												<Title>
+													<v8:item>
+														<v8:lang>ru</v8:lang>
+														<v8:content>Построить / Обновить</v8:content>
+													</v8:item>
+												</Title>
+												<ExtendedTooltip name="ПостроитьДиаграммуГантаРасширеннаяПодсказка" id="209"/>
+											</Button>
+											<Button name="РазвернутьВсе" id="389">
+												<Type>CommandBarButton</Type>
+												<Representation>Picture</Representation>
+												<CommandName>0</CommandName>
+												<Picture>
+													<xr:Ref>CommonPicture.торо_РазвернутьВсе</xr:Ref>
+													<xr:LoadTransparent>true</xr:LoadTransparent>
+												</Picture>
+												<ExtendedTooltip name="РазвернутьВсеРасширеннаяПодсказка" id="390"/>
+											</Button>
+											<Button name="СвернутьВсе" id="387">
+												<Type>CommandBarButton</Type>
+												<Representation>Picture</Representation>
+												<CommandName>0</CommandName>
+												<Picture>
+													<xr:Ref>CommonPicture.торо_СвернутьВсе</xr:Ref>
+													<xr:LoadTransparent>true</xr:LoadTransparent>
+												</Picture>
+												<ExtendedTooltip name="СвернутьВсеРасширеннаяПодсказка" id="388"/>
+											</Button>
+											<Button name="ПоказатьЛегенду" id="513">
+												<Type>CommandBarButton</Type>
+												<Representation>Picture</Representation>
+												<CommandName>0</CommandName>
+												<Picture>
+													<xr:Ref>CommonPicture.торо_ЛегендаДиаграммы</xr:Ref>
+													<xr:LoadTransparent>true</xr:LoadTransparent>
+												</Picture>
+												<ExtendedTooltip name="ПоказатьЛегендуРасширеннаяПодсказка" id="514"/>
+											</Button>
+											<Button name="СортироватьПоНаименованию" id="210">
+												<Type>CommandBarButton</Type>
+												<Representation>Picture</Representation>
+												<CommandName>0</CommandName>
+												<Picture>
+													<xr:Ref>CommonPicture.торо_СортироватьСписок</xr:Ref>
+													<xr:LoadTransparent>true</xr:LoadTransparent>
+												</Picture>
+												<ExtendedTooltip name="СортироватьПоНаименованиюРасширеннаяПодсказка" id="211"/>
+											</Button>
+											<Button name="ОчиститьДиаграмму" id="605">
+												<Type>CommandBarButton</Type>
+												<CommandName>0</CommandName>
+												<ExtendedTooltip name="ОчиститьДиаграммуРасширеннаяПодсказка" id="606"/>
+											</Button>
+										</ChildItems>
+									</CommandBar>
+									<UsualGroup name="Группа2" id="206">
+										<Title>
+											<v8:item>
+												<v8:lang>ru</v8:lang>
+												<v8:content>Полоса регулирования</v8:content>
+											</v8:item>
+										</Title>
+										<Group>Horizontal</Group>
+										<Behavior>Usual</Behavior>
+										<Representation>None</Representation>
+										<ShowTitle>false</ShowTitle>
+										<ExtendedTooltip name="Группа2РасширеннаяПодсказка" id="207"/>
+										<ChildItems>
+											<TrackBarField name="ПолосаРегулированияДиаграммыГанта" id="203">
+												<TitleLocation>None</TitleLocation>
+												<Height>1</Height>
+												<MarkingAppearance>DontShow</MarkingAppearance>
+												<ContextMenu name="ПолосаРегулированияДиаграммыГантаКонтекстноеМеню" id="204"/>
+												<ExtendedTooltip name="ПолосаРегулированияДиаграммыГантаРасширеннаяПодсказка" id="205"/>
+											</TrackBarField>
+										</ChildItems>
+									</UsualGroup>
+								</ChildItems>
+							</UsualGroup>
+							<GanttChartField name="ДиаграммаГантаППР" id="200">
+								<DefaultItem>true</DefaultItem>
+								<TitleLocation>None</TitleLocation>
+								<ContextMenu name="ДиаграммаГантаППРКонтекстноеМеню" id="201"/>
+								<ExtendedTooltip name="ДиаграммаГантаППРРасширеннаяПодсказка" id="202"/>
+							</GanttChartField>
+							<UsualGroup name="ЛегендаДиаграммы" id="393">
+								<Title>
+									<v8:item>
+										<v8:lang>ru</v8:lang>
+										<v8:content>Легенда диаграммы</v8:content>
+									</v8:item>
+								</Title>
+								<ToolTip>
+									<v8:item>
+										<v8:lang>ru</v8:lang>
+										<v8:content>Легенда диаграммы</v8:content>
+									</v8:item>
+								</ToolTip>
+								<Group>Horizontal</Group>
+								<Behavior>Usual</Behavior>
+								<Representation>None</Representation>
+								<ShowTitle>false</ShowTitle>
+								<ExtendedTooltip name="ЛегендаДиаграммыРасширеннаяПодсказка" id="394"/>
+								<ChildItems>
+									<UsualGroup name="Группа14" id="457">
+										<Group>Vertical</Group>
+										<Behavior>Usual</Behavior>
+										<Representation>None</Representation>
+										<ShowTitle>false</ShowTitle>
+										<ExtendedTooltip name="Группа14РасширеннаяПодсказка" id="458"/>
+										<ChildItems>
+											<UsualGroup name="Группа13" id="449">
+												<Group>Horizontal</Group>
+												<Behavior>Usual</Behavior>
+												<Representation>None</Representation>
+												<ShowTitle>false</ShowTitle>
+												<ExtendedTooltip name="Группа13РасширеннаяПодсказка" id="450"/>
+												<ChildItems>
+													<LabelDecoration name="Декорация13" id="451">
+														<Width>2</Width>
+														<BackColor>web:Black</BackColor>
+														<ContextMenu name="Декорация13КонтекстноеМеню" id="452"/>
+														<ExtendedTooltip name="Декорация13РасширеннаяПодсказка" id="453"/>
+													</LabelDecoration>
+													<LabelDecoration name="Декорация14" id="454">
+														<Title formatted="false">
+															<v8:item>
+																<v8:lang>ru</v8:lang>
+																<v8:content>Запланированный</v8:content>
+															</v8:item>
+														</Title>
+														<ContextMenu name="Декорация14КонтекстноеМеню" id="455"/>
+														<ExtendedTooltip name="Декорация14РасширеннаяПодсказка" id="456"/>
+													</LabelDecoration>
+												</ChildItems>
+											</UsualGroup>
+											<UsualGroup name="Группа12" id="441">
+												<Group>Horizontal</Group>
+												<Behavior>Usual</Behavior>
+												<Representation>None</Representation>
+												<ShowTitle>false</ShowTitle>
+												<ExtendedTooltip name="Группа12РасширеннаяПодсказка" id="442"/>
+												<ChildItems>
+													<LabelDecoration name="Декорация11" id="443">
+														<Width>2</Width>
+														<BackColor>web:Orange</BackColor>
+														<ContextMenu name="Декорация11КонтекстноеМеню" id="444"/>
+														<ExtendedTooltip name="Декорация11РасширеннаяПодсказка" id="445"/>
+													</LabelDecoration>
+													<LabelDecoration name="Декорация12" id="446">
+														<Title formatted="false">
+															<v8:item>
+																<v8:lang>ru</v8:lang>
+																<v8:content>Измененный</v8:content>
+															</v8:item>
+														</Title>
+														<ContextMenu name="Декорация12КонтекстноеМеню" id="447"/>
+														<ExtendedTooltip name="Декорация12РасширеннаяПодсказка" id="448"/>
+													</LabelDecoration>
+												</ChildItems>
+											</UsualGroup>
+										</ChildItems>
+									</UsualGroup>
+									<UsualGroup name="Группа15" id="459">
+										<Group>Vertical</Group>
+										<Behavior>Usual</Behavior>
+										<Representation>None</Representation>
+										<ShowTitle>false</ShowTitle>
+										<ExtendedTooltip name="Группа15РасширеннаяПодсказка" id="460"/>
+										<ChildItems>
+											<UsualGroup name="Группа16" id="461">
+												<Group>Horizontal</Group>
+												<Behavior>Usual</Behavior>
+												<Representation>None</Representation>
+												<ShowTitle>false</ShowTitle>
+												<ExtendedTooltip name="Группа16РасширеннаяПодсказка" id="462"/>
+												<ChildItems>
+													<LabelDecoration name="Декорация15" id="463">
+														<Width>2</Width>
+														<BackColor>web:LightGray</BackColor>
+														<ContextMenu name="Декорация15КонтекстноеМеню" id="464"/>
+														<ExtendedTooltip name="Декорация15РасширеннаяПодсказка" id="465"/>
+													</LabelDecoration>
+													<LabelDecoration name="Декорация16" id="466">
+														<Title formatted="false">
+															<v8:item>
+																<v8:lang>ru</v8:lang>
+																<v8:content>Замещенный</v8:content>
+															</v8:item>
+														</Title>
+														<ContextMenu name="Декорация16КонтекстноеМеню" id="467"/>
+														<ExtendedTooltip name="Декорация16РасширеннаяПодсказка" id="468"/>
+													</LabelDecoration>
+												</ChildItems>
+											</UsualGroup>
+											<UsualGroup name="Группа17" id="469">
+												<Group>Horizontal</Group>
+												<Behavior>Usual</Behavior>
+												<Representation>None</Representation>
+												<ShowTitle>false</ShowTitle>
+												<ExtendedTooltip name="Группа17РасширеннаяПодсказка" id="470"/>
+												<ChildItems>
+													<LabelDecoration name="Декорация17" id="471">
+														<Width>2</Width>
+														<BackColor>web:Red</BackColor>
+														<ContextMenu name="Декорация17КонтекстноеМеню" id="472"/>
+														<ExtendedTooltip name="Декорация17РасширеннаяПодсказка" id="473"/>
+													</LabelDecoration>
+													<LabelDecoration name="Декорация18" id="474">
+														<Title formatted="false">
+															<v8:item>
+																<v8:lang>ru</v8:lang>
+																<v8:content>Отмененный</v8:content>
+															</v8:item>
+														</Title>
+														<ContextMenu name="Декорация18КонтекстноеМеню" id="475"/>
+														<ExtendedTooltip name="Декорация18РасширеннаяПодсказка" id="476"/>
+													</LabelDecoration>
+												</ChildItems>
+											</UsualGroup>
+										</ChildItems>
+									</UsualGroup>
+									<UsualGroup name="Группа18" id="477">
+										<Group>Vertical</Group>
+										<Behavior>Usual</Behavior>
+										<Representation>None</Representation>
+										<ShowTitle>false</ShowTitle>
+										<ExtendedTooltip name="Группа18РасширеннаяПодсказка" id="478"/>
+										<ChildItems>
+											<UsualGroup name="Группа19" id="479">
+												<Group>Horizontal</Group>
+												<Behavior>Usual</Behavior>
+												<Representation>None</Representation>
+												<ShowTitle>false</ShowTitle>
+												<ExtendedTooltip name="Группа19РасширеннаяПодсказка" id="480"/>
+												<ChildItems>
+													<LabelDecoration name="Декорация19" id="481">
+														<Width>2</Width>
+														<BackColor>web:CornFlowerBlue</BackColor>
+														<ContextMenu name="Декорация19КонтекстноеМеню" id="482"/>
+														<ExtendedTooltip name="Декорация19РасширеннаяПодсказка" id="483"/>
+													</LabelDecoration>
+													<LabelDecoration name="Декорация20" id="484">
+														<Title formatted="false">
+															<v8:item>
+																<v8:lang>ru</v8:lang>
+																<v8:content>Прошедший по времени</v8:content>
+															</v8:item>
+														</Title>
+														<ContextMenu name="Декорация20КонтекстноеМеню" id="485"/>
+														<ExtendedTooltip name="Декорация20РасширеннаяПодсказка" id="486"/>
+													</LabelDecoration>
+												</ChildItems>
+											</UsualGroup>
+											<UsualGroup name="Группа20" id="487">
+												<Group>Horizontal</Group>
+												<Behavior>Usual</Behavior>
+												<Representation>None</Representation>
+												<ShowTitle>false</ShowTitle>
+												<ExtendedTooltip name="Группа20РасширеннаяПодсказка" id="488"/>
+												<ChildItems>
+													<LabelDecoration name="Декорация21" id="489">
+														<Width>2</Width>
+														<BackColor>web:ForestGreen</BackColor>
+														<ContextMenu name="Декорация21КонтекстноеМеню" id="490"/>
+														<ExtendedTooltip name="Декорация21РасширеннаяПодсказка" id="491"/>
+													</LabelDecoration>
+													<LabelDecoration name="Декорация22" id="492">
+														<Title formatted="false">
+															<v8:item>
+																<v8:lang>ru</v8:lang>
+																<v8:content>Пересекающийся</v8:content>
+															</v8:item>
+														</Title>
+														<ContextMenu name="Декорация22КонтекстноеМеню" id="493"/>
+														<ExtendedTooltip name="Декорация22РасширеннаяПодсказка" id="494"/>
+													</LabelDecoration>
+												</ChildItems>
+											</UsualGroup>
+										</ChildItems>
+									</UsualGroup>
+									<UsualGroup name="Группа21" id="495">
+										<Group>Vertical</Group>
+										<Behavior>Usual</Behavior>
+										<Representation>None</Representation>
+										<ShowTitle>false</ShowTitle>
+										<ExtendedTooltip name="Группа21РасширеннаяПодсказка" id="496"/>
+										<ChildItems>
+											<UsualGroup name="Группа22" id="497">
+												<Group>Horizontal</Group>
+												<Behavior>Usual</Behavior>
+												<Representation>None</Representation>
+												<ShowTitle>false</ShowTitle>
+												<ExtendedTooltip name="Группа22РасширеннаяПодсказка" id="498"/>
+												<ChildItems>
+													<LabelDecoration name="Декорация23" id="499">
+														<Width>2</Width>
+														<BackColor>web:BlueViolet</BackColor>
+														<ContextMenu name="Декорация23КонтекстноеМеню" id="500"/>
+														<ExtendedTooltip name="Декорация23РасширеннаяПодсказка" id="501"/>
+													</LabelDecoration>
+													<LabelDecoration name="Декорация24" id="502">
+														<Title formatted="false">
+															<v8:item>
+																<v8:lang>ru</v8:lang>
+																<v8:content>Нередактируемый</v8:content>
+															</v8:item>
+														</Title>
+														<ContextMenu name="Декорация24КонтекстноеМеню" id="503"/>
+														<ExtendedTooltip name="Декорация24РасширеннаяПодсказка" id="504"/>
+													</LabelDecoration>
+												</ChildItems>
+											</UsualGroup>
+										</ChildItems>
+									</UsualGroup>
+								</ChildItems>
+							</UsualGroup>
+						</ChildItems>
+					</Page>
+					<Page name="ГруппаДополнительныеРеквизиты" id="562">
+						<Title>
+							<v8:item>
+								<v8:lang>ru</v8:lang>
+								<v8:content>Дополнительные реквизиты</v8:content>
+							</v8:item>
+						</Title>
+						<ToolTip>
+							<v8:item>
+								<v8:lang>ru</v8:lang>
+								<v8:content>Дополнительные реквизиты</v8:content>
+							</v8:item>
+						</ToolTip>
+						<ExtendedTooltip name="ГруппаДополнительныеРеквизитыРасширеннаяПодсказка" id="563"/>
+					</Page>
+				</ChildItems>
+			</Pages>
+			<UsualGroup name="КомментарийИОтветственный" id="589">
+				<Height>1</Height>
+				<GroupVerticalAlign>Center</GroupVerticalAlign>
+				<Group>AlwaysHorizontal</Group>
+				<VerticalAlign>Center</VerticalAlign>
+				<Behavior>Usual</Behavior>
+				<Representation>None</Representation>
+				<ShowTitle>false</ShowTitle>
+				<ExtendedTooltip name="КомментарийИОтветственныйРасширеннаяПодсказка" id="590"/>
+				<ChildItems>
+					<InputField name="Комментарий" id="13">
+						<TitleLocation>Left</TitleLocation>
+						<EditMode>EnterOnInput</EditMode>
+						<AutoMaxWidth>false</AutoMaxWidth>
+						<Height>1</Height>
+						<AutoMaxHeight>false</AutoMaxHeight>
+						<MaxHeight>1</MaxHeight>
+						<ChoiceButton>true</ChoiceButton>
+						<ContextMenu name="КомментарийКонтекстноеМеню" id="14"/>
+						<ExtendedTooltip name="КомментарийРасширеннаяПодсказка" id="15"/>
+					</InputField>
+					<InputField name="Ответственный" id="19">
+						<EditMode>EnterOnInput</EditMode>
+						<AutoMaxWidth>false</AutoMaxWidth>
+						<ContextMenu name="ОтветственныйКонтекстноеМеню" id="20"/>
+						<ExtendedTooltip name="ОтветственныйРасширеннаяПодсказка" id="21"/>
+					</InputField>
+					<InputField name="Автор" id="618">
+						<Enabled>false</Enabled>
+						<ContextMenu name="АвторКонтекстноеМеню" id="619"/>
+						<ExtendedTooltip name="АвторРасширеннаяПодсказка" id="620"/>
+					</InputField>
+				</ChildItems>
+			</UsualGroup>
+		</ChildItems>
+		<Attributes>
+			<ConditionalAppearance>
+				<dcsset:item>
+					<dcsset:selection>
+						<dcsset:item>
+							<dcsset:field>ПланРемонтовДатаНач</dcsset:field>
+						</dcsset:item>
+						<dcsset:item>
+							<dcsset:field>ПланРемонтовДатаКон</dcsset:field>
+						</dcsset:item>
+					</dcsset:selection>
+					<dcsset:filter>
+						<dcsset:item xsi:type="dcsset:FilterItemComparison">
+							<dcsset:left xsi:type="dcscor:Field">Объект.ПланРемонтов.Отменен</dcsset:left>
+							<dcsset:comparisonType>Equal</dcsset:comparisonType>
+							<dcsset:right xsi:type="xs:boolean">true</dcsset:right>
+						</dcsset:item>
+					</dcsset:filter>
+					<dcsset:appearance>
+						<dcscor:item xsi:type="dcsset:SettingsParameterValue">
+							<dcscor:parameter>ТолькоПросмотр</dcscor:parameter>
+							<dcscor:value xsi:type="xs:boolean">true</dcscor:value>
+						</dcscor:item>
+					</dcsset:appearance>
+				</dcsset:item>
+				<dcsset:item>
+					<dcsset:selection>
+						<dcsset:item>
+							<dcsset:field>ФормаУстановитьОценкуРМ</dcsset:field>
+						</dcsset:item>
+					</dcsset:selection>
+					<dcsset:filter>
+						<dcsset:item xsi:type="dcsset:FilterItemComparison">
+							<dcsset:left xsi:type="dcscor:Field">Объект.ВидОперации</dcsset:left>
+							<dcsset:comparisonType>NotEqual</dcsset:comparisonType>
+							<dcsset:right xsi:type="dcscor:DesignTimeValue">Перечисление.торо_ВидыОперацийПланаГрафикаППР.ПланРабот</dcsset:right>
+						</dcsset:item>
+					</dcsset:filter>
+					<dcsset:appearance>
+						<dcscor:item xsi:type="dcsset:SettingsParameterValue">
+							<dcscor:parameter>Видимость</dcscor:parameter>
+							<dcscor:value xsi:type="xs:boolean">false</dcscor:value>
+						</dcscor:item>
+					</dcsset:appearance>
+				</dcsset:item>
+				<dcsset:item>
+					<dcsset:selection>
+						<dcsset:item>
+							<dcsset:field>ДеревоПланаГрафикаППРСУчетомПозицииКорректироватьППРПоЛимитам</dcsset:field>
+						</dcsset:item>
+					</dcsset:selection>
+					<dcsset:filter>
+						<dcsset:item xsi:type="dcsset:FilterItemComparison">
+							<dcsset:left xsi:type="dcscor:Field">Объект.ВидОперации</dcsset:left>
+							<dcsset:comparisonType>NotEqual</dcsset:comparisonType>
+							<dcsset:right xsi:type="dcscor:DesignTimeValue">Перечисление.торо_ВидыОперацийПланаГрафикаППР.Корректировка</dcsset:right>
+						</dcsset:item>
+					</dcsset:filter>
+					<dcsset:appearance>
+						<dcscor:item xsi:type="dcsset:SettingsParameterValue">
+							<dcscor:parameter>Видимость</dcscor:parameter>
+							<dcscor:value xsi:type="xs:boolean">false</dcscor:value>
+						</dcscor:item>
+					</dcsset:appearance>
+				</dcsset:item>
+				<dcsset:item>
+					<dcsset:selection>
+						<dcsset:item>
+							<dcsset:field>ПланРемонтовСкладОбеспеченияМТР</dcsset:field>
+						</dcsset:item>
+					</dcsset:selection>
+					<dcsset:filter>
+						<dcsset:item xsi:type="dcsset:FilterItemComparison">
+							<dcsset:left xsi:type="dcscor:Field">Объект.ПланРемонтов.Склад</dcsset:left>
+							<dcsset:comparisonType>Filled</dcsset:comparisonType>
+						</dcsset:item>
+					</dcsset:filter>
+					<dcsset:appearance>
+						<dcscor:item xsi:type="dcsset:SettingsParameterValue">
+							<dcscor:parameter>Отображать</dcscor:parameter>
+							<dcscor:value xsi:type="xs:boolean">false</dcscor:value>
+						</dcscor:item>
+					</dcsset:appearance>
+				</dcsset:item>
+				<dcsset:item>
+					<dcsset:selection>
+						<dcsset:item>
+							<dcsset:field>ПланРемонтовСкладОбеспеченияМТР</dcsset:field>
+						</dcsset:item>
+					</dcsset:selection>
+					<dcsset:filter>
+						<dcsset:item xsi:type="dcsset:FilterItemComparison">
+							<dcsset:left xsi:type="dcscor:Field">Объект.ПланРемонтов.Склад</dcsset:left>
+							<dcsset:comparisonType>NotFilled</dcsset:comparisonType>
+						</dcsset:item>
+					</dcsset:filter>
+					<dcsset:appearance>
+						<dcscor:item xsi:type="dcsset:SettingsParameterValue">
+							<dcscor:parameter>ЦветТекста</dcscor:parameter>
+							<dcscor:value xsi:type="v8ui:Color">#C0C0C0</dcscor:value>
+						</dcscor:item>
+					</dcsset:appearance>
+				</dcsset:item>
+				<dcsset:item>
+					<dcsset:selection>
+						<dcsset:item>
+							<dcsset:field>ПланРемонтовПричинаЗакрытия</dcsset:field>
+						</dcsset:item>
+					</dcsset:selection>
+					<dcsset:filter>
+						<dcsset:item xsi:type="dcsset:FilterItemComparison">
+							<dcsset:left xsi:type="dcscor:Field">Объект.ПланРемонтов.Отменен</dcsset:left>
+							<dcsset:comparisonType>Equal</dcsset:comparisonType>
+							<dcsset:right xsi:type="xs:boolean">false</dcsset:right>
+						</dcsset:item>
+						<dcsset:item xsi:type="dcsset:FilterItemComparison">
+							<dcsset:left xsi:type="dcscor:Field">Объект.ПланРемонтов.Перенесенный</dcsset:left>
+							<dcsset:comparisonType>Equal</dcsset:comparisonType>
+							<dcsset:right xsi:type="xs:boolean">false</dcsset:right>
+						</dcsset:item>
+					</dcsset:filter>
+					<dcsset:appearance>
+						<dcscor:item xsi:type="dcsset:SettingsParameterValue">
+							<dcscor:parameter>ТолькоПросмотр</dcscor:parameter>
+							<dcscor:value xsi:type="xs:boolean">true</dcscor:value>
+						</dcscor:item>
+					</dcsset:appearance>
+				</dcsset:item>
+			</ConditionalAppearance>
+		</Attributes>
+	</BaseForm>
+</Form>

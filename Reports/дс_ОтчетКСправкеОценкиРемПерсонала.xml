@@ -1,0 +1,22 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<MetaDataObject xmlns="http://v8.1c.ru/8.3/MDClasses" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:cmi="http://v8.1c.ru/8.2/managed-application/cmi" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xen="http://v8.1c.ru/8.3/xcf/enums" xmlns:xpr="http://v8.1c.ru/8.3/xcf/predef" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.20">
+	<Report uuid="0ce37335-daa1-4b4a-9c45-07628fcdb526">
+		<InternalInfo>
+			<xr:GeneratedType name="ReportObject.дс_ОтчетКСправкеОценкиРемПерсонала" category="Object">
+				<xr:TypeId>0ad5cf20-b99d-45c1-89e5-6579d70a1df6</xr:TypeId>
+				<xr:ValueId>5530c950-a59a-4294-bb72-26667f5498d7</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="ReportManager.дс_ОтчетКСправкеОценкиРемПерсонала" category="Manager">
+				<xr:TypeId>84266e42-e68f-451b-9f5b-ef8fc17f8e11</xr:TypeId>
+				<xr:ValueId>10ead2be-4e76-4d5e-8bb9-33df9fcc3e0f</xr:ValueId>
+			</xr:GeneratedType>
+		</InternalInfo>
+		<Properties>
+			<ObjectBelonging>Adopted</ObjectBelonging>
+			<Name>дс_ОтчетКСправкеОценкиРемПерсонала</Name>
+			<Comment/>
+			<ExtendedConfigurationObject>2282b93b-6673-43ef-ae58-a39446c53603</ExtendedConfigurationObject>
+		</Properties>
+		<ChildObjects/>
+	</Report>
+</MetaDataObject>

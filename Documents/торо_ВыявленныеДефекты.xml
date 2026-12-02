@@ -1,0 +1,89 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<MetaDataObject xmlns="http://v8.1c.ru/8.3/MDClasses" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:cmi="http://v8.1c.ru/8.2/managed-application/cmi" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xen="http://v8.1c.ru/8.3/xcf/enums" xmlns:xpr="http://v8.1c.ru/8.3/xcf/predef" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.20">
+	<Document uuid="c537d865-9431-4483-952b-361456b432d0">
+		<InternalInfo>
+			<xr:GeneratedType name="DocumentObject.торо_ВыявленныеДефекты" category="Object">
+				<xr:TypeId>38b746f8-351c-4beb-ad8b-50db8d3304be</xr:TypeId>
+				<xr:ValueId>130f91d5-d5dd-4b24-869d-efa25f2c42db</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="DocumentRef.торо_ВыявленныеДефекты" category="Ref">
+				<xr:TypeId>ab907edd-1dac-4f53-872d-a42697e2c492</xr:TypeId>
+				<xr:ValueId>4ab5d1b1-8031-4e2e-82b6-56ea27fbd764</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="DocumentSelection.торо_ВыявленныеДефекты" category="Selection">
+				<xr:TypeId>1e21715d-064c-4ec9-9973-e5e465fead3e</xr:TypeId>
+				<xr:ValueId>b2ad9306-366a-4cfe-8af2-b1449736339d</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="DocumentList.торо_ВыявленныеДефекты" category="List">
+				<xr:TypeId>75618e25-8590-48f1-a447-f343b21d3a68</xr:TypeId>
+				<xr:ValueId>16c62391-9ddc-4150-b23d-843308d3bc88</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="DocumentManager.торо_ВыявленныеДефекты" category="Manager">
+				<xr:TypeId>46cbe259-a0da-49ec-a5b0-b5a3b03ef98d</xr:TypeId>
+				<xr:ValueId>8120ff67-7776-412e-8e38-4dcd0fbccc22</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:PropertyState>
+				<xr:Property>ObjectModule</xr:Property>
+				<xr:State>Extended</xr:State>
+			</xr:PropertyState>
+		</InternalInfo>
+		<Properties>
+			<ObjectBelonging>Adopted</ObjectBelonging>
+			<Name>торо_ВыявленныеДефекты</Name>
+			<Comment/>
+			<ExtendedConfigurationObject>bf35ff03-c641-42bf-90fc-6469235dafc0</ExtendedConfigurationObject>
+			<RegisterRecords/>
+		</Properties>
+		<ChildObjects>
+			<Form>ФормаДокумента</Form>
+			<TabularSection uuid="a5ccaea8-fbe2-40c6-99c2-bdb376951afb">
+				<InternalInfo>
+					<xr:GeneratedType name="DocumentTabularSection.торо_ВыявленныеДефекты.СписокДефектов" category="TabularSection">
+						<xr:TypeId>2574e1c0-2d73-4f9f-824a-52250bfa60b1</xr:TypeId>
+						<xr:ValueId>b1582c46-f306-44e9-a7f0-be1b5a969e73</xr:ValueId>
+					</xr:GeneratedType>
+					<xr:GeneratedType name="DocumentTabularSectionRow.торо_ВыявленныеДефекты.СписокДефектов" category="TabularSectionRow">
+						<xr:TypeId>cf74fd6f-0008-422b-87d6-211b5de41d51</xr:TypeId>
+						<xr:ValueId>7f568304-5d86-4a07-983e-842492f0d089</xr:ValueId>
+					</xr:GeneratedType>
+				</InternalInfo>
+				<Properties>
+					<ObjectBelonging>Adopted</ObjectBelonging>
+					<Name>СписокДефектов</Name>
+					<Comment/>
+					<ExtendedConfigurationObject>8b164589-2f76-44c2-86db-13b16b9df744</ExtendedConfigurationObject>
+				</Properties>
+				<ChildObjects>
+					<Attribute uuid="9a82e74d-186a-4bab-8098-b9b77ec0b4f0">
+						<InternalInfo/>
+						<Properties>
+							<ObjectBelonging>Adopted</ObjectBelonging>
+							<Name>ID</Name>
+							<Comment/>
+							<ExtendedConfigurationObject>2cd062c3-ed73-4f60-acc5-8ad2b64fc56a</ExtendedConfigurationObject>
+							<Type>
+								<v8:Type>xs:string</v8:Type>
+								<v8:StringQualifiers>
+									<v8:Length>36</v8:Length>
+									<v8:AllowedLength>Variable</v8:AllowedLength>
+								</v8:StringQualifiers>
+							</Type>
+						</Properties>
+					</Attribute>
+					<Attribute uuid="f7ff1ba0-ff27-4dac-b4ea-adb0785f7c93">
+						<InternalInfo/>
+						<Properties>
+							<ObjectBelonging>Adopted</ObjectBelonging>
+							<Name>ОбъектРемонта</Name>
+							<Comment/>
+							<ExtendedConfigurationObject>d6e1c930-c233-414a-90d8-6f882c40fbf4</ExtendedConfigurationObject>
+							<Type>
+								<v8:Type>cfg:CatalogRef.торо_ОбъектыРемонта</v8:Type>
+							</Type>
+						</Properties>
+					</Attribute>
+				</ChildObjects>
+			</TabularSection>
+		</ChildObjects>
+	</Document>
+</MetaDataObject>

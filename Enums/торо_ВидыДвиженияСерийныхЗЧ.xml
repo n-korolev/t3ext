@@ -1,0 +1,54 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<MetaDataObject xmlns="http://v8.1c.ru/8.3/MDClasses" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:cmi="http://v8.1c.ru/8.2/managed-application/cmi" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xen="http://v8.1c.ru/8.3/xcf/enums" xmlns:xpr="http://v8.1c.ru/8.3/xcf/predef" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.20">
+	<Enum uuid="f9e9effa-9e05-468b-a5f0-5fbec6135a3a">
+		<InternalInfo>
+			<xr:GeneratedType name="EnumRef.торо_ВидыДвиженияСерийныхЗЧ" category="Ref">
+				<xr:TypeId>5caac0e7-fa68-49ca-9806-481a813ed83a</xr:TypeId>
+				<xr:ValueId>b9539617-7fba-452d-9dd9-02521468ca6b</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="EnumManager.торо_ВидыДвиженияСерийныхЗЧ" category="Manager">
+				<xr:TypeId>8311e5e2-eccb-4e2e-b684-a17460fbc302</xr:TypeId>
+				<xr:ValueId>a0c92382-e999-40b4-8c20-26e0c4dbddcf</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="EnumList.торо_ВидыДвиженияСерийныхЗЧ" category="List">
+				<xr:TypeId>4d87541e-9b50-423e-8f3e-73adc75a6b43</xr:TypeId>
+				<xr:ValueId>3df10438-bf95-4a04-b6d4-95015cf928a7</xr:ValueId>
+			</xr:GeneratedType>
+		</InternalInfo>
+		<Properties>
+			<ObjectBelonging>Adopted</ObjectBelonging>
+			<Name>торо_ВидыДвиженияСерийныхЗЧ</Name>
+			<Comment/>
+			<ExtendedConfigurationObject>e4cc42f6-bd1a-4b07-8251-c229fe1f9b99</ExtendedConfigurationObject>
+		</Properties>
+		<ChildObjects>
+			<EnumValue uuid="6a091717-f672-43f9-9e61-5a0ca4c940c2">
+				<InternalInfo/>
+				<Properties>
+					<ObjectBelonging>Adopted</ObjectBelonging>
+					<Name>Установка</Name>
+					<Comment/>
+					<ExtendedConfigurationObject>4a431ea8-2b18-49c4-a0d4-fba637798506</ExtendedConfigurationObject>
+				</Properties>
+			</EnumValue>
+			<EnumValue uuid="7bd1592e-f3aa-4b1f-86f6-c1c403c1855d">
+				<InternalInfo/>
+				<Properties>
+					<ObjectBelonging>Adopted</ObjectBelonging>
+					<Name>Возврат</Name>
+					<Comment/>
+					<ExtendedConfigurationObject>95bde91f-8251-4d61-b521-e1e805821dab</ExtendedConfigurationObject>
+				</Properties>
+			</EnumValue>
+			<EnumValue uuid="8f28154c-feb0-4536-a644-c810816102be">
+				<InternalInfo/>
+				<Properties>
+					<ObjectBelonging>Adopted</ObjectBelonging>
+					<Name>Списание</Name>
+					<Comment/>
+					<ExtendedConfigurationObject>bde9b11c-5593-4f25-84ca-41dfc6ec4d95</ExtendedConfigurationObject>
+				</Properties>
+			</EnumValue>
+		</ChildObjects>
+	</Enum>
+</MetaDataObject>

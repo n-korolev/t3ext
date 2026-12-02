@@ -1,0 +1,39 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<MetaDataObject xmlns="http://v8.1c.ru/8.3/MDClasses" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:cmi="http://v8.1c.ru/8.2/managed-application/cmi" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xen="http://v8.1c.ru/8.3/xcf/enums" xmlns:xpr="http://v8.1c.ru/8.3/xcf/predef" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.20">
+	<Document uuid="c3745c6a-78c1-4cf8-ac9b-cef47c9f5176">
+		<InternalInfo>
+			<xr:GeneratedType name="DocumentObject.торо_ПланРаботПодразделения" category="Object">
+				<xr:TypeId>524dcca6-66ee-4726-b4e1-4851d2a13615</xr:TypeId>
+				<xr:ValueId>6894f820-8e66-437a-9786-960c98788c9c</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="DocumentRef.торо_ПланРаботПодразделения" category="Ref">
+				<xr:TypeId>b25ab137-148b-42d5-a7f3-3d28d7de01de</xr:TypeId>
+				<xr:ValueId>07346284-a181-4463-b159-7b0a0ee327b8</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="DocumentSelection.торо_ПланРаботПодразделения" category="Selection">
+				<xr:TypeId>dfeffbc0-fbdd-4394-b7a8-e71fe49a8971</xr:TypeId>
+				<xr:ValueId>039b716e-7a58-418a-8d46-2bd1d0c51d33</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="DocumentList.торо_ПланРаботПодразделения" category="List">
+				<xr:TypeId>803813f9-eeb5-4536-9863-abcddd3c9b13</xr:TypeId>
+				<xr:ValueId>2d7cbbae-c995-4291-8689-02ab927fe2a9</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="DocumentManager.торо_ПланРаботПодразделения" category="Manager">
+				<xr:TypeId>31f33e97-f16f-444b-9767-bdc1c896c00e</xr:TypeId>
+				<xr:ValueId>1e5262f3-eb2c-4557-a731-9046487b7260</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:PropertyState>
+				<xr:Property>ObjectModule</xr:Property>
+				<xr:State>Extended</xr:State>
+			</xr:PropertyState>
+		</InternalInfo>
+		<Properties>
+			<ObjectBelonging>Adopted</ObjectBelonging>
+			<Name>торо_ПланРаботПодразделения</Name>
+			<Comment/>
+			<ExtendedConfigurationObject>573bd39c-a1e4-4f2a-8fc7-a8d6cd9d74b2</ExtendedConfigurationObject>
+			<RegisterRecords/>
+		</Properties>
+		<ChildObjects/>
+	</Document>
+</MetaDataObject>

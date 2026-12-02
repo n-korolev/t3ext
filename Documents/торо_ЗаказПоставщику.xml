@@ -1,0 +1,35 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<MetaDataObject xmlns="http://v8.1c.ru/8.3/MDClasses" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:cmi="http://v8.1c.ru/8.2/managed-application/cmi" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xen="http://v8.1c.ru/8.3/xcf/enums" xmlns:xpr="http://v8.1c.ru/8.3/xcf/predef" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.20">
+	<Document uuid="70357575-edb5-4d2c-af44-6d426cccc787">
+		<InternalInfo>
+			<xr:GeneratedType name="DocumentObject.торо_ЗаказПоставщику" category="Object">
+				<xr:TypeId>180e51cf-1759-4e75-9db1-b283756caa0b</xr:TypeId>
+				<xr:ValueId>dd040fb9-9546-4cd8-a983-ef8760ab223f</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="DocumentRef.торо_ЗаказПоставщику" category="Ref">
+				<xr:TypeId>88dccd55-789b-4c0a-beb5-d44021afb4fb</xr:TypeId>
+				<xr:ValueId>9220c19c-0259-4986-a592-353ca9894b9f</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="DocumentSelection.торо_ЗаказПоставщику" category="Selection">
+				<xr:TypeId>640693cc-3d86-4b85-88cb-b4dabc7d2eb7</xr:TypeId>
+				<xr:ValueId>21c4e30f-5c5c-4bb8-8f25-b59b0522c833</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="DocumentList.торо_ЗаказПоставщику" category="List">
+				<xr:TypeId>f1d3400a-9d57-4b79-a3f5-731099b64899</xr:TypeId>
+				<xr:ValueId>360efe21-d90b-473d-84cc-9a324172b93a</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="DocumentManager.торо_ЗаказПоставщику" category="Manager">
+				<xr:TypeId>e52c154c-1fb6-49d2-a104-ce7167f53a99</xr:TypeId>
+				<xr:ValueId>24c7df01-32e1-4dbd-8cc8-e4994695b2aa</xr:ValueId>
+			</xr:GeneratedType>
+		</InternalInfo>
+		<Properties>
+			<ObjectBelonging>Adopted</ObjectBelonging>
+			<Name>торо_ЗаказПоставщику</Name>
+			<Comment/>
+			<ExtendedConfigurationObject>ea0c46c6-a489-4fec-a5ec-2e91bebe1e24</ExtendedConfigurationObject>
+			<RegisterRecords/>
+		</Properties>
+		<ChildObjects/>
+	</Document>
+</MetaDataObject>

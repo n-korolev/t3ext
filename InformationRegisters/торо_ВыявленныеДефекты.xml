@@ -1,0 +1,193 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<MetaDataObject xmlns="http://v8.1c.ru/8.3/MDClasses" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:cmi="http://v8.1c.ru/8.2/managed-application/cmi" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xen="http://v8.1c.ru/8.3/xcf/enums" xmlns:xpr="http://v8.1c.ru/8.3/xcf/predef" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.20">
+	<InformationRegister uuid="cf7177d1-755d-44af-af45-cf83bc9fc229">
+		<InternalInfo>
+			<xr:GeneratedType name="InformationRegisterRecord.торо_ВыявленныеДефекты" category="Record">
+				<xr:TypeId>bb3ac751-bb13-4c91-b1c2-575c299eec65</xr:TypeId>
+				<xr:ValueId>5d240fb1-d2f9-468a-92fa-c363a3fcf136</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="InformationRegisterManager.торо_ВыявленныеДефекты" category="Manager">
+				<xr:TypeId>1e7ae8b1-e283-492e-878f-1de5d5384b96</xr:TypeId>
+				<xr:ValueId>fec95717-7bd5-4b13-bc4a-9f98db517298</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="InformationRegisterSelection.торо_ВыявленныеДефекты" category="Selection">
+				<xr:TypeId>c6957e85-5b43-416b-b9be-d68839b95acf</xr:TypeId>
+				<xr:ValueId>5e0010ef-b0d0-472b-a3c4-48e7a5be9f15</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="InformationRegisterList.торо_ВыявленныеДефекты" category="List">
+				<xr:TypeId>80945660-015a-4515-ac69-6d7c2c85bfc8</xr:TypeId>
+				<xr:ValueId>2a666f12-a02a-447d-83de-25eb22dca05d</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="InformationRegisterRecordSet.торо_ВыявленныеДефекты" category="RecordSet">
+				<xr:TypeId>d8fc465e-8527-414e-ad47-1369d12a4ba2</xr:TypeId>
+				<xr:ValueId>a151df15-8be1-46fa-a50e-cc1b5ecbd110</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="InformationRegisterRecordKey.торо_ВыявленныеДефекты" category="RecordKey">
+				<xr:TypeId>581d0e16-48c1-44a3-a5af-5284ef671bdd</xr:TypeId>
+				<xr:ValueId>a11e5805-4e6b-4d51-aa10-bb0ef0eaf6f7</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="InformationRegisterRecordManager.торо_ВыявленныеДефекты" category="RecordManager">
+				<xr:TypeId>fae4f5a9-2064-49fc-aa83-6361f4845373</xr:TypeId>
+				<xr:ValueId>c443eaf7-b647-4050-abd8-3672c8d724bc</xr:ValueId>
+			</xr:GeneratedType>
+		</InternalInfo>
+		<Properties>
+			<ObjectBelonging>Adopted</ObjectBelonging>
+			<Name>торо_ВыявленныеДефекты</Name>
+			<Comment/>
+			<ExtendedConfigurationObject>8472534b-3ec0-47aa-9e53-b8f55d2b9b78</ExtendedConfigurationObject>
+			<InformationRegisterPeriodicity>RecorderPosition</InformationRegisterPeriodicity>
+			<WriteMode>RecorderSubordinate</WriteMode>
+		</Properties>
+		<ChildObjects>
+			<Resource uuid="5ff8cb44-2f6a-4edb-8d2b-a01e8db79ba9">
+				<InternalInfo/>
+				<Properties>
+					<ObjectBelonging>Adopted</ObjectBelonging>
+					<Name>ДефектПричина</Name>
+					<Comment/>
+					<ExtendedConfigurationObject>3d24074b-2832-4fc2-85d4-0cf720cf8276</ExtendedConfigurationObject>
+					<Type>
+						<v8:Type>cfg:CatalogRef.торо_ПричиныДефектов</v8:Type>
+					</Type>
+				</Properties>
+			</Resource>
+			<Resource uuid="ed5c69f5-4cbe-48f2-b3df-4b6d57ef0318">
+				<InternalInfo/>
+				<Properties>
+					<ObjectBelonging>Adopted</ObjectBelonging>
+					<Name>ДефектОписание</Name>
+					<Comment/>
+					<ExtendedConfigurationObject>6346ccc7-c2c4-499c-b639-51be7ca639bb</ExtendedConfigurationObject>
+					<Type>
+						<v8:Type>xs:string</v8:Type>
+						<v8:StringQualifiers>
+							<v8:Length>400</v8:Length>
+							<v8:AllowedLength>Variable</v8:AllowedLength>
+						</v8:StringQualifiers>
+					</Type>
+				</Properties>
+			</Resource>
+			<Resource uuid="45eb6d1b-cb04-438a-82f4-141c7bdd3a65">
+				<InternalInfo/>
+				<Properties>
+					<ObjectBelonging>Adopted</ObjectBelonging>
+					<Name>ПоследствияДефекта</Name>
+					<Comment/>
+					<ExtendedConfigurationObject>e88f12ff-8654-4619-8435-979f977a1018</ExtendedConfigurationObject>
+					<Type>
+						<v8:Type>xs:string</v8:Type>
+						<v8:StringQualifiers>
+							<v8:Length>1000</v8:Length>
+							<v8:AllowedLength>Variable</v8:AllowedLength>
+						</v8:StringQualifiers>
+					</Type>
+				</Properties>
+			</Resource>
+			<Resource uuid="83b73e56-80b7-48a7-b0f0-f73455de6207">
+				<InternalInfo/>
+				<Properties>
+					<ObjectBelonging>Adopted</ObjectBelonging>
+					<Name>ДефектВыявленВПроцессе</Name>
+					<Comment/>
+					<ExtendedConfigurationObject>306db5a6-652d-4be8-b653-cdcc912ce1e5</ExtendedConfigurationObject>
+					<Type>
+						<v8:TypeSet>cfg:AnyIBRef</v8:TypeSet>
+					</Type>
+				</Properties>
+			</Resource>
+			<Resource uuid="1c184bd7-f237-41b2-892a-3934c5b6dff2">
+				<InternalInfo/>
+				<Properties>
+					<ObjectBelonging>Adopted</ObjectBelonging>
+					<Name>ВидДефекта</Name>
+					<Comment/>
+					<ExtendedConfigurationObject>56231a09-a94e-4193-b06e-e6661993013c</ExtendedConfigurationObject>
+					<Type>
+						<v8:Type>cfg:CatalogRef.торо_ВидыДефектов</v8:Type>
+					</Type>
+				</Properties>
+			</Resource>
+			<Resource uuid="a8fd07f3-7592-4d93-b545-7430aacffebe">
+				<InternalInfo/>
+				<Properties>
+					<ObjectBelonging>Adopted</ObjectBelonging>
+					<Name>КритичностьДефекта</Name>
+					<Comment/>
+					<ExtendedConfigurationObject>d2d2b22b-a966-467e-9ef6-58e7b9d13ac9</ExtendedConfigurationObject>
+					<Type>
+						<v8:Type>cfg:CatalogRef.торо_КритичностьДефекта</v8:Type>
+					</Type>
+				</Properties>
+			</Resource>
+			<Resource uuid="6724266e-b81e-4fde-8a6b-9dd0bc4b80df">
+				<InternalInfo/>
+				<Properties>
+					<ObjectBelonging>Adopted</ObjectBelonging>
+					<Name>НаправлениеНаУстранение</Name>
+					<Comment/>
+					<ExtendedConfigurationObject>d3134d25-d646-4442-84ee-03d47c7c8644</ExtendedConfigurationObject>
+					<Type>
+						<v8:Type>xs:string</v8:Type>
+						<v8:StringQualifiers>
+							<v8:Length>150</v8:Length>
+							<v8:AllowedLength>Variable</v8:AllowedLength>
+						</v8:StringQualifiers>
+					</Type>
+				</Properties>
+			</Resource>
+			<Resource uuid="553afbbd-a750-4621-a1f6-73a702c91b23">
+				<InternalInfo/>
+				<Properties>
+					<ObjectBelonging>Adopted</ObjectBelonging>
+					<Name>ТиповойДефект</Name>
+					<Comment/>
+					<ExtendedConfigurationObject>140ca837-0c53-4d55-80b9-76a3df539d82</ExtendedConfigurationObject>
+					<Type>
+						<v8:Type>cfg:CatalogRef.торо_ТиповыеДефектыОборудования</v8:Type>
+					</Type>
+				</Properties>
+			</Resource>
+			<Dimension uuid="674fe18e-ad2b-472a-992b-5dca8b9a7deb">
+				<InternalInfo/>
+				<Properties>
+					<ObjectBelonging>Adopted</ObjectBelonging>
+					<Name>ОтказавшийЭлемент</Name>
+					<Comment/>
+					<ExtendedConfigurationObject>6e31115a-7219-43ab-8c21-3aa1789d77b1</ExtendedConfigurationObject>
+					<Type>
+						<v8:Type>cfg:CatalogRef.торо_ОбъектыРемонта</v8:Type>
+					</Type>
+				</Properties>
+			</Dimension>
+			<Dimension uuid="ca383a41-0c82-4626-838a-3598aa82f025">
+				<InternalInfo/>
+				<Properties>
+					<ObjectBelonging>Adopted</ObjectBelonging>
+					<Name>ID</Name>
+					<Comment/>
+					<ExtendedConfigurationObject>894210ff-1c99-49c1-b1c8-d39976428ae2</ExtendedConfigurationObject>
+					<Type>
+						<v8:Type>xs:string</v8:Type>
+						<v8:StringQualifiers>
+							<v8:Length>36</v8:Length>
+							<v8:AllowedLength>Variable</v8:AllowedLength>
+						</v8:StringQualifiers>
+					</Type>
+				</Properties>
+			</Dimension>
+			<Dimension uuid="138d1ec4-eeff-41e5-b2d5-9ab7d33daf6f">
+				<InternalInfo/>
+				<Properties>
+					<ObjectBelonging>Adopted</ObjectBelonging>
+					<Name>ОбъектРемонта</Name>
+					<Comment/>
+					<ExtendedConfigurationObject>fdadcdac-c84a-4c5e-9f9d-425c9ce8d7b8</ExtendedConfigurationObject>
+					<Type>
+						<v8:Type>cfg:CatalogRef.торо_ОбъектыРемонта</v8:Type>
+					</Type>
+				</Properties>
+			</Dimension>
+		</ChildObjects>
+	</InformationRegister>
+</MetaDataObject>

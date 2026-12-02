@@ -1,0 +1,55 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<MetaDataObject xmlns="http://v8.1c.ru/8.3/MDClasses" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:cmi="http://v8.1c.ru/8.2/managed-application/cmi" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xen="http://v8.1c.ru/8.3/xcf/enums" xmlns:xpr="http://v8.1c.ru/8.3/xcf/predef" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.20">
+	<Catalog uuid="8fe9f482-479d-46b7-8e13-a5e1c34759ce">
+		<InternalInfo>
+			<xr:GeneratedType name="CatalogObject.торо_ИдентификаторыТехКарт" category="Object">
+				<xr:TypeId>f420fae4-8119-4c0d-bf4f-b5e0be1b9534</xr:TypeId>
+				<xr:ValueId>764ef301-d2ea-4f7e-82d7-9a918f94d3e5</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="CatalogRef.торо_ИдентификаторыТехКарт" category="Ref">
+				<xr:TypeId>56826e1f-f0ab-4181-b1d6-89c1c3c5db4d</xr:TypeId>
+				<xr:ValueId>da786ff6-5e93-4540-8bda-828241d385e6</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="CatalogSelection.торо_ИдентификаторыТехКарт" category="Selection">
+				<xr:TypeId>5ab3444e-4c57-4cdb-87d1-55c1a441ae21</xr:TypeId>
+				<xr:ValueId>911f220f-36ff-48b2-90cc-89614234ef2a</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="CatalogList.торо_ИдентификаторыТехКарт" category="List">
+				<xr:TypeId>dd718694-3e1a-42f7-8b37-88b64ae64864</xr:TypeId>
+				<xr:ValueId>cd8b612d-a551-4b5e-ae48-f9d2e96e8467</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="CatalogManager.торо_ИдентификаторыТехКарт" category="Manager">
+				<xr:TypeId>e00f880e-109a-4f44-adef-41ecd0fe2364</xr:TypeId>
+				<xr:ValueId>3eab6a37-7f75-498f-99d1-30c6cf83cc85</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:PropertyState>
+				<xr:Property>ObjectModule</xr:Property>
+				<xr:State>Extended</xr:State>
+			</xr:PropertyState>
+		</InternalInfo>
+		<Properties>
+			<ObjectBelonging>Adopted</ObjectBelonging>
+			<Name>торо_ИдентификаторыТехКарт</Name>
+			<Comment/>
+			<ExtendedConfigurationObject>1df37856-de88-48c8-9fc6-1f22658a1931</ExtendedConfigurationObject>
+		</Properties>
+		<ChildObjects>
+			<Attribute uuid="3bb8f009-f3de-40d7-aacd-6295f8834c10">
+				<InternalInfo/>
+				<Properties>
+					<ObjectBelonging>Adopted</ObjectBelonging>
+					<Name>дс_ГруппаТО</Name>
+					<Comment/>
+					<ExtendedConfigurationObject>b085b69d-09e3-413c-8fa7-1a41e25275c3</ExtendedConfigurationObject>
+					<Type>
+						<v8:Type>cfg:CatalogRef.торо_ТехнологическиеОперации</v8:Type>
+					</Type>
+				</Properties>
+			</Attribute>
+			<Form>ФормаЭлемента</Form>
+			<Form>ФормаГруппы</Form>
+			<Form>ФормаВыбора</Form>
+			<Form>ФормаСписка</Form>
+		</ChildObjects>
+	</Catalog>
+</MetaDataObject>

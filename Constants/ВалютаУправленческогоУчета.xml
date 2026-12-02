@@ -1,0 +1,28 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<MetaDataObject xmlns="http://v8.1c.ru/8.3/MDClasses" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:cmi="http://v8.1c.ru/8.2/managed-application/cmi" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xen="http://v8.1c.ru/8.3/xcf/enums" xmlns:xpr="http://v8.1c.ru/8.3/xcf/predef" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.20">
+	<Constant uuid="87bf909e-c6db-470b-84e4-47846cd8516e">
+		<InternalInfo>
+			<xr:GeneratedType name="ConstantManager.ВалютаУправленческогоУчета" category="Manager">
+				<xr:TypeId>bc08ebb0-24b2-484b-a573-b7798b19b98f</xr:TypeId>
+				<xr:ValueId>e80f7daa-6320-4c98-bde1-a8ab357267d0</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="ConstantValueManager.ВалютаУправленческогоУчета" category="ValueManager">
+				<xr:TypeId>09efbba4-33a7-437e-887b-85b82266c380</xr:TypeId>
+				<xr:ValueId>1f26d9a0-2707-439c-abe7-d3b44e6d7b9d</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="ConstantValueKey.ВалютаУправленческогоУчета" category="ValueKey">
+				<xr:TypeId>a6c43ec0-4aba-446d-8cd0-b778f8773cba</xr:TypeId>
+				<xr:ValueId>b15234d4-5e0f-4243-828e-1efe8707b10c</xr:ValueId>
+			</xr:GeneratedType>
+		</InternalInfo>
+		<Properties>
+			<ObjectBelonging>Adopted</ObjectBelonging>
+			<Name>ВалютаУправленческогоУчета</Name>
+			<Comment/>
+			<ExtendedConfigurationObject>b2bba763-1f64-45f8-861b-6cafc52bd19d</ExtendedConfigurationObject>
+			<Type>
+				<v8:Type>cfg:CatalogRef.Валюты</v8:Type>
+			</Type>
+		</Properties>
+	</Constant>
+</MetaDataObject>

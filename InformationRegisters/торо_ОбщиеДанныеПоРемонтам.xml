@@ -1,0 +1,61 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<MetaDataObject xmlns="http://v8.1c.ru/8.3/MDClasses" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:cmi="http://v8.1c.ru/8.2/managed-application/cmi" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xen="http://v8.1c.ru/8.3/xcf/enums" xmlns:xpr="http://v8.1c.ru/8.3/xcf/predef" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.20">
+	<InformationRegister uuid="ffa7caf9-1c28-4a87-8a22-9989456d3012">
+		<InternalInfo>
+			<xr:GeneratedType name="InformationRegisterRecord.торо_ОбщиеДанныеПоРемонтам" category="Record">
+				<xr:TypeId>01a8b3bf-b139-406f-8cf4-391adf335444</xr:TypeId>
+				<xr:ValueId>bbdb53cd-0aef-479e-8584-98d391013e26</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="InformationRegisterManager.торо_ОбщиеДанныеПоРемонтам" category="Manager">
+				<xr:TypeId>6331f837-6003-424a-9b10-6036e119c2a9</xr:TypeId>
+				<xr:ValueId>557da86d-eeca-4e44-ba7e-d66df8d01937</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="InformationRegisterSelection.торо_ОбщиеДанныеПоРемонтам" category="Selection">
+				<xr:TypeId>92405b6c-fb66-4466-a458-a1d0c0117e71</xr:TypeId>
+				<xr:ValueId>2fedd2d6-314c-40cf-80a8-48929986cd4a</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="InformationRegisterList.торо_ОбщиеДанныеПоРемонтам" category="List">
+				<xr:TypeId>62a07453-1e41-48bb-81f2-c85fcd20ddba</xr:TypeId>
+				<xr:ValueId>02f1bd9e-6b16-4393-9b76-d2d6a0ce5cef</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="InformationRegisterRecordSet.торо_ОбщиеДанныеПоРемонтам" category="RecordSet">
+				<xr:TypeId>826236c4-4aa3-4cc9-86c4-3f2106235002</xr:TypeId>
+				<xr:ValueId>fe422f87-2a3e-4caa-bd47-101a3141b69f</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="InformationRegisterRecordKey.торо_ОбщиеДанныеПоРемонтам" category="RecordKey">
+				<xr:TypeId>670c3b8c-638e-4760-a0ef-a065642ec3dc</xr:TypeId>
+				<xr:ValueId>06a8c10b-4feb-4ed5-91ec-04b56a667b0b</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="InformationRegisterRecordManager.торо_ОбщиеДанныеПоРемонтам" category="RecordManager">
+				<xr:TypeId>b8dbb556-d9f2-4bae-ab0b-a72c66b8cd9a</xr:TypeId>
+				<xr:ValueId>0517b3ba-b756-477d-99a5-f42149b6c862</xr:ValueId>
+			</xr:GeneratedType>
+		</InternalInfo>
+		<Properties>
+			<ObjectBelonging>Adopted</ObjectBelonging>
+			<Name>торо_ОбщиеДанныеПоРемонтам</Name>
+			<Comment/>
+			<ExtendedConfigurationObject>1b8fbeca-59ee-4207-b4da-c1fdb926cf07</ExtendedConfigurationObject>
+			<InformationRegisterPeriodicity>Nonperiodical</InformationRegisterPeriodicity>
+			<WriteMode>Independent</WriteMode>
+		</Properties>
+		<ChildObjects>
+			<Dimension uuid="bb318d1a-37ea-47d6-90c7-3048a8a534af">
+				<InternalInfo/>
+				<Properties>
+					<ObjectBelonging>Adopted</ObjectBelonging>
+					<Name>IDРемонта</Name>
+					<Comment/>
+					<ExtendedConfigurationObject>8d7e3dc7-96eb-4e67-9634-d1e75420b4bb</ExtendedConfigurationObject>
+					<Type>
+						<v8:Type>xs:string</v8:Type>
+						<v8:StringQualifiers>
+							<v8:Length>36</v8:Length>
+							<v8:AllowedLength>Variable</v8:AllowedLength>
+						</v8:StringQualifiers>
+					</Type>
+				</Properties>
+			</Dimension>
+		</ChildObjects>
+	</InformationRegister>
+</MetaDataObject>

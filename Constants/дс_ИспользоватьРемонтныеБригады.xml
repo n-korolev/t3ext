@@ -1,0 +1,28 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<MetaDataObject xmlns="http://v8.1c.ru/8.3/MDClasses" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:cmi="http://v8.1c.ru/8.2/managed-application/cmi" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xen="http://v8.1c.ru/8.3/xcf/enums" xmlns:xpr="http://v8.1c.ru/8.3/xcf/predef" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.20">
+	<Constant uuid="e40fab29-08a4-4330-9a3c-765db80b3b36">
+		<InternalInfo>
+			<xr:GeneratedType name="ConstantManager.дс_ИспользоватьРемонтныеБригады" category="Manager">
+				<xr:TypeId>7fdaad19-9a84-4dcf-94ac-baecb5008c25</xr:TypeId>
+				<xr:ValueId>2da1e0c8-e1f9-4a5c-920b-ec6050075fec</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="ConstantValueManager.дс_ИспользоватьРемонтныеБригады" category="ValueManager">
+				<xr:TypeId>517bfa0f-8b33-45a5-a47f-d0ee5093be06</xr:TypeId>
+				<xr:ValueId>2a9f6df3-a47a-4d55-a1d8-c5d303985702</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="ConstantValueKey.дс_ИспользоватьРемонтныеБригады" category="ValueKey">
+				<xr:TypeId>815a825f-6d94-4215-b815-3ad2b67fad49</xr:TypeId>
+				<xr:ValueId>cd314fcb-4e79-4ee1-b8d1-699cf3f52e12</xr:ValueId>
+			</xr:GeneratedType>
+		</InternalInfo>
+		<Properties>
+			<ObjectBelonging>Adopted</ObjectBelonging>
+			<Name>дс_ИспользоватьРемонтныеБригады</Name>
+			<Comment/>
+			<ExtendedConfigurationObject>a0ab22d8-2825-4cce-b4dd-0c35cd4ead4d</ExtendedConfigurationObject>
+			<Type>
+				<v8:Type>xs:boolean</v8:Type>
+			</Type>
+		</Properties>
+	</Constant>
+</MetaDataObject>

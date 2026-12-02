@@ -1,0 +1,60 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<MetaDataObject xmlns="http://v8.1c.ru/8.3/MDClasses" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:cmi="http://v8.1c.ru/8.2/managed-application/cmi" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xen="http://v8.1c.ru/8.3/xcf/enums" xmlns:xpr="http://v8.1c.ru/8.3/xcf/predef" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.20">
+	<Document uuid="25328362-962d-4c0c-9312-6b6e2393c26a">
+		<InternalInfo>
+			<xr:GeneratedType name="DocumentObject.дс_Отказ" category="Object">
+				<xr:TypeId>e6773610-59bb-48d7-8d49-b746c3d0fa7a</xr:TypeId>
+				<xr:ValueId>e7b69b84-fbcb-4e6f-b8ca-86cd2176daab</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="DocumentRef.дс_Отказ" category="Ref">
+				<xr:TypeId>55b17b70-f572-42ae-944f-b4d7e158bd39</xr:TypeId>
+				<xr:ValueId>f8984e2e-7a0c-4802-b4f3-25dc0d78a8f5</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="DocumentSelection.дс_Отказ" category="Selection">
+				<xr:TypeId>f37d8b2e-f7c9-40cb-aaef-08eb1f755693</xr:TypeId>
+				<xr:ValueId>29c9cba4-fa0b-4b29-93f6-2fe566959564</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="DocumentList.дс_Отказ" category="List">
+				<xr:TypeId>75fb9032-690b-498a-bcab-110b09705a0d</xr:TypeId>
+				<xr:ValueId>6fa79e5b-69fd-4067-aa8c-97d275070913</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="DocumentManager.дс_Отказ" category="Manager">
+				<xr:TypeId>9714d40f-2014-427c-89a1-d29e7ac69114</xr:TypeId>
+				<xr:ValueId>bccbde92-dec7-4a00-b598-865a8dd8f299</xr:ValueId>
+			</xr:GeneratedType>
+		</InternalInfo>
+		<Properties>
+			<ObjectBelonging>Adopted</ObjectBelonging>
+			<Name>дс_Отказ</Name>
+			<Comment/>
+			<ExtendedConfigurationObject>851fc4ce-b1d4-47e4-b2a3-4b522130736c</ExtendedConfigurationObject>
+			<RegisterRecords/>
+		</Properties>
+		<ChildObjects>
+			<Attribute uuid="67b7aafd-db25-409b-b653-cb8a659f3c00">
+				<InternalInfo/>
+				<Properties>
+					<ObjectBelonging>Adopted</ObjectBelonging>
+					<Name>ОбъектРемонта</Name>
+					<Comment/>
+					<ExtendedConfigurationObject>65e160d1-8e7b-46d8-9fd0-96f046085cb8</ExtendedConfigurationObject>
+					<Type>
+						<v8:Type>cfg:CatalogRef.торо_ОбъектыРемонта</v8:Type>
+					</Type>
+				</Properties>
+			</Attribute>
+			<Attribute uuid="4fa6ded9-c135-4a5d-abbe-81ed49b95ea3">
+				<InternalInfo/>
+				<Properties>
+					<ObjectBelonging>Adopted</ObjectBelonging>
+					<Name>ДокументОснование</Name>
+					<Comment/>
+					<ExtendedConfigurationObject>f497299e-bb5a-4dfc-b4a8-527dc765e406</ExtendedConfigurationObject>
+					<Type>
+						<v8:Type>cfg:DocumentRef.торо_СостоянияОбъектовРемонта</v8:Type>
+					</Type>
+				</Properties>
+			</Attribute>
+		</ChildObjects>
+	</Document>
+</MetaDataObject>

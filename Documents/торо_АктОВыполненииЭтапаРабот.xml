@@ -1,0 +1,93 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<MetaDataObject xmlns="http://v8.1c.ru/8.3/MDClasses" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:cmi="http://v8.1c.ru/8.2/managed-application/cmi" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xen="http://v8.1c.ru/8.3/xcf/enums" xmlns:xpr="http://v8.1c.ru/8.3/xcf/predef" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.20">
+	<Document uuid="3e2f1cb7-dbc2-4fd1-849b-fd3d9c23581d">
+		<InternalInfo>
+			<xr:GeneratedType name="DocumentObject.торо_АктОВыполненииЭтапаРабот" category="Object">
+				<xr:TypeId>3f21b212-8748-4e9f-98f7-de351ead05df</xr:TypeId>
+				<xr:ValueId>c4daff8a-55d5-464d-b6c7-729d207d91d4</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="DocumentRef.торо_АктОВыполненииЭтапаРабот" category="Ref">
+				<xr:TypeId>83ae4869-713e-4972-afa6-9f46b78f5217</xr:TypeId>
+				<xr:ValueId>ccbde672-d9da-4a59-879d-4f82f76f6671</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="DocumentSelection.торо_АктОВыполненииЭтапаРабот" category="Selection">
+				<xr:TypeId>00c590e2-ef8d-467e-8302-886339acad57</xr:TypeId>
+				<xr:ValueId>b4de84f4-fb8c-4791-b4c7-29bc2f5f9a77</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="DocumentList.торо_АктОВыполненииЭтапаРабот" category="List">
+				<xr:TypeId>a46e7964-af8d-4f55-9d18-12dc2c3eaad7</xr:TypeId>
+				<xr:ValueId>d7e24e6a-9bda-4364-b58e-94edb27463e8</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="DocumentManager.торо_АктОВыполненииЭтапаРабот" category="Manager">
+				<xr:TypeId>891cdddd-7c9e-4d89-a5e0-d3bc178361e1</xr:TypeId>
+				<xr:ValueId>900b4a39-803f-469c-93a4-121f8e1efac2</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:PropertyState>
+				<xr:Property>ObjectModule</xr:Property>
+				<xr:State>Extended</xr:State>
+			</xr:PropertyState>
+			<xr:PropertyState>
+				<xr:Property>ManagerModule</xr:Property>
+				<xr:State>Extended</xr:State>
+			</xr:PropertyState>
+		</InternalInfo>
+		<Properties>
+			<ObjectBelonging>Adopted</ObjectBelonging>
+			<Name>торо_АктОВыполненииЭтапаРабот</Name>
+			<Comment/>
+			<ExtendedConfigurationObject>b863b14e-c352-4234-8c63-d86d97f12044</ExtendedConfigurationObject>
+			<RegisterRecords/>
+		</Properties>
+		<ChildObjects>
+			<Form>ФормаДокумента</Form>
+			<TabularSection uuid="c5e25b35-c209-4413-b4bb-b49bb533a833">
+				<InternalInfo>
+					<xr:GeneratedType name="DocumentTabularSection.торо_АктОВыполненииЭтапаРабот.МатериальныеЗатраты" category="TabularSection">
+						<xr:TypeId>331baab7-7fe5-4f6d-80f1-65629ac01b9c</xr:TypeId>
+						<xr:ValueId>11d4def4-5e1b-40ac-95f6-49ce3e2f6eac</xr:ValueId>
+					</xr:GeneratedType>
+					<xr:GeneratedType name="DocumentTabularSectionRow.торо_АктОВыполненииЭтапаРабот.МатериальныеЗатраты" category="TabularSectionRow">
+						<xr:TypeId>c248a697-ad69-4078-833f-b11f9203cea7</xr:TypeId>
+						<xr:ValueId>efacb349-1d95-497f-a9e8-0f56bdd5a5d9</xr:ValueId>
+					</xr:GeneratedType>
+				</InternalInfo>
+				<Properties>
+					<ObjectBelonging>Adopted</ObjectBelonging>
+					<Name>МатериальныеЗатраты</Name>
+					<Comment/>
+					<ExtendedConfigurationObject>6e222db4-48e2-41e6-b0db-be541d07402b</ExtendedConfigurationObject>
+				</Properties>
+				<ChildObjects>
+					<Attribute uuid="5a4b69c6-b6f0-45dc-a558-3171d2799844">
+						<InternalInfo/>
+						<Properties>
+							<ObjectBelonging>Adopted</ObjectBelonging>
+							<Name>РемонтыОборудования_ID</Name>
+							<Comment/>
+							<ExtendedConfigurationObject>7b530168-a607-4033-a15c-a39a89b2686e</ExtendedConfigurationObject>
+						</Properties>
+					</Attribute>
+				</ChildObjects>
+			</TabularSection>
+			<TabularSection uuid="2324ddf8-c90a-44f4-bd2a-a57e14bc882e">
+				<InternalInfo>
+					<xr:GeneratedType name="DocumentTabularSection.торо_АктОВыполненииЭтапаРабот.ИсполнителиПоРемонтам" category="TabularSection">
+						<xr:TypeId>33428f1b-c752-4600-b85c-e23d63aef62b</xr:TypeId>
+						<xr:ValueId>44a3b7f2-1c34-4e63-a78e-5c98a7466c1d</xr:ValueId>
+					</xr:GeneratedType>
+					<xr:GeneratedType name="DocumentTabularSectionRow.торо_АктОВыполненииЭтапаРабот.ИсполнителиПоРемонтам" category="TabularSectionRow">
+						<xr:TypeId>4dfb60d2-167c-41e3-8242-b7fcd8942bd3</xr:TypeId>
+						<xr:ValueId>c7f526a9-fcb5-40ca-8504-c9ee0aed36dc</xr:ValueId>
+					</xr:GeneratedType>
+				</InternalInfo>
+				<Properties>
+					<ObjectBelonging>Adopted</ObjectBelonging>
+					<Name>ИсполнителиПоРемонтам</Name>
+					<Comment/>
+					<ExtendedConfigurationObject>305c47b2-824e-4796-a135-d4962b2f23d3</ExtendedConfigurationObject>
+				</Properties>
+				<ChildObjects/>
+			</TabularSection>
+		</ChildObjects>
+	</Document>
+</MetaDataObject>

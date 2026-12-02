@@ -1,0 +1,84 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<MetaDataObject xmlns="http://v8.1c.ru/8.3/MDClasses" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:cmi="http://v8.1c.ru/8.2/managed-application/cmi" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xen="http://v8.1c.ru/8.3/xcf/enums" xmlns:xpr="http://v8.1c.ru/8.3/xcf/predef" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.20">
+	<InformationRegister uuid="a808e031-0226-4541-b660-05c560fb58b8">
+		<InternalInfo>
+			<xr:GeneratedType name="InformationRegisterRecord.ДанныеПроизводственногоКалендаря" category="Record">
+				<xr:TypeId>e2d7500d-3341-4483-bcbf-0592e9242b76</xr:TypeId>
+				<xr:ValueId>ed644a8c-b780-4fc6-8e7c-36ba8cea0c4e</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="InformationRegisterManager.ДанныеПроизводственногоКалендаря" category="Manager">
+				<xr:TypeId>35b7640b-447b-403e-859c-4a4475e7bc4a</xr:TypeId>
+				<xr:ValueId>e25aaf23-2d5d-40d9-98c5-a79da3032399</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="InformationRegisterSelection.ДанныеПроизводственногоКалендаря" category="Selection">
+				<xr:TypeId>cfa8e50a-a1e3-48a0-bd01-b90112605daf</xr:TypeId>
+				<xr:ValueId>b2d6c80b-e585-4780-80d5-a045d065db46</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="InformationRegisterList.ДанныеПроизводственногоКалендаря" category="List">
+				<xr:TypeId>01f127fa-2bd7-4c3a-a42b-fc8622cc147f</xr:TypeId>
+				<xr:ValueId>f0cbbb7e-2d39-4360-82cf-7ac821c452c8</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="InformationRegisterRecordSet.ДанныеПроизводственногоКалендаря" category="RecordSet">
+				<xr:TypeId>83b6d68e-e7f8-408b-b840-ea2cc5038834</xr:TypeId>
+				<xr:ValueId>db40aed6-180c-4c25-8087-468fff4b8c3a</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="InformationRegisterRecordKey.ДанныеПроизводственногоКалендаря" category="RecordKey">
+				<xr:TypeId>03b11cbe-c02b-4d13-a93c-08abd639fb02</xr:TypeId>
+				<xr:ValueId>114ffbf0-e6a6-47d9-a76e-de188b004459</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="InformationRegisterRecordManager.ДанныеПроизводственногоКалендаря" category="RecordManager">
+				<xr:TypeId>669d67a0-125b-4392-b84c-b1e7ea09e7b5</xr:TypeId>
+				<xr:ValueId>fd56e48f-8517-4896-9653-45e304fe3cfb</xr:ValueId>
+			</xr:GeneratedType>
+		</InternalInfo>
+		<Properties>
+			<ObjectBelonging>Adopted</ObjectBelonging>
+			<Name>ДанныеПроизводственногоКалендаря</Name>
+			<Comment/>
+			<ExtendedConfigurationObject>4a69a70d-1b4c-4999-a3dd-ae1deb331fea</ExtendedConfigurationObject>
+			<InformationRegisterPeriodicity>Nonperiodical</InformationRegisterPeriodicity>
+			<WriteMode>Independent</WriteMode>
+		</Properties>
+		<ChildObjects>
+			<Resource uuid="47056ed4-6971-41ff-8916-0f48878b6c9d">
+				<InternalInfo/>
+				<Properties>
+					<ObjectBelonging>Adopted</ObjectBelonging>
+					<Name>ВидДня</Name>
+					<Comment/>
+					<ExtendedConfigurationObject>3a36e0f5-a645-47f1-99ae-5b0493d604ad</ExtendedConfigurationObject>
+					<Type>
+						<v8:Type>cfg:EnumRef.ВидыДнейПроизводственногоКалендаря</v8:Type>
+					</Type>
+				</Properties>
+			</Resource>
+			<Dimension uuid="6432a431-9837-4f6e-a170-dc75133c89e9">
+				<InternalInfo/>
+				<Properties>
+					<ObjectBelonging>Adopted</ObjectBelonging>
+					<Name>Дата</Name>
+					<Comment/>
+					<ExtendedConfigurationObject>563c0f5c-e0b4-4229-a3f6-183091060aa4</ExtendedConfigurationObject>
+					<Type>
+						<v8:Type>xs:dateTime</v8:Type>
+						<v8:DateQualifiers>
+							<v8:DateFractions>Date</v8:DateFractions>
+						</v8:DateQualifiers>
+					</Type>
+				</Properties>
+			</Dimension>
+			<Dimension uuid="6b07899a-9635-406c-ae9f-515a8f807c9e">
+				<InternalInfo/>
+				<Properties>
+					<ObjectBelonging>Adopted</ObjectBelonging>
+					<Name>ПроизводственныйКалендарь</Name>
+					<Comment/>
+					<ExtendedConfigurationObject>ca7d4086-de35-40fd-af65-73369d452135</ExtendedConfigurationObject>
+					<Type>
+						<v8:Type>cfg:CatalogRef.ПроизводственныеКалендари</v8:Type>
+					</Type>
+				</Properties>
+			</Dimension>
+		</ChildObjects>
+	</InformationRegister>
+</MetaDataObject>

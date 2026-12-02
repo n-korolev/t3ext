@@ -1,0 +1,37 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<MetaDataObject xmlns="http://v8.1c.ru/8.3/MDClasses" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:cmi="http://v8.1c.ru/8.2/managed-application/cmi" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xen="http://v8.1c.ru/8.3/xcf/enums" xmlns:xpr="http://v8.1c.ru/8.3/xcf/predef" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.20">
+	<Catalog uuid="3798b345-6173-44ab-bdd2-47e7d2c54d28">
+		<InternalInfo>
+			<xr:GeneratedType name="CatalogObject.торо_КатегорииРиска" category="Object">
+				<xr:TypeId>f7e0e4f7-fc20-46f7-b6d4-5478f03eda7b</xr:TypeId>
+				<xr:ValueId>66e65374-40e6-4b07-83f0-532f9efdb3bf</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="CatalogRef.торо_КатегорииРиска" category="Ref">
+				<xr:TypeId>229bf4f4-6a9c-4f7d-b0e8-ab531490ee45</xr:TypeId>
+				<xr:ValueId>cc180a3c-ce1f-4970-8a99-baf1f9c10fa9</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="CatalogSelection.торо_КатегорииРиска" category="Selection">
+				<xr:TypeId>3f3c5734-9e81-42dd-9cea-62cba458a260</xr:TypeId>
+				<xr:ValueId>0dc41eb0-b23a-49a8-927c-cbc2a37a2737</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="CatalogList.торо_КатегорииРиска" category="List">
+				<xr:TypeId>bd8a8bac-d723-46aa-b1c8-fb22775f98b7</xr:TypeId>
+				<xr:ValueId>3a6d8d5d-edcd-42ba-bf89-b193bb699f7c</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="CatalogManager.торо_КатегорииРиска" category="Manager">
+				<xr:TypeId>6c05680c-ea15-4fc6-80ba-7c935110c19e</xr:TypeId>
+				<xr:ValueId>ddb6fda3-e612-4dff-a1a4-da29cc593cb5</xr:ValueId>
+			</xr:GeneratedType>
+		</InternalInfo>
+		<Properties>
+			<ObjectBelonging>Adopted</ObjectBelonging>
+			<Name>торо_КатегорииРиска</Name>
+			<Comment/>
+			<ExtendedConfigurationObject>c9a6d446-4047-4290-90dd-95e317f09831</ExtendedConfigurationObject>
+		</Properties>
+		<ChildObjects>
+			<Form>ФормаЭлемента</Form>
+			<Form>ФормаСписка</Form>
+		</ChildObjects>
+	</Catalog>
+</MetaDataObject>

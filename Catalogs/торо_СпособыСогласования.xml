@@ -1,0 +1,36 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<MetaDataObject xmlns="http://v8.1c.ru/8.3/MDClasses" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:cmi="http://v8.1c.ru/8.2/managed-application/cmi" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xen="http://v8.1c.ru/8.3/xcf/enums" xmlns:xpr="http://v8.1c.ru/8.3/xcf/predef" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.20">
+	<Catalog uuid="513d6c56-0ba6-4c94-95b8-88509f8763ff">
+		<InternalInfo>
+			<xr:GeneratedType name="CatalogObject.торо_СпособыСогласования" category="Object">
+				<xr:TypeId>e736d2e7-760b-40b7-a0a1-e3cfbac2a664</xr:TypeId>
+				<xr:ValueId>ee41f142-95ee-4d87-816f-5db69b746b24</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="CatalogRef.торо_СпособыСогласования" category="Ref">
+				<xr:TypeId>9f25f19c-24f5-48de-af6a-8b6ab47b7fe0</xr:TypeId>
+				<xr:ValueId>341f35a7-0547-492c-8cf9-8c3375e50eb4</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="CatalogSelection.торо_СпособыСогласования" category="Selection">
+				<xr:TypeId>159ee2c8-9569-40ce-bcd2-5d64d051d746</xr:TypeId>
+				<xr:ValueId>ab258114-4bb6-4dbd-83ef-ef3e64336446</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="CatalogList.торо_СпособыСогласования" category="List">
+				<xr:TypeId>0f461cea-d060-4d38-8126-167d583c6455</xr:TypeId>
+				<xr:ValueId>7bab516f-87ed-44ba-a879-a7f7650bfb83</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="CatalogManager.торо_СпособыСогласования" category="Manager">
+				<xr:TypeId>d733e535-e0e4-4759-b9d7-bb1814f54698</xr:TypeId>
+				<xr:ValueId>a8744c2e-2816-459e-95c6-4474ea1a5f1c</xr:ValueId>
+			</xr:GeneratedType>
+		</InternalInfo>
+		<Properties>
+			<ObjectBelonging>Adopted</ObjectBelonging>
+			<Name>торо_СпособыСогласования</Name>
+			<Comment/>
+			<ExtendedConfigurationObject>930266b4-96f6-41ca-9a0d-cf60f1dc4703</ExtendedConfigurationObject>
+		</Properties>
+		<ChildObjects>
+			<Form>ФормаЭлемента</Form>
+		</ChildObjects>
+	</Catalog>
+</MetaDataObject>

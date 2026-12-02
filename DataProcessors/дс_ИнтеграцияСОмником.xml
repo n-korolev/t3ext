@@ -1,0 +1,22 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<MetaDataObject xmlns="http://v8.1c.ru/8.3/MDClasses" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:cmi="http://v8.1c.ru/8.2/managed-application/cmi" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xen="http://v8.1c.ru/8.3/xcf/enums" xmlns:xpr="http://v8.1c.ru/8.3/xcf/predef" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.20">
+	<DataProcessor uuid="13cb3f63-ede0-431a-9794-86b21dc6b398">
+		<InternalInfo>
+			<xr:GeneratedType name="DataProcessorObject.дс_ИнтеграцияСОмником" category="Object">
+				<xr:TypeId>4109e9dc-ade3-44c8-acee-197905e0dfa9</xr:TypeId>
+				<xr:ValueId>ec44643c-78df-41ab-97cf-dcc00808ec1d</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="DataProcessorManager.дс_ИнтеграцияСОмником" category="Manager">
+				<xr:TypeId>f8993c92-fcc3-4924-a7f3-829eae47cb53</xr:TypeId>
+				<xr:ValueId>2d27fcb3-cb48-4697-9cf0-114634c50a1b</xr:ValueId>
+			</xr:GeneratedType>
+		</InternalInfo>
+		<Properties>
+			<ObjectBelonging>Adopted</ObjectBelonging>
+			<Name>дс_ИнтеграцияСОмником</Name>
+			<Comment/>
+			<ExtendedConfigurationObject>a3df8fa4-5446-4994-a329-97c04e2fbfbc</ExtendedConfigurationObject>
+		</Properties>
+		<ChildObjects/>
+	</DataProcessor>
+</MetaDataObject>

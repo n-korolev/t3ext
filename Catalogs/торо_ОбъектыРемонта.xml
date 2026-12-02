@@ -1,0 +1,43 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<MetaDataObject xmlns="http://v8.1c.ru/8.3/MDClasses" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:cmi="http://v8.1c.ru/8.2/managed-application/cmi" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xen="http://v8.1c.ru/8.3/xcf/enums" xmlns:xpr="http://v8.1c.ru/8.3/xcf/predef" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.20">
+	<Catalog uuid="89a1c6af-459a-47e2-9cd8-e5d772061077">
+		<InternalInfo>
+			<xr:GeneratedType name="CatalogObject.торо_ОбъектыРемонта" category="Object">
+				<xr:TypeId>6e7acef4-ce12-412a-965c-86f32cce3a4f</xr:TypeId>
+				<xr:ValueId>b4956642-e5cf-4160-89bd-7fb80362a154</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="CatalogRef.торо_ОбъектыРемонта" category="Ref">
+				<xr:TypeId>c207c8e3-c888-4875-854d-3073cb76d344</xr:TypeId>
+				<xr:ValueId>57b34108-693b-43c8-9815-ad8f2edbe844</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="CatalogSelection.торо_ОбъектыРемонта" category="Selection">
+				<xr:TypeId>5e53d434-8cf9-42cc-b7cb-3a7d34588cec</xr:TypeId>
+				<xr:ValueId>5c85c6b3-69bf-47b4-b8ee-e4d3a24f2ff7</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="CatalogList.торо_ОбъектыРемонта" category="List">
+				<xr:TypeId>d6bfa4f1-76aa-4722-bd18-562ad7621940</xr:TypeId>
+				<xr:ValueId>bba66b37-5947-4361-9e68-0050b49f1740</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="CatalogManager.торо_ОбъектыРемонта" category="Manager">
+				<xr:TypeId>c6e48714-a3c5-4ab6-b86c-b61db5a18583</xr:TypeId>
+				<xr:ValueId>5a61b8d0-1a18-4288-bd40-32c66d24ec84</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:PropertyState>
+				<xr:Property>ObjectModule</xr:Property>
+				<xr:State>Extended</xr:State>
+			</xr:PropertyState>
+		</InternalInfo>
+		<Properties>
+			<ObjectBelonging>Adopted</ObjectBelonging>
+			<Name>торо_ОбъектыРемонта</Name>
+			<Comment/>
+			<ExtendedConfigurationObject>bc7402bd-d283-40c7-9b61-dde80fafb3d8</ExtendedConfigurationObject>
+		</Properties>
+		<ChildObjects>
+			<Form>ФормаЭлемента</Form>
+			<Form>ФормаВыбора</Form>
+			<Form>ФормаГруппы</Form>
+			<Form>ФормаСписка</Form>
+		</ChildObjects>
+	</Catalog>
+</MetaDataObject>

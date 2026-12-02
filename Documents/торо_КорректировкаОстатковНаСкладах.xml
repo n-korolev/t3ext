@@ -1,0 +1,41 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<MetaDataObject xmlns="http://v8.1c.ru/8.3/MDClasses" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:cmi="http://v8.1c.ru/8.2/managed-application/cmi" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xen="http://v8.1c.ru/8.3/xcf/enums" xmlns:xpr="http://v8.1c.ru/8.3/xcf/predef" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.20">
+	<Document uuid="5f482d48-68c5-4289-bdd2-b4d4d51a1d6a">
+		<InternalInfo>
+			<xr:GeneratedType name="DocumentObject.торо_КорректировкаОстатковНаСкладах" category="Object">
+				<xr:TypeId>63534cc4-5371-46dd-a90c-124c4e1e24bd</xr:TypeId>
+				<xr:ValueId>d5e2a963-c3ed-43b9-88fa-12a18a7c74a4</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="DocumentRef.торо_КорректировкаОстатковНаСкладах" category="Ref">
+				<xr:TypeId>ed73b851-45b9-49b4-b6f9-d6f5a0fa7d63</xr:TypeId>
+				<xr:ValueId>aa8b76c2-9093-48b8-a72c-9b854c8f5d09</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="DocumentSelection.торо_КорректировкаОстатковНаСкладах" category="Selection">
+				<xr:TypeId>fa821b2d-77f4-44d9-8a08-156dfca0da8a</xr:TypeId>
+				<xr:ValueId>7e12bfb8-2535-49f4-87da-0e9d06dcab5f</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="DocumentList.торо_КорректировкаОстатковНаСкладах" category="List">
+				<xr:TypeId>8807468a-aa11-4cf0-86f1-4f6cf4b65cbe</xr:TypeId>
+				<xr:ValueId>b86ad9c9-319c-4f7a-a95c-83b013b6f3fb</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="DocumentManager.торо_КорректировкаОстатковНаСкладах" category="Manager">
+				<xr:TypeId>51205d7f-ef3b-46e9-b6fe-692f3cd33828</xr:TypeId>
+				<xr:ValueId>eb45ae79-0797-46d1-a643-7f02650956c6</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:PropertyState>
+				<xr:Property>ObjectModule</xr:Property>
+				<xr:State>Extended</xr:State>
+			</xr:PropertyState>
+		</InternalInfo>
+		<Properties>
+			<ObjectBelonging>Adopted</ObjectBelonging>
+			<Name>торо_КорректировкаОстатковНаСкладах</Name>
+			<Comment/>
+			<ExtendedConfigurationObject>b7f6afca-f72d-4f17-af59-d6ff5a73d4b3</ExtendedConfigurationObject>
+			<RegisterRecords/>
+		</Properties>
+		<ChildObjects>
+			<Form>ФормаДокумента</Form>
+		</ChildObjects>
+	</Document>
+</MetaDataObject>

@@ -1,0 +1,36 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<MetaDataObject xmlns="http://v8.1c.ru/8.3/MDClasses" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:cmi="http://v8.1c.ru/8.2/managed-application/cmi" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xen="http://v8.1c.ru/8.3/xcf/enums" xmlns:xpr="http://v8.1c.ru/8.3/xcf/predef" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.20">
+	<Enum uuid="b3b7ed8f-afe2-4d78-bd34-069b023d413f">
+		<InternalInfo>
+			<xr:GeneratedType name="EnumRef.торо_СтатусыСпособовСогласования" category="Ref">
+				<xr:TypeId>72e5b50e-94ef-4f8c-a9bb-28bf1c4ce486</xr:TypeId>
+				<xr:ValueId>dd62fbd4-b050-40b0-bad7-5e2890e2bdf5</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="EnumManager.торо_СтатусыСпособовСогласования" category="Manager">
+				<xr:TypeId>7658a7d4-cc6a-45a9-b92f-a81029fac7c3</xr:TypeId>
+				<xr:ValueId>e02ca09e-1123-4bd2-9926-3a5f103f02fd</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="EnumList.торо_СтатусыСпособовСогласования" category="List">
+				<xr:TypeId>b3198559-2028-4408-be86-9f6a2e5bb790</xr:TypeId>
+				<xr:ValueId>1062c7c9-34d9-4a1d-a554-5787791e14b3</xr:ValueId>
+			</xr:GeneratedType>
+		</InternalInfo>
+		<Properties>
+			<ObjectBelonging>Adopted</ObjectBelonging>
+			<Name>торо_СтатусыСпособовСогласования</Name>
+			<Comment/>
+			<ExtendedConfigurationObject>ccb2f248-4ee8-4ec1-9cb0-7bd5dfa780cc</ExtendedConfigurationObject>
+		</Properties>
+		<ChildObjects>
+			<EnumValue uuid="02eaaa17-20ba-4949-8bb2-0d082cfc97f7">
+				<InternalInfo/>
+				<Properties>
+					<ObjectBelonging>Adopted</ObjectBelonging>
+					<Name>Действует</Name>
+					<Comment/>
+					<ExtendedConfigurationObject>e14c639f-0c5a-4fdb-b48a-49dc221ea6ec</ExtendedConfigurationObject>
+				</Properties>
+			</EnumValue>
+		</ChildObjects>
+	</Enum>
+</MetaDataObject>

@@ -1,0 +1,44 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<MetaDataObject xmlns="http://v8.1c.ru/8.3/MDClasses" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:cmi="http://v8.1c.ru/8.2/managed-application/cmi" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xen="http://v8.1c.ru/8.3/xcf/enums" xmlns:xpr="http://v8.1c.ru/8.3/xcf/predef" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.20">
+	<InformationRegister uuid="ac9abe58-2322-40e9-bea3-63e634d3bcb5">
+		<InternalInfo>
+			<xr:GeneratedType name="InformationRegisterRecord.дс_ИсключаемаяНоменклатура" category="Record">
+				<xr:TypeId>37f765e2-be91-466c-9010-3e16e29239fc</xr:TypeId>
+				<xr:ValueId>64796499-6f5a-474e-ae28-c3fe5d27ee72</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="InformationRegisterManager.дс_ИсключаемаяНоменклатура" category="Manager">
+				<xr:TypeId>cc3083a0-4585-47cd-a1a3-af1467ea30aa</xr:TypeId>
+				<xr:ValueId>1b4aad78-b8a7-4412-ae0d-026b81003ffd</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="InformationRegisterSelection.дс_ИсключаемаяНоменклатура" category="Selection">
+				<xr:TypeId>952156a6-d3a7-4d1b-beac-37559de04212</xr:TypeId>
+				<xr:ValueId>d76850c1-6717-48f4-bfce-56abe510baf0</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="InformationRegisterList.дс_ИсключаемаяНоменклатура" category="List">
+				<xr:TypeId>ca0b2e50-adda-437f-9097-7fff9a6a230b</xr:TypeId>
+				<xr:ValueId>2bba2fcd-4111-4b37-9dc2-7467ec85d736</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="InformationRegisterRecordSet.дс_ИсключаемаяНоменклатура" category="RecordSet">
+				<xr:TypeId>89e32c3f-fdd6-4041-98d4-7eae66d4ef74</xr:TypeId>
+				<xr:ValueId>9a201cd6-b156-4001-9bf4-04a4e6fa53ab</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="InformationRegisterRecordKey.дс_ИсключаемаяНоменклатура" category="RecordKey">
+				<xr:TypeId>2504f78f-f5b7-4003-8f8d-73ee604d408f</xr:TypeId>
+				<xr:ValueId>8a3525e2-e375-40f1-9751-e7e42216e67c</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="InformationRegisterRecordManager.дс_ИсключаемаяНоменклатура" category="RecordManager">
+				<xr:TypeId>a1274323-0c32-4672-8852-852a8d99dce4</xr:TypeId>
+				<xr:ValueId>d709cc6c-9243-4cdd-b196-536dfdb5d4ae</xr:ValueId>
+			</xr:GeneratedType>
+		</InternalInfo>
+		<Properties>
+			<ObjectBelonging>Adopted</ObjectBelonging>
+			<Name>дс_ИсключаемаяНоменклатура</Name>
+			<Comment/>
+			<ExtendedConfigurationObject>c252bb54-6665-4425-aa7d-0126b272d4db</ExtendedConfigurationObject>
+			<InformationRegisterPeriodicity>Nonperiodical</InformationRegisterPeriodicity>
+			<WriteMode>Independent</WriteMode>
+		</Properties>
+		<ChildObjects/>
+	</InformationRegister>
+</MetaDataObject>

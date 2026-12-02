@@ -1,0 +1,49 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<MetaDataObject xmlns="http://v8.1c.ru/8.3/MDClasses" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:cmi="http://v8.1c.ru/8.2/managed-application/cmi" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xen="http://v8.1c.ru/8.3/xcf/enums" xmlns:xpr="http://v8.1c.ru/8.3/xcf/predef" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.20">
+	<Catalog uuid="50d8919d-8a49-402d-9fc3-c32442918965">
+		<InternalInfo>
+			<xr:GeneratedType name="CatalogObject.торо_ПричиныДефектов" category="Object">
+				<xr:TypeId>e6da5b63-df36-4378-adec-6bccf7eee2cc</xr:TypeId>
+				<xr:ValueId>5bc2c1be-699e-417f-a5c5-9598d6aee518</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="CatalogRef.торо_ПричиныДефектов" category="Ref">
+				<xr:TypeId>cd0c2533-8a26-4505-b967-be933aae3568</xr:TypeId>
+				<xr:ValueId>c0077bd5-e3df-4647-b6a1-0c0206ccb4b9</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="CatalogSelection.торо_ПричиныДефектов" category="Selection">
+				<xr:TypeId>e36b0c21-a7fd-4a72-9234-8c12fc35c576</xr:TypeId>
+				<xr:ValueId>8c308b7d-0420-4da4-8c65-77d43eb55134</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="CatalogList.торо_ПричиныДефектов" category="List">
+				<xr:TypeId>2d41fb0b-e8f8-4728-86b7-caa01f0d32ef</xr:TypeId>
+				<xr:ValueId>b981b413-a67b-4251-b9cc-6cb5afcfba2c</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="CatalogManager.торо_ПричиныДефектов" category="Manager">
+				<xr:TypeId>90fd55fc-650d-431e-a6f3-a42532234b94</xr:TypeId>
+				<xr:ValueId>b9a62c34-e59d-4d5d-a994-9fcec11a28ff</xr:ValueId>
+			</xr:GeneratedType>
+		</InternalInfo>
+		<Properties>
+			<ObjectBelonging>Adopted</ObjectBelonging>
+			<Name>торо_ПричиныДефектов</Name>
+			<Comment/>
+			<ExtendedConfigurationObject>fd9c4e62-e18f-4c76-a86a-70e459fe0fde</ExtendedConfigurationObject>
+		</Properties>
+		<ChildObjects>
+			<Attribute uuid="c8fae80d-9e9a-45bb-a30f-ed5dc098e35d">
+				<InternalInfo/>
+				<Properties>
+					<ObjectBelonging>Adopted</ObjectBelonging>
+					<Name>дс_ИспользоватьДляОтказов</Name>
+					<Comment/>
+					<ExtendedConfigurationObject>36418019-4c90-4455-ba16-c9b724aa6d80</ExtendedConfigurationObject>
+					<Type>
+						<v8:Type>xs:boolean</v8:Type>
+					</Type>
+				</Properties>
+			</Attribute>
+			<Form>ФормаЭлемента</Form>
+			<Form>дс_ФормаГруппы</Form>
+		</ChildObjects>
+	</Catalog>
+</MetaDataObject>

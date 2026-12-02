@@ -1,0 +1,61 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<MetaDataObject xmlns="http://v8.1c.ru/8.3/MDClasses" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:cmi="http://v8.1c.ru/8.2/managed-application/cmi" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xen="http://v8.1c.ru/8.3/xcf/enums" xmlns:xpr="http://v8.1c.ru/8.3/xcf/predef" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.20">
+	<InformationRegister uuid="cf466bae-be3e-4758-ac6c-a645e788ba49">
+		<InternalInfo>
+			<xr:GeneratedType name="InformationRegisterRecord.торо_ИсторияСтатусовСогласования" category="Record">
+				<xr:TypeId>e8c8f6bb-6115-4e38-a95f-75c9c90f7c15</xr:TypeId>
+				<xr:ValueId>67903e94-9c22-412d-a579-a2c31efa75b9</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="InformationRegisterManager.торо_ИсторияСтатусовСогласования" category="Manager">
+				<xr:TypeId>8f459ecf-5700-473d-b5ce-cc83c83dc4cd</xr:TypeId>
+				<xr:ValueId>b3cf6830-a081-40f6-bdc3-98ee85643f80</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="InformationRegisterSelection.торо_ИсторияСтатусовСогласования" category="Selection">
+				<xr:TypeId>8941c4e3-d9d7-4c0e-9d63-1a4b27ace828</xr:TypeId>
+				<xr:ValueId>56dae8c4-4641-4e4a-a757-f0a4699ba5cc</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="InformationRegisterList.торо_ИсторияСтатусовСогласования" category="List">
+				<xr:TypeId>703e43d0-5404-47c5-8f3a-eb830c15de5e</xr:TypeId>
+				<xr:ValueId>73f849d6-9daa-4256-88dd-65b02d23a9b1</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="InformationRegisterRecordSet.торо_ИсторияСтатусовСогласования" category="RecordSet">
+				<xr:TypeId>43443318-570a-4bf9-b5e2-56f9b2e5886d</xr:TypeId>
+				<xr:ValueId>3d637159-913d-4806-a811-7fb85c60a2f7</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="InformationRegisterRecordKey.торо_ИсторияСтатусовСогласования" category="RecordKey">
+				<xr:TypeId>ba16b49b-e898-4ab5-b285-2ca47678b806</xr:TypeId>
+				<xr:ValueId>2485310b-f747-4b60-a9ba-8e3a351f5f90</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="InformationRegisterRecordManager.торо_ИсторияСтатусовСогласования" category="RecordManager">
+				<xr:TypeId>50fefb6a-8ada-4e2f-920d-47e3742d4851</xr:TypeId>
+				<xr:ValueId>59b98c0a-6c4f-4afa-8e4a-d601d23c8843</xr:ValueId>
+			</xr:GeneratedType>
+		</InternalInfo>
+		<Properties>
+			<ObjectBelonging>Adopted</ObjectBelonging>
+			<Name>торо_ИсторияСтатусовСогласования</Name>
+			<Comment/>
+			<ExtendedConfigurationObject>5159f397-dd8b-4cb4-9a7c-1c9565a59679</ExtendedConfigurationObject>
+			<InformationRegisterPeriodicity>Second</InformationRegisterPeriodicity>
+			<WriteMode>Independent</WriteMode>
+		</Properties>
+		<ChildObjects>
+			<Attribute uuid="8e62014a-6e30-423c-8df4-abfc1f68aef3">
+				<InternalInfo/>
+				<Properties>
+					<ObjectBelonging>Adopted</ObjectBelonging>
+					<Name>Комментарий</Name>
+					<Comment/>
+					<ExtendedConfigurationObject>d06e0861-ed77-4f15-888e-cde4a7cb90c2</ExtendedConfigurationObject>
+					<Type>
+						<v8:Type>xs:string</v8:Type>
+						<v8:StringQualifiers>
+							<v8:Length>0</v8:Length>
+							<v8:AllowedLength>Variable</v8:AllowedLength>
+						</v8:StringQualifiers>
+					</Type>
+				</Properties>
+			</Attribute>
+		</ChildObjects>
+	</InformationRegister>
+</MetaDataObject>

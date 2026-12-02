@@ -1,0 +1,57 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<MetaDataObject xmlns="http://v8.1c.ru/8.3/MDClasses" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:cmi="http://v8.1c.ru/8.2/managed-application/cmi" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xen="http://v8.1c.ru/8.3/xcf/enums" xmlns:xpr="http://v8.1c.ru/8.3/xcf/predef" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.20">
+	<InformationRegister uuid="f6d8788b-da38-4a29-b142-8752da147bb9">
+		<InternalInfo>
+			<xr:GeneratedType name="InformationRegisterRecord.дс_СтатусыЗаявокДляОсвобожденияЛимита" category="Record">
+				<xr:TypeId>eee8eb72-a860-4bb4-b57e-0ce8ac8ba519</xr:TypeId>
+				<xr:ValueId>353c0b2a-4d04-472a-ab26-c7e365ccbf90</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="InformationRegisterManager.дс_СтатусыЗаявокДляОсвобожденияЛимита" category="Manager">
+				<xr:TypeId>aff57086-242b-4d9c-b8d8-bf67049f9b55</xr:TypeId>
+				<xr:ValueId>50c2e0ba-fb10-4798-abea-f870e9c523a1</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="InformationRegisterSelection.дс_СтатусыЗаявокДляОсвобожденияЛимита" category="Selection">
+				<xr:TypeId>bf193c40-b3c3-4898-aff2-b951ca51e58a</xr:TypeId>
+				<xr:ValueId>f02e5feb-a880-4d6c-bff9-982a893a4af0</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="InformationRegisterList.дс_СтатусыЗаявокДляОсвобожденияЛимита" category="List">
+				<xr:TypeId>f5e1fc7e-6a40-4b88-ba0a-ff223941d97e</xr:TypeId>
+				<xr:ValueId>40f27c00-7204-48f3-aa6c-3744186bcce3</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="InformationRegisterRecordSet.дс_СтатусыЗаявокДляОсвобожденияЛимита" category="RecordSet">
+				<xr:TypeId>754fe297-e3ac-40af-8197-52b7dec1d607</xr:TypeId>
+				<xr:ValueId>8006e23f-3f69-456b-a94c-d03bfab82775</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="InformationRegisterRecordKey.дс_СтатусыЗаявокДляОсвобожденияЛимита" category="RecordKey">
+				<xr:TypeId>0cc176c4-9acd-420a-b1f2-dede252b060b</xr:TypeId>
+				<xr:ValueId>e9b2f16d-df48-4d3c-9553-834884f0ddd2</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="InformationRegisterRecordManager.дс_СтатусыЗаявокДляОсвобожденияЛимита" category="RecordManager">
+				<xr:TypeId>1d807576-0eee-43c2-8dd1-ca1681c9bb8a</xr:TypeId>
+				<xr:ValueId>2b561a71-89fa-4aed-8b70-669ea8bfe2ad</xr:ValueId>
+			</xr:GeneratedType>
+		</InternalInfo>
+		<Properties>
+			<ObjectBelonging>Adopted</ObjectBelonging>
+			<Name>дс_СтатусыЗаявокДляОсвобожденияЛимита</Name>
+			<Comment/>
+			<ExtendedConfigurationObject>c22e2a4a-483e-4c54-aa04-de5ae939a64b</ExtendedConfigurationObject>
+			<InformationRegisterPeriodicity>Nonperiodical</InformationRegisterPeriodicity>
+			<WriteMode>Independent</WriteMode>
+		</Properties>
+		<ChildObjects>
+			<Dimension uuid="19b79ad6-3d92-4cb7-bbd8-b93319bec496">
+				<InternalInfo/>
+				<Properties>
+					<ObjectBelonging>Adopted</ObjectBelonging>
+					<Name>СтатусСогласования</Name>
+					<Comment/>
+					<ExtendedConfigurationObject>d0611f6d-6b95-469b-8c70-c089a29629f5</ExtendedConfigurationObject>
+					<Type>
+						<v8:Type>cfg:CatalogRef.торо_СтатусыСогласования</v8:Type>
+					</Type>
+				</Properties>
+			</Dimension>
+		</ChildObjects>
+	</InformationRegister>
+</MetaDataObject>

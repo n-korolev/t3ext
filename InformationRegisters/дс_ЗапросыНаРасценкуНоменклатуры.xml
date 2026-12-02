@@ -1,0 +1,93 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<MetaDataObject xmlns="http://v8.1c.ru/8.3/MDClasses" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:cmi="http://v8.1c.ru/8.2/managed-application/cmi" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xen="http://v8.1c.ru/8.3/xcf/enums" xmlns:xpr="http://v8.1c.ru/8.3/xcf/predef" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.20">
+	<InformationRegister uuid="6837387c-3544-494c-b781-4d37716cf944">
+		<InternalInfo>
+			<xr:GeneratedType name="InformationRegisterRecord.дс_ЗапросыНаРасценкуНоменклатуры" category="Record">
+				<xr:TypeId>1bcaa465-9eca-4481-b5f8-703c86bf6e0d</xr:TypeId>
+				<xr:ValueId>07eebfd3-7151-45a4-8a74-642bf3a853c7</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="InformationRegisterManager.дс_ЗапросыНаРасценкуНоменклатуры" category="Manager">
+				<xr:TypeId>a349f5fe-d92c-42f2-be65-3ba785a2a7c6</xr:TypeId>
+				<xr:ValueId>14503241-fb49-4817-a204-61a69100601f</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="InformationRegisterSelection.дс_ЗапросыНаРасценкуНоменклатуры" category="Selection">
+				<xr:TypeId>77da7460-5e39-4466-bfb9-44295725ce8e</xr:TypeId>
+				<xr:ValueId>e8ea4b64-9bfa-4220-92d4-c1907853547c</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="InformationRegisterList.дс_ЗапросыНаРасценкуНоменклатуры" category="List">
+				<xr:TypeId>87debd82-8085-48f7-b395-840cdb462501</xr:TypeId>
+				<xr:ValueId>8a041334-140f-4a80-a6a7-11badc4ca509</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="InformationRegisterRecordSet.дс_ЗапросыНаРасценкуНоменклатуры" category="RecordSet">
+				<xr:TypeId>bf331993-b1af-434b-b94a-5016f0fbaf8b</xr:TypeId>
+				<xr:ValueId>81102c8e-75b8-400a-8790-48955b6f1dbb</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="InformationRegisterRecordKey.дс_ЗапросыНаРасценкуНоменклатуры" category="RecordKey">
+				<xr:TypeId>f3d4bee7-b770-4841-bf8f-db5d638b0c7b</xr:TypeId>
+				<xr:ValueId>cc85d1d4-4e0c-4d36-bd21-8a807b9a1814</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="InformationRegisterRecordManager.дс_ЗапросыНаРасценкуНоменклатуры" category="RecordManager">
+				<xr:TypeId>66fda25a-2c83-4a06-9336-534b3892be47</xr:TypeId>
+				<xr:ValueId>f715a18c-326f-4616-a29a-2e43c6256875</xr:ValueId>
+			</xr:GeneratedType>
+		</InternalInfo>
+		<Properties>
+			<ObjectBelonging>Adopted</ObjectBelonging>
+			<Name>дс_ЗапросыНаРасценкуНоменклатуры</Name>
+			<Comment/>
+			<ExtendedConfigurationObject>58097c7c-6d1c-4cdc-a894-31dd164797f7</ExtendedConfigurationObject>
+			<InformationRegisterPeriodicity>Nonperiodical</InformationRegisterPeriodicity>
+			<WriteMode>Independent</WriteMode>
+		</Properties>
+		<ChildObjects>
+			<Dimension uuid="5fae0e44-712a-4838-8fba-8a7635d4b897">
+				<InternalInfo/>
+				<Properties>
+					<ObjectBelonging>Adopted</ObjectBelonging>
+					<Name>ДокументУстановкиЦен</Name>
+					<Comment/>
+					<ExtendedConfigurationObject>2e2ae985-5b1d-49a2-8050-4e94c04995b5</ExtendedConfigurationObject>
+					<Type>
+						<v8:Type>cfg:DocumentRef.УстановкаЦенНоменклатуры</v8:Type>
+					</Type>
+				</Properties>
+			</Dimension>
+			<Dimension uuid="02d8d025-ecaf-4960-aaca-e63268bd70cc">
+				<InternalInfo/>
+				<Properties>
+					<ObjectBelonging>Adopted</ObjectBelonging>
+					<Name>Номенклатура</Name>
+					<Comment/>
+					<ExtendedConfigurationObject>306db065-1e4d-4e42-99fb-849938e4fcc3</ExtendedConfigurationObject>
+					<Type>
+						<v8:Type>cfg:CatalogRef.Номенклатура</v8:Type>
+					</Type>
+				</Properties>
+			</Dimension>
+			<Dimension uuid="043a1322-de82-4670-b9fe-b59d7797c4ef">
+				<InternalInfo/>
+				<Properties>
+					<ObjectBelonging>Adopted</ObjectBelonging>
+					<Name>Заявка</Name>
+					<Comment/>
+					<ExtendedConfigurationObject>4f0a3a4e-eb3b-473a-a22a-215825695ef0</ExtendedConfigurationObject>
+					<Type>
+						<v8:Type>cfg:DocumentRef.торо_ЗаявкаНаРемонт</v8:Type>
+					</Type>
+				</Properties>
+			</Dimension>
+			<Dimension uuid="02f10ba8-b749-4f05-80cb-24d4b20d47c5">
+				<InternalInfo/>
+				<Properties>
+					<ObjectBelonging>Adopted</ObjectBelonging>
+					<Name>Организация</Name>
+					<Comment/>
+					<ExtendedConfigurationObject>dd7158eb-735e-4b00-b3b2-f84f35072bb3</ExtendedConfigurationObject>
+					<Type>
+						<v8:Type>cfg:CatalogRef.Организации</v8:Type>
+					</Type>
+				</Properties>
+			</Dimension>
+		</ChildObjects>
+	</InformationRegister>
+</MetaDataObject>

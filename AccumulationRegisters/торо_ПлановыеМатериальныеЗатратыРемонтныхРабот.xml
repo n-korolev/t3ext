@@ -1,0 +1,57 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<MetaDataObject xmlns="http://v8.1c.ru/8.3/MDClasses" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:cmi="http://v8.1c.ru/8.2/managed-application/cmi" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xen="http://v8.1c.ru/8.3/xcf/enums" xmlns:xpr="http://v8.1c.ru/8.3/xcf/predef" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.20">
+	<AccumulationRegister uuid="2aaa7902-883c-48c7-9d4a-131d4bd54776">
+		<InternalInfo>
+			<xr:GeneratedType name="AccumulationRegisterRecord.торо_ПлановыеМатериальныеЗатратыРемонтныхРабот" category="Record">
+				<xr:TypeId>890ab842-8a2b-4a88-8e51-8e1a917d7e3d</xr:TypeId>
+				<xr:ValueId>a1765594-e5cc-435c-9246-a30ce86ecf80</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="AccumulationRegisterManager.торо_ПлановыеМатериальныеЗатратыРемонтныхРабот" category="Manager">
+				<xr:TypeId>270be284-0f85-488e-ab6f-928c2c094ea7</xr:TypeId>
+				<xr:ValueId>d83ef5ed-1260-4381-bd83-e30da3ccba00</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="AccumulationRegisterSelection.торо_ПлановыеМатериальныеЗатратыРемонтныхРабот" category="Selection">
+				<xr:TypeId>6dcb2bb0-c1d4-45e0-a499-dfe49570969b</xr:TypeId>
+				<xr:ValueId>ef6d25ce-cddd-4dcd-b6af-a2a99c057e0f</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="AccumulationRegisterList.торо_ПлановыеМатериальныеЗатратыРемонтныхРабот" category="List">
+				<xr:TypeId>5233eb94-9d79-4622-b115-af3ded3b0e6a</xr:TypeId>
+				<xr:ValueId>5f196afc-0cc0-4882-a5c3-4bf6307e3f0d</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="AccumulationRegisterRecordSet.торо_ПлановыеМатериальныеЗатратыРемонтныхРабот" category="RecordSet">
+				<xr:TypeId>2c4d0d9c-1517-4f82-a7a2-98b6d945ccd4</xr:TypeId>
+				<xr:ValueId>c7b60705-ae5b-447c-8eef-6bd37eb87880</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="AccumulationRegisterRecordKey.торо_ПлановыеМатериальныеЗатратыРемонтныхРабот" category="RecordKey">
+				<xr:TypeId>083c3515-9d15-4503-8634-40f12199fdb6</xr:TypeId>
+				<xr:ValueId>ea2d8f7d-d5fd-4b14-9052-fa2368b9f3b2</xr:ValueId>
+			</xr:GeneratedType>
+		</InternalInfo>
+		<Properties>
+			<ObjectBelonging>Adopted</ObjectBelonging>
+			<Name>торо_ПлановыеМатериальныеЗатратыРемонтныхРабот</Name>
+			<Comment/>
+			<ExtendedConfigurationObject>3d682849-264f-4da9-afb5-09e1da6d9420</ExtendedConfigurationObject>
+			<RegisterType>Turnovers</RegisterType>
+		</Properties>
+		<ChildObjects>
+			<Resource uuid="ae306a90-1e50-43f8-bbb1-8eca8886db3e">
+				<InternalInfo/>
+				<Properties>
+					<ObjectBelonging>Adopted</ObjectBelonging>
+					<Name>дс_Сумма</Name>
+					<Comment/>
+					<ExtendedConfigurationObject>940f02b6-b38c-4449-b552-ac3ddab089ac</ExtendedConfigurationObject>
+					<Type>
+						<v8:Type>xs:decimal</v8:Type>
+						<v8:NumberQualifiers>
+							<v8:Digits>15</v8:Digits>
+							<v8:FractionDigits>3</v8:FractionDigits>
+							<v8:AllowedSign>Nonnegative</v8:AllowedSign>
+						</v8:NumberQualifiers>
+					</Type>
+				</Properties>
+			</Resource>
+		</ChildObjects>
+	</AccumulationRegister>
+</MetaDataObject>

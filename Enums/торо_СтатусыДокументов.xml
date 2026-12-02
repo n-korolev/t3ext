@@ -1,0 +1,26 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<MetaDataObject xmlns="http://v8.1c.ru/8.3/MDClasses" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:cmi="http://v8.1c.ru/8.2/managed-application/cmi" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xen="http://v8.1c.ru/8.3/xcf/enums" xmlns:xpr="http://v8.1c.ru/8.3/xcf/predef" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.20">
+	<Enum uuid="6e19f84d-1641-4bbc-822a-613818f60bb2">
+		<InternalInfo>
+			<xr:GeneratedType name="EnumRef.торо_СтатусыДокументов" category="Ref">
+				<xr:TypeId>0eb93f42-48c5-4ea1-af1c-d73c99f779d6</xr:TypeId>
+				<xr:ValueId>14fa0c79-e8bb-4fae-bb85-e57bab6674c3</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="EnumManager.торо_СтатусыДокументов" category="Manager">
+				<xr:TypeId>ce907085-6063-46d8-9897-6cf4f3177427</xr:TypeId>
+				<xr:ValueId>22f1238c-cc9a-4a82-ac3c-f6d0083c562d</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="EnumList.торо_СтатусыДокументов" category="List">
+				<xr:TypeId>41c7a2eb-12c0-4593-af34-fcedde1d0ac6</xr:TypeId>
+				<xr:ValueId>96033549-d1ed-4cc8-994c-27e99c5982ed</xr:ValueId>
+			</xr:GeneratedType>
+		</InternalInfo>
+		<Properties>
+			<ObjectBelonging>Adopted</ObjectBelonging>
+			<Name>торо_СтатусыДокументов</Name>
+			<Comment/>
+			<ExtendedConfigurationObject>f9236308-893a-42e6-a515-381fc61b93e4</ExtendedConfigurationObject>
+		</Properties>
+		<ChildObjects/>
+	</Enum>
+</MetaDataObject>

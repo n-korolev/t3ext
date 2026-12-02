@@ -1,0 +1,34 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<MetaDataObject xmlns="http://v8.1c.ru/8.3/MDClasses" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:cmi="http://v8.1c.ru/8.2/managed-application/cmi" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xen="http://v8.1c.ru/8.3/xcf/enums" xmlns:xpr="http://v8.1c.ru/8.3/xcf/predef" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.20">
+	<Catalog uuid="72b3829e-04d6-4886-ad64-9219707ca0fa">
+		<InternalInfo>
+			<xr:GeneratedType name="CatalogObject.торо_ПредопределенныеСценарииРаботыСистемы" category="Object">
+				<xr:TypeId>d29e1a7d-1c91-433a-9fd6-f83f1d535db6</xr:TypeId>
+				<xr:ValueId>1dc4c096-269a-44db-8509-56d5e8c0c500</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="CatalogRef.торо_ПредопределенныеСценарииРаботыСистемы" category="Ref">
+				<xr:TypeId>37097f98-19b4-4583-be3b-fed85816e4db</xr:TypeId>
+				<xr:ValueId>778d37ae-a3f0-484e-ac6c-41fb1698b46d</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="CatalogSelection.торо_ПредопределенныеСценарииРаботыСистемы" category="Selection">
+				<xr:TypeId>77d7c7c3-d091-4f3b-9221-6e4c4e5ba942</xr:TypeId>
+				<xr:ValueId>33576c6b-b1ce-4022-bbe0-7c37eabc1a74</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="CatalogList.торо_ПредопределенныеСценарииРаботыСистемы" category="List">
+				<xr:TypeId>9a6524e6-232a-4a9e-94bd-ab23804d11be</xr:TypeId>
+				<xr:ValueId>b7bda992-b690-4e15-9927-7838aefac09f</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="CatalogManager.торо_ПредопределенныеСценарииРаботыСистемы" category="Manager">
+				<xr:TypeId>e37b029f-f720-49fd-aab1-8c02e63de802</xr:TypeId>
+				<xr:ValueId>ab074dad-79ce-436f-a4f5-0908b3934b7e</xr:ValueId>
+			</xr:GeneratedType>
+		</InternalInfo>
+		<Properties>
+			<ObjectBelonging>Adopted</ObjectBelonging>
+			<Name>торо_ПредопределенныеСценарииРаботыСистемы</Name>
+			<Comment/>
+			<ExtendedConfigurationObject>d8124e8c-2c54-41dc-9432-be852e8c1e3e</ExtendedConfigurationObject>
+		</Properties>
+		<ChildObjects/>
+	</Catalog>
+</MetaDataObject>

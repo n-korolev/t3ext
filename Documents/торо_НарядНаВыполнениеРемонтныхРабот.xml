@@ -1,0 +1,41 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<MetaDataObject xmlns="http://v8.1c.ru/8.3/MDClasses" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:cmi="http://v8.1c.ru/8.2/managed-application/cmi" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xen="http://v8.1c.ru/8.3/xcf/enums" xmlns:xpr="http://v8.1c.ru/8.3/xcf/predef" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.20">
+	<Document uuid="c071eace-2f54-4907-93d6-1a52376ce43c">
+		<InternalInfo>
+			<xr:GeneratedType name="DocumentObject.торо_НарядНаВыполнениеРемонтныхРабот" category="Object">
+				<xr:TypeId>14a33218-7907-43c8-9dc9-c45bda8c9d9b</xr:TypeId>
+				<xr:ValueId>5f73a34e-369c-4847-8cd1-8375fa428719</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="DocumentRef.торо_НарядНаВыполнениеРемонтныхРабот" category="Ref">
+				<xr:TypeId>b7da53b5-8fec-4d04-aeff-18e5c087be78</xr:TypeId>
+				<xr:ValueId>0f072546-c5de-47a3-9b01-01b4b6e701b4</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="DocumentSelection.торо_НарядНаВыполнениеРемонтныхРабот" category="Selection">
+				<xr:TypeId>947f730a-4067-4835-9b49-41901add94e0</xr:TypeId>
+				<xr:ValueId>358b112e-81d6-42c1-b17b-444fcf629ba6</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="DocumentList.торо_НарядНаВыполнениеРемонтныхРабот" category="List">
+				<xr:TypeId>37c0334a-f45c-4955-a297-0f06926ba6cc</xr:TypeId>
+				<xr:ValueId>140c742a-cb80-4d7d-955e-4d77268dca02</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="DocumentManager.торо_НарядНаВыполнениеРемонтныхРабот" category="Manager">
+				<xr:TypeId>21a10602-bc29-4e24-a2e8-3420d8bd0750</xr:TypeId>
+				<xr:ValueId>79e106fc-1b5e-4b3c-9209-69f2939d1574</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:PropertyState>
+				<xr:Property>ManagerModule</xr:Property>
+				<xr:State>Extended</xr:State>
+			</xr:PropertyState>
+		</InternalInfo>
+		<Properties>
+			<ObjectBelonging>Adopted</ObjectBelonging>
+			<Name>торо_НарядНаВыполнениеРемонтныхРабот</Name>
+			<Comment/>
+			<ExtendedConfigurationObject>91a3657a-5af9-486c-bdd1-67ccd3de7fce</ExtendedConfigurationObject>
+			<RegisterRecords/>
+		</Properties>
+		<ChildObjects>
+			<Form>ФормаДокумента</Form>
+		</ChildObjects>
+	</Document>
+</MetaDataObject>

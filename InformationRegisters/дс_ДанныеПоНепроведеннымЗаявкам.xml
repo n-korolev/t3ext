@@ -1,0 +1,170 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<MetaDataObject xmlns="http://v8.1c.ru/8.3/MDClasses" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:cmi="http://v8.1c.ru/8.2/managed-application/cmi" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xen="http://v8.1c.ru/8.3/xcf/enums" xmlns:xpr="http://v8.1c.ru/8.3/xcf/predef" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.20">
+	<InformationRegister uuid="4b954541-e46f-4374-aa9d-c35e2b275999">
+		<InternalInfo>
+			<xr:GeneratedType name="InformationRegisterRecord.дс_ДанныеПоНепроведеннымЗаявкам" category="Record">
+				<xr:TypeId>008e85e7-906d-4248-937a-be5c55318f00</xr:TypeId>
+				<xr:ValueId>0f24c647-58ae-4b02-b97d-71b12ffcbf08</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="InformationRegisterManager.дс_ДанныеПоНепроведеннымЗаявкам" category="Manager">
+				<xr:TypeId>b433b839-3001-4afc-820c-28354e727090</xr:TypeId>
+				<xr:ValueId>a9e4174f-f45c-4da9-b66d-33582e4810c2</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="InformationRegisterSelection.дс_ДанныеПоНепроведеннымЗаявкам" category="Selection">
+				<xr:TypeId>e91e6a95-00d0-4a4d-b361-04927e8710e4</xr:TypeId>
+				<xr:ValueId>cef1369a-a2b6-4190-8d8d-8aa9178eef2b</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="InformationRegisterList.дс_ДанныеПоНепроведеннымЗаявкам" category="List">
+				<xr:TypeId>17de29ac-4c61-4235-ae55-3bd5faa32757</xr:TypeId>
+				<xr:ValueId>911b4caf-acf5-4485-88a6-cbabe5e75add</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="InformationRegisterRecordSet.дс_ДанныеПоНепроведеннымЗаявкам" category="RecordSet">
+				<xr:TypeId>9a59bb90-5c09-44ef-b610-c042580f54a1</xr:TypeId>
+				<xr:ValueId>e57d298c-0b8e-4cd1-81bb-2ed4442c257c</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="InformationRegisterRecordKey.дс_ДанныеПоНепроведеннымЗаявкам" category="RecordKey">
+				<xr:TypeId>ee59e955-a260-4068-a2a3-5d2d5166c9be</xr:TypeId>
+				<xr:ValueId>367eaaa3-feae-4f4a-ae1e-7bd82a346896</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="InformationRegisterRecordManager.дс_ДанныеПоНепроведеннымЗаявкам" category="RecordManager">
+				<xr:TypeId>0420eec0-c6a8-4733-8c9a-4418f7657a5d</xr:TypeId>
+				<xr:ValueId>2d511403-7daf-4019-980f-f9c258518a40</xr:ValueId>
+			</xr:GeneratedType>
+		</InternalInfo>
+		<Properties>
+			<ObjectBelonging>Adopted</ObjectBelonging>
+			<Name>дс_ДанныеПоНепроведеннымЗаявкам</Name>
+			<Comment/>
+			<ExtendedConfigurationObject>a94859d1-268b-4377-b7e4-0079f5a4b00d</ExtendedConfigurationObject>
+			<InformationRegisterPeriodicity>Nonperiodical</InformationRegisterPeriodicity>
+			<WriteMode>RecorderSubordinate</WriteMode>
+		</Properties>
+		<ChildObjects>
+			<Resource uuid="5c414e08-3c61-4a38-a3bc-95c97ecefaaf">
+				<InternalInfo/>
+				<Properties>
+					<ObjectBelonging>Adopted</ObjectBelonging>
+					<Name>ДатаНачалаРемонта</Name>
+					<Comment/>
+					<ExtendedConfigurationObject>3a58d28c-f3ec-4fd0-ac31-00ec098d3faf</ExtendedConfigurationObject>
+					<Type>
+						<v8:Type>xs:dateTime</v8:Type>
+						<v8:DateQualifiers>
+							<v8:DateFractions>DateTime</v8:DateFractions>
+						</v8:DateQualifiers>
+					</Type>
+				</Properties>
+			</Resource>
+			<Resource uuid="5ab149f3-2620-477b-af41-86fccb71bab9">
+				<InternalInfo/>
+				<Properties>
+					<ObjectBelonging>Adopted</ObjectBelonging>
+					<Name>ДатаОкончанияРемонта</Name>
+					<Comment/>
+					<ExtendedConfigurationObject>0938b23f-b0b8-4aeb-9c68-e8c760ecdedf</ExtendedConfigurationObject>
+					<Type>
+						<v8:Type>xs:dateTime</v8:Type>
+						<v8:DateQualifiers>
+							<v8:DateFractions>DateTime</v8:DateFractions>
+						</v8:DateQualifiers>
+					</Type>
+				</Properties>
+			</Resource>
+			<Resource uuid="e36b0d57-66b9-4738-b051-31c8e25719a7">
+				<InternalInfo/>
+				<Properties>
+					<ObjectBelonging>Adopted</ObjectBelonging>
+					<Name>ВидРемонта</Name>
+					<Comment/>
+					<ExtendedConfigurationObject>8e05531e-0ed9-44d2-bf6d-8333cdf66a3c</ExtendedConfigurationObject>
+					<Type>
+						<v8:Type>cfg:CatalogRef.торо_ВидыРемонтов</v8:Type>
+					</Type>
+				</Properties>
+			</Resource>
+			<Resource uuid="0ab72a7f-b03c-4e85-907a-c64663224b5c">
+				<InternalInfo/>
+				<Properties>
+					<ObjectBelonging>Adopted</ObjectBelonging>
+					<Name>КрайняяДатаЗавершения</Name>
+					<Comment/>
+					<ExtendedConfigurationObject>db3cc184-2ecf-4e60-857b-e4832c4b7ddf</ExtendedConfigurationObject>
+					<Type>
+						<v8:Type>xs:dateTime</v8:Type>
+						<v8:DateQualifiers>
+							<v8:DateFractions>DateTime</v8:DateFractions>
+						</v8:DateQualifiers>
+					</Type>
+				</Properties>
+			</Resource>
+			<Attribute uuid="1b833655-f1d0-462c-b780-ef2dfb33c76e">
+				<InternalInfo/>
+				<Properties>
+					<ObjectBelonging>Adopted</ObjectBelonging>
+					<Name>ВидДокументаНачалаЦепочки</Name>
+					<Comment/>
+					<ExtendedConfigurationObject>4f1179fc-9a2a-4ad5-a6cd-6b3ca700f1d9</ExtendedConfigurationObject>
+					<Type>
+						<v8:Type>cfg:EnumRef.торо_ВидыДокументовНачалаЦепочкиРемонтов</v8:Type>
+					</Type>
+				</Properties>
+			</Attribute>
+			<Attribute uuid="304605aa-d4ea-401b-b90c-1fae3b8615bb">
+				<InternalInfo/>
+				<Properties>
+					<ObjectBelonging>Adopted</ObjectBelonging>
+					<Name>ОбъектРемонта</Name>
+					<Comment/>
+					<ExtendedConfigurationObject>742d8091-3052-421c-a39f-59b44961b19e</ExtendedConfigurationObject>
+					<Type>
+						<v8:TypeSet>cfg:AnyIBRef</v8:TypeSet>
+					</Type>
+				</Properties>
+			</Attribute>
+			<Attribute uuid="aaf5b50c-77f5-46e8-bf5f-1a8e69afcb4c">
+				<InternalInfo/>
+				<Properties>
+					<ObjectBelonging>Adopted</ObjectBelonging>
+					<Name>ДокументНачалаЦепочки</Name>
+					<Comment/>
+					<ExtendedConfigurationObject>afedd3ff-9e91-49c7-9f44-3fc315b1e09d</ExtendedConfigurationObject>
+					<Type>
+						<v8:TypeSet>cfg:DefinedType.торо_ДокументыНачалаЦепочкиРемонтов</v8:TypeSet>
+					</Type>
+				</Properties>
+			</Attribute>
+			<Dimension uuid="cd7d4f97-6082-43ef-9f3a-c22c5e88fe3e">
+				<InternalInfo/>
+				<Properties>
+					<ObjectBelonging>Adopted</ObjectBelonging>
+					<Name>ВидДокументаИсточникаДляСетевогоПлана</Name>
+					<Comment/>
+					<ExtendedConfigurationObject>a3dc8fcf-5a5f-4a24-a8b8-d3f2c6c8ce45</ExtendedConfigurationObject>
+					<Type>
+						<v8:Type>xs:string</v8:Type>
+						<v8:StringQualifiers>
+							<v8:Length>4</v8:Length>
+							<v8:AllowedLength>Variable</v8:AllowedLength>
+						</v8:StringQualifiers>
+					</Type>
+				</Properties>
+			</Dimension>
+			<Dimension uuid="fe4e4156-458d-49e2-8714-c1b113a55c95">
+				<InternalInfo/>
+				<Properties>
+					<ObjectBelonging>Adopted</ObjectBelonging>
+					<Name>IDРемонта</Name>
+					<Comment/>
+					<ExtendedConfigurationObject>6452bcc1-61d8-4899-89dc-5e23f2c7dabb</ExtendedConfigurationObject>
+					<Type>
+						<v8:Type>xs:string</v8:Type>
+						<v8:StringQualifiers>
+							<v8:Length>36</v8:Length>
+							<v8:AllowedLength>Variable</v8:AllowedLength>
+						</v8:StringQualifiers>
+					</Type>
+				</Properties>
+			</Dimension>
+		</ChildObjects>
+	</InformationRegister>
+</MetaDataObject>

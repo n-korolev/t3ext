@@ -1,0 +1,46 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<MetaDataObject xmlns="http://v8.1c.ru/8.3/MDClasses" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:cmi="http://v8.1c.ru/8.2/managed-application/cmi" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xen="http://v8.1c.ru/8.3/xcf/enums" xmlns:xpr="http://v8.1c.ru/8.3/xcf/predef" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.20">
+	<ExchangePlan uuid="72a06712-8bac-4014-8ba3-1e050dc2e209">
+		<InternalInfo>
+			<xr:ThisNode>a6e8c4f8-e53d-4461-8d78-3fa253e24b9a</xr:ThisNode>
+			<xr:GeneratedType name="ExchangePlanObject.дс_МобильныйТОиР_ННК" category="Object">
+				<xr:TypeId>236d50ab-8316-44b6-8603-46a06d690c41</xr:TypeId>
+				<xr:ValueId>4867946e-c2dc-4c31-8ba9-54090436c5c1</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="ExchangePlanRef.дс_МобильныйТОиР_ННК" category="Ref">
+				<xr:TypeId>19b6d804-6b13-409e-9c85-2f326a595be1</xr:TypeId>
+				<xr:ValueId>7e1a2238-2355-4a35-b7dc-77ece1a3d38a</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="ExchangePlanSelection.дс_МобильныйТОиР_ННК" category="Selection">
+				<xr:TypeId>ec716439-0a7f-4c67-b9d5-80a365628e13</xr:TypeId>
+				<xr:ValueId>7a202749-6bd4-4f4a-affa-5abd4ef11835</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="ExchangePlanList.дс_МобильныйТОиР_ННК" category="List">
+				<xr:TypeId>43410520-cf3d-460f-b746-88de67a00b59</xr:TypeId>
+				<xr:ValueId>1de21777-c4c2-455a-8f17-d2b7a2471354</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="ExchangePlanManager.дс_МобильныйТОиР_ННК" category="Manager">
+				<xr:TypeId>2ffcc8af-1101-487e-9b39-a22e66ed253a</xr:TypeId>
+				<xr:ValueId>c0786d21-d9cc-448e-a3fe-a9d56dd20840</xr:ValueId>
+			</xr:GeneratedType>
+		</InternalInfo>
+		<Properties>
+			<ObjectBelonging>Adopted</ObjectBelonging>
+			<Name>дс_МобильныйТОиР_ННК</Name>
+			<Comment/>
+			<ExtendedConfigurationObject>d2d86155-309c-46a9-bd74-3a6d5472ba35</ExtendedConfigurationObject>
+		</Properties>
+		<ChildObjects>
+			<Command uuid="b163aa57-ebb6-49b5-b374-cc69bde1dd31">
+				<InternalInfo/>
+				<Properties>
+					<ObjectBelonging>Adopted</ObjectBelonging>
+					<Name>МобильныеПриложенияННК</Name>
+					<Comment/>
+					<ExtendedConfigurationObject>045a5025-3b06-486c-bf52-c7fe932143c7</ExtendedConfigurationObject>
+					<Group>CommandGroup.торо_Настройки</Group>
+				</Properties>
+			</Command>
+		</ChildObjects>
+	</ExchangePlan>
+</MetaDataObject>

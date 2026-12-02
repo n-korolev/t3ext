@@ -1,0 +1,28 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<MetaDataObject xmlns="http://v8.1c.ru/8.3/MDClasses" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:cmi="http://v8.1c.ru/8.2/managed-application/cmi" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xen="http://v8.1c.ru/8.3/xcf/enums" xmlns:xpr="http://v8.1c.ru/8.3/xcf/predef" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.20">
+	<Constant uuid="1343f64f-7966-4b15-80e7-83886d339653">
+		<InternalInfo>
+			<xr:GeneratedType name="ConstantManager.дс_АдресацияРаботПоСотрудникам" category="Manager">
+				<xr:TypeId>2dca0b84-fbb5-49c6-a525-f65a088b0f8e</xr:TypeId>
+				<xr:ValueId>2470f9a5-d4b2-454b-8705-1ee76a7d2b3b</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="ConstantValueManager.дс_АдресацияРаботПоСотрудникам" category="ValueManager">
+				<xr:TypeId>7e19c0dd-691c-4b7f-9698-216bdae3e1fd</xr:TypeId>
+				<xr:ValueId>67bc7fba-0d59-4894-85c9-eebd2eb91cae</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="ConstantValueKey.дс_АдресацияРаботПоСотрудникам" category="ValueKey">
+				<xr:TypeId>ceccdbf8-401f-409b-a999-99f3ba1ce8a2</xr:TypeId>
+				<xr:ValueId>332bb2ef-5cca-4575-81c3-19298994c0da</xr:ValueId>
+			</xr:GeneratedType>
+		</InternalInfo>
+		<Properties>
+			<ObjectBelonging>Adopted</ObjectBelonging>
+			<Name>дс_АдресацияРаботПоСотрудникам</Name>
+			<Comment/>
+			<ExtendedConfigurationObject>453e2121-72b7-4918-9bba-672fad53328b</ExtendedConfigurationObject>
+			<Type>
+				<v8:Type>xs:boolean</v8:Type>
+			</Type>
+		</Properties>
+	</Constant>
+</MetaDataObject>

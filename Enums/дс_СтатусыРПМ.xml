@@ -1,0 +1,26 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<MetaDataObject xmlns="http://v8.1c.ru/8.3/MDClasses" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:cmi="http://v8.1c.ru/8.2/managed-application/cmi" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xen="http://v8.1c.ru/8.3/xcf/enums" xmlns:xpr="http://v8.1c.ru/8.3/xcf/predef" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.20">
+	<Enum uuid="273f1540-22e9-468c-9bc9-c644404f0774">
+		<InternalInfo>
+			<xr:GeneratedType name="EnumRef.дс_СтатусыРПМ" category="Ref">
+				<xr:TypeId>a8d1ade9-7d16-4a93-a4fe-c1792efb46c8</xr:TypeId>
+				<xr:ValueId>00fbbf56-271e-4674-b28a-6d5d318e0bc7</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="EnumManager.дс_СтатусыРПМ" category="Manager">
+				<xr:TypeId>a19ee102-5194-41c4-9744-0bfd49debf57</xr:TypeId>
+				<xr:ValueId>fccc2f20-2b6a-40b5-b6a4-cd498800ad1d</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="EnumList.дс_СтатусыРПМ" category="List">
+				<xr:TypeId>021baffa-3ea1-4198-a255-07d55c49fea1</xr:TypeId>
+				<xr:ValueId>b79c63dc-d73a-43e6-be6b-462022c0b119</xr:ValueId>
+			</xr:GeneratedType>
+		</InternalInfo>
+		<Properties>
+			<ObjectBelonging>Adopted</ObjectBelonging>
+			<Name>дс_СтатусыРПМ</Name>
+			<Comment/>
+			<ExtendedConfigurationObject>2fe2685e-8a2c-4143-b688-36a70903f32a</ExtendedConfigurationObject>
+		</Properties>
+		<ChildObjects/>
+	</Enum>
+</MetaDataObject>

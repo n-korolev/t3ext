@@ -1,0 +1,192 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<MetaDataObject xmlns="http://v8.1c.ru/8.3/MDClasses" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:cmi="http://v8.1c.ru/8.2/managed-application/cmi" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xen="http://v8.1c.ru/8.3/xcf/enums" xmlns:xpr="http://v8.1c.ru/8.3/xcf/predef" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.20">
+	<Document uuid="0a3a2048-349c-4167-bede-944406bd8718">
+		<InternalInfo>
+			<xr:GeneratedType name="DocumentObject.торо_ПланГрафикРемонта" category="Object">
+				<xr:TypeId>acaace87-df6b-435e-b0ba-30c48b517b06</xr:TypeId>
+				<xr:ValueId>aca42707-7823-4874-bcb1-bc81350ca9dd</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="DocumentRef.торо_ПланГрафикРемонта" category="Ref">
+				<xr:TypeId>35fee33c-cd36-49c6-87c0-0327261ff52f</xr:TypeId>
+				<xr:ValueId>f5cd6ebd-4eb7-460d-9d46-2ad8b3f61b7f</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="DocumentSelection.торо_ПланГрафикРемонта" category="Selection">
+				<xr:TypeId>3889d361-ddee-4a6b-bf4b-eaf551d4b449</xr:TypeId>
+				<xr:ValueId>56124927-2870-4a08-9634-4b69b37ac88e</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="DocumentList.торо_ПланГрафикРемонта" category="List">
+				<xr:TypeId>c5bdefc4-9e9e-4a44-95fd-20bcb64ac106</xr:TypeId>
+				<xr:ValueId>69ac6f03-8d23-4eea-bd95-3cfdc24f1e23</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="DocumentManager.торо_ПланГрафикРемонта" category="Manager">
+				<xr:TypeId>86449d82-87e7-41e5-96e1-42458a41af67</xr:TypeId>
+				<xr:ValueId>fa4221be-6eba-4db2-bfba-f9bf52629863</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:PropertyState>
+				<xr:Property>ObjectModule</xr:Property>
+				<xr:State>Extended</xr:State>
+			</xr:PropertyState>
+			<xr:PropertyState>
+				<xr:Property>ManagerModule</xr:Property>
+				<xr:State>Extended</xr:State>
+			</xr:PropertyState>
+		</InternalInfo>
+		<Properties>
+			<ObjectBelonging>Adopted</ObjectBelonging>
+			<Name>торо_ПланГрафикРемонта</Name>
+			<Comment/>
+			<ExtendedConfigurationObject>71909b36-38e5-4d41-9803-7860ed2b377d</ExtendedConfigurationObject>
+			<RegisterRecords/>
+		</Properties>
+		<ChildObjects>
+			<Attribute uuid="1b66b4b7-808a-4385-84df-d34f627ed400">
+				<InternalInfo/>
+				<Properties>
+					<ObjectBelonging>Adopted</ObjectBelonging>
+					<Name>КоличествоПериодов</Name>
+					<Comment/>
+					<ExtendedConfigurationObject>3f1cca7c-1be1-4f27-8949-a952bbe6a098</ExtendedConfigurationObject>
+					<Type>
+						<v8:Type>xs:decimal</v8:Type>
+						<v8:NumberQualifiers>
+							<v8:Digits>4</v8:Digits>
+							<v8:FractionDigits>0</v8:FractionDigits>
+							<v8:AllowedSign>Nonnegative</v8:AllowedSign>
+						</v8:NumberQualifiers>
+					</Type>
+				</Properties>
+			</Attribute>
+			<Attribute uuid="01ece2e9-8fa2-47e3-b7af-51fd0b32a926">
+				<InternalInfo/>
+				<Properties>
+					<ObjectBelonging>Adopted</ObjectBelonging>
+					<Name>ДатаПланирования</Name>
+					<Comment/>
+					<ExtendedConfigurationObject>a8f6dd30-890b-4cff-9c1a-217d2b0fa47c</ExtendedConfigurationObject>
+					<Type>
+						<v8:Type>xs:dateTime</v8:Type>
+						<v8:DateQualifiers>
+							<v8:DateFractions>Date</v8:DateFractions>
+						</v8:DateQualifiers>
+					</Type>
+				</Properties>
+			</Attribute>
+			<Attribute uuid="1a799281-d81d-4b3d-8457-aa8a6ac45861">
+				<InternalInfo/>
+				<Properties>
+					<ObjectBelonging>Adopted</ObjectBelonging>
+					<Name>ПериодичностьДетализации</Name>
+					<Comment/>
+					<ExtendedConfigurationObject>40afa995-abab-47a3-9026-79b9350d8fb8</ExtendedConfigurationObject>
+					<Type>
+						<v8:Type>cfg:EnumRef.Периодичность</v8:Type>
+					</Type>
+				</Properties>
+			</Attribute>
+			<Form>ФормаДокумента</Form>
+			<TabularSection uuid="87c058f3-ab0d-4146-a974-83c74cb3202c">
+				<InternalInfo>
+					<xr:GeneratedType name="DocumentTabularSection.торо_ПланГрафикРемонта.дс_СуммыПоКатегориямБюджета" category="TabularSection">
+						<xr:TypeId>93995f84-657b-4bc8-8833-d90685056ca5</xr:TypeId>
+						<xr:ValueId>290cf410-1c6c-48f6-9ef4-efc59c882f68</xr:ValueId>
+					</xr:GeneratedType>
+					<xr:GeneratedType name="DocumentTabularSectionRow.торо_ПланГрафикРемонта.дс_СуммыПоКатегориямБюджета" category="TabularSectionRow">
+						<xr:TypeId>15b38d6d-d273-49c9-92c7-4b6e6ba77f86</xr:TypeId>
+						<xr:ValueId>2b533f9a-b4de-4f90-bc77-168f1cac8e01</xr:ValueId>
+					</xr:GeneratedType>
+				</InternalInfo>
+				<Properties>
+					<ObjectBelonging>Adopted</ObjectBelonging>
+					<Name>дс_СуммыПоКатегориямБюджета</Name>
+					<Comment/>
+					<ExtendedConfigurationObject>3bddc32f-3587-43f9-83f4-90ef3fab1355</ExtendedConfigurationObject>
+				</Properties>
+				<ChildObjects>
+					<Attribute uuid="9e908220-c42b-46b7-8209-ec90fd0788e4">
+						<InternalInfo/>
+						<Properties>
+							<ObjectBelonging>Adopted</ObjectBelonging>
+							<Name>СуммаРемонта</Name>
+							<Comment/>
+							<ExtendedConfigurationObject>a0f125bf-81e1-4208-ac37-fcfaaa272a02</ExtendedConfigurationObject>
+							<Type>
+								<v8:Type>xs:decimal</v8:Type>
+								<v8:NumberQualifiers>
+									<v8:Digits>15</v8:Digits>
+									<v8:FractionDigits>2</v8:FractionDigits>
+									<v8:AllowedSign>Any</v8:AllowedSign>
+								</v8:NumberQualifiers>
+							</Type>
+						</Properties>
+					</Attribute>
+					<Attribute uuid="07d76d87-b333-446a-a09a-caa84fe68aa7">
+						<InternalInfo/>
+						<Properties>
+							<ObjectBelonging>Adopted</ObjectBelonging>
+							<Name>ID</Name>
+							<Comment/>
+							<ExtendedConfigurationObject>35f549f5-ae7c-452c-894c-1eae241c1d3d</ExtendedConfigurationObject>
+							<Type>
+								<v8:Type>xs:string</v8:Type>
+								<v8:StringQualifiers>
+									<v8:Length>36</v8:Length>
+									<v8:AllowedLength>Variable</v8:AllowedLength>
+								</v8:StringQualifiers>
+							</Type>
+						</Properties>
+					</Attribute>
+					<Attribute uuid="f73ec62b-dbbe-4e9d-a089-96f98c7c145c">
+						<InternalInfo/>
+						<Properties>
+							<ObjectBelonging>Adopted</ObjectBelonging>
+							<Name>КатегорияЗатрат</Name>
+							<Comment/>
+							<ExtendedConfigurationObject>1b38622a-01ea-498f-b0ed-3b0e8f5e9695</ExtendedConfigurationObject>
+							<Type>
+								<v8:Type>cfg:CatalogRef.дс_КатегорииЗатрат</v8:Type>
+							</Type>
+						</Properties>
+					</Attribute>
+				</ChildObjects>
+			</TabularSection>
+			<TabularSection uuid="e47bc948-9d65-48c0-bd66-00848dd6f8b4">
+				<InternalInfo>
+					<xr:GeneratedType name="DocumentTabularSection.торо_ПланГрафикРемонта.ОбъектыРемонта" category="TabularSection">
+						<xr:TypeId>106a9ace-5882-4820-9a6d-0f1477ed12c5</xr:TypeId>
+						<xr:ValueId>4f8f1155-5133-4653-99ae-f8cf23a2130f</xr:ValueId>
+					</xr:GeneratedType>
+					<xr:GeneratedType name="DocumentTabularSectionRow.торо_ПланГрафикРемонта.ОбъектыРемонта" category="TabularSectionRow">
+						<xr:TypeId>0b798005-f670-4e47-b57c-92c11683197c</xr:TypeId>
+						<xr:ValueId>feadbf7b-7f51-42fe-8e85-f19037db8c29</xr:ValueId>
+					</xr:GeneratedType>
+				</InternalInfo>
+				<Properties>
+					<ObjectBelonging>Adopted</ObjectBelonging>
+					<Name>ОбъектыРемонта</Name>
+					<Comment/>
+					<ExtendedConfigurationObject>d9baae03-78e5-4a79-a3d0-1b8dfbac88ab</ExtendedConfigurationObject>
+				</Properties>
+				<ChildObjects/>
+			</TabularSection>
+			<TabularSection uuid="7cda4a50-8b46-44c1-9e3d-3caa159acd0e">
+				<InternalInfo>
+					<xr:GeneratedType name="DocumentTabularSection.торо_ПланГрафикРемонта.ПланРемонтов" category="TabularSection">
+						<xr:TypeId>4ebfccbe-a119-4b38-84cf-b03818674b6a</xr:TypeId>
+						<xr:ValueId>a480a5c9-ccc9-48f3-9279-56c4b7a2712b</xr:ValueId>
+					</xr:GeneratedType>
+					<xr:GeneratedType name="DocumentTabularSectionRow.торо_ПланГрафикРемонта.ПланРемонтов" category="TabularSectionRow">
+						<xr:TypeId>d55c478c-aa1f-4ef4-8ef8-82eba8400311</xr:TypeId>
+						<xr:ValueId>7448e136-b47e-4f32-95f3-6420f653acbc</xr:ValueId>
+					</xr:GeneratedType>
+				</InternalInfo>
+				<Properties>
+					<ObjectBelonging>Adopted</ObjectBelonging>
+					<Name>ПланРемонтов</Name>
+					<Comment/>
+					<ExtendedConfigurationObject>caabbdda-e895-4d1f-939f-3da6bbc4ef8a</ExtendedConfigurationObject>
+				</Properties>
+				<ChildObjects/>
+			</TabularSection>
+		</ChildObjects>
+	</Document>
+</MetaDataObject>

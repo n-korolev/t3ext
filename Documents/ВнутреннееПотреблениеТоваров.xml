@@ -1,0 +1,69 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<MetaDataObject xmlns="http://v8.1c.ru/8.3/MDClasses" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:cmi="http://v8.1c.ru/8.2/managed-application/cmi" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xen="http://v8.1c.ru/8.3/xcf/enums" xmlns:xpr="http://v8.1c.ru/8.3/xcf/predef" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.20">
+	<Document uuid="01bfaf34-7b30-42b5-bc27-74f634ed3af7">
+		<InternalInfo>
+			<xr:GeneratedType name="DocumentObject.ВнутреннееПотреблениеТоваров" category="Object">
+				<xr:TypeId>b4eb4176-82ec-4502-8482-068a31acf9f6</xr:TypeId>
+				<xr:ValueId>8283f0a2-cb46-4ab6-88b2-9c3f5eb5be80</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="DocumentRef.ВнутреннееПотреблениеТоваров" category="Ref">
+				<xr:TypeId>2cdb2d5d-d9d1-46ec-b120-77497705ea6c</xr:TypeId>
+				<xr:ValueId>55cc3720-4255-43e9-b096-4f0b82197ab3</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="DocumentSelection.ВнутреннееПотреблениеТоваров" category="Selection">
+				<xr:TypeId>36ac60dd-a9bf-4c79-8951-b5e58ea2b5a2</xr:TypeId>
+				<xr:ValueId>33f365cc-a251-45df-954f-0afb17560a3e</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="DocumentList.ВнутреннееПотреблениеТоваров" category="List">
+				<xr:TypeId>44820c4b-5e6c-499e-a700-295bd652eb8f</xr:TypeId>
+				<xr:ValueId>ab2e2b5c-4159-45f7-b2a5-4d8049d29880</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="DocumentManager.ВнутреннееПотреблениеТоваров" category="Manager">
+				<xr:TypeId>07193d07-6ba4-46d4-a189-6c2475be90a3</xr:TypeId>
+				<xr:ValueId>8aebae09-b6fe-45ff-908f-3b92d13207c8</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:PropertyState>
+				<xr:Property>ObjectModule</xr:Property>
+				<xr:State>Extended</xr:State>
+			</xr:PropertyState>
+		</InternalInfo>
+		<Properties>
+			<ObjectBelonging>Adopted</ObjectBelonging>
+			<Name>ВнутреннееПотреблениеТоваров</Name>
+			<Comment/>
+			<ExtendedConfigurationObject>b726b4a4-d691-4fa0-bef7-e6f1bd056cbf</ExtendedConfigurationObject>
+			<RegisterRecords/>
+		</Properties>
+		<ChildObjects>
+			<Attribute uuid="dbb2161a-9673-4a55-8551-c92a079825ac">
+				<InternalInfo/>
+				<Properties>
+					<ObjectBelonging>Adopted</ObjectBelonging>
+					<Name>дс_ПроведенВУПП</Name>
+					<Comment/>
+					<ExtendedConfigurationObject>6cccb9ef-c9c1-4f13-93ca-20e88cfff46a</ExtendedConfigurationObject>
+					<Type>
+						<v8:Type>xs:boolean</v8:Type>
+					</Type>
+				</Properties>
+			</Attribute>
+			<Attribute uuid="55458303-b094-4bba-89e0-d98cb2b65e36">
+				<InternalInfo/>
+				<Properties>
+					<ObjectBelonging>Adopted</ObjectBelonging>
+					<Name>дс_ИдДокументаВ1_3</Name>
+					<Comment/>
+					<ExtendedConfigurationObject>6ac113f9-03dd-46a0-83e3-ddc3a5cda132</ExtendedConfigurationObject>
+					<Type>
+						<v8:Type>xs:string</v8:Type>
+						<v8:StringQualifiers>
+							<v8:Length>36</v8:Length>
+							<v8:AllowedLength>Variable</v8:AllowedLength>
+						</v8:StringQualifiers>
+					</Type>
+				</Properties>
+			</Attribute>
+			<Form>ФормаДокумента</Form>
+		</ChildObjects>
+	</Document>
+</MetaDataObject>

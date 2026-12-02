@@ -1,0 +1,38 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<PredefinedData xmlns="http://v8.1c.ru/8.3/xcf/predef" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:type="CatalogPredefinedItems" version="2.20">
+	<Item id="7d459930-544d-4b93-b9d4-a4f02db38cc2">
+		<Name>ЗатратыНаТО</Name>
+		<Code>000000004</Code>
+		<Description>Затраты на ТО</Description>
+		<IsFolder>false</IsFolder>
+		<ExtensionState>AdoptedCheck</ExtensionState>
+	</Item>
+	<Item id="1c8c591c-4b16-494a-bf5e-72760593fa84">
+		<Name>ИнвестиционнаяДеятельность</Name>
+		<Code>000000005</Code>
+		<Description>Инвестиционная деятельность</Description>
+		<IsFolder>false</IsFolder>
+		<ExtensionState>AdoptedCheck</ExtensionState>
+	</Item>
+	<Item id="a28b1037-16c4-44d3-9af0-d90ee6e15762">
+		<Name>Услуги</Name>
+		<Code>000000002</Code>
+		<Description>Услуги</Description>
+		<IsFolder>false</IsFolder>
+		<ExtensionState>AdoptedCheck</ExtensionState>
+	</Item>
+	<Item id="8e2e74d8-ae23-43d7-ad45-11d8b129f0af">
+		<Name>Нормированные</Name>
+		<Code>000000001</Code>
+		<Description>Нормированные з.ч.</Description>
+		<IsFolder>false</IsFolder>
+		<ExtensionState>AdoptedCheck</ExtensionState>
+	</Item>
+	<Item id="53692e8f-0c6a-4c67-9f94-1675f0b6f2de">
+		<Name>ТекущиеЗатраты</Name>
+		<Code>000000003</Code>
+		<Description>Текущие затраты</Description>
+		<IsFolder>false</IsFolder>
+		<ExtensionState>AdoptedCheck</ExtensionState>
+	</Item>
+</PredefinedData>

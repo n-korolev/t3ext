@@ -1,0 +1,128 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<MetaDataObject xmlns="http://v8.1c.ru/8.3/MDClasses" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:cmi="http://v8.1c.ru/8.2/managed-application/cmi" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xen="http://v8.1c.ru/8.3/xcf/enums" xmlns:xpr="http://v8.1c.ru/8.3/xcf/predef" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.20">
+	<Document uuid="cbf20c65-4505-46c0-a804-01997f19cbe1">
+		<InternalInfo>
+			<xr:GeneratedType name="DocumentObject.торо_ПередачаТоваровНаРуки" category="Object">
+				<xr:TypeId>c0ef1134-1d72-4270-8ea2-69d7047a787d</xr:TypeId>
+				<xr:ValueId>745ed041-69b3-4e57-985b-0bfa7c540c49</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="DocumentRef.торо_ПередачаТоваровНаРуки" category="Ref">
+				<xr:TypeId>cd6e58c5-53b2-4670-b7c0-8dabeb1ae59c</xr:TypeId>
+				<xr:ValueId>963b404f-a085-4192-8ca0-69bbc28c0b05</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="DocumentSelection.торо_ПередачаТоваровНаРуки" category="Selection">
+				<xr:TypeId>16f67bb2-e7cf-4718-822b-1e5b201dbe1f</xr:TypeId>
+				<xr:ValueId>a04896c4-d44f-4374-8b4e-47de61d45f30</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="DocumentList.торо_ПередачаТоваровНаРуки" category="List">
+				<xr:TypeId>8d99660b-9ee1-400f-809b-2310663323b1</xr:TypeId>
+				<xr:ValueId>dac2efd9-edcc-41b7-bf2f-9ef31fbc284e</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="DocumentManager.торо_ПередачаТоваровНаРуки" category="Manager">
+				<xr:TypeId>18aca8f8-1e76-4965-9bae-d038c6645661</xr:TypeId>
+				<xr:ValueId>316aff65-f19e-4761-aa06-f2f2376902b9</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:PropertyState>
+				<xr:Property>ObjectModule</xr:Property>
+				<xr:State>Extended</xr:State>
+			</xr:PropertyState>
+			<xr:PropertyState>
+				<xr:Property>ManagerModule</xr:Property>
+				<xr:State>Extended</xr:State>
+			</xr:PropertyState>
+		</InternalInfo>
+		<Properties>
+			<ObjectBelonging>Adopted</ObjectBelonging>
+			<Name>торо_ПередачаТоваровНаРуки</Name>
+			<Comment/>
+			<ExtendedConfigurationObject>99e5f936-5829-4953-96e6-d76dc4e425e9</ExtendedConfigurationObject>
+			<RegisterRecords/>
+		</Properties>
+		<ChildObjects>
+			<Attribute uuid="26321d36-d575-4233-9eb5-8b0f5ee9f7f5">
+				<InternalInfo/>
+				<Properties>
+					<ObjectBelonging>Adopted</ObjectBelonging>
+					<Name>Склад</Name>
+					<Comment/>
+					<ExtendedConfigurationObject>ecd21722-6a6a-492c-867a-cc51b0ba13ac</ExtendedConfigurationObject>
+					<Type>
+						<v8:Type>cfg:CatalogRef.Склады</v8:Type>
+					</Type>
+				</Properties>
+			</Attribute>
+			<Attribute uuid="4b5a3ecf-d980-4a79-b382-4d4fd03bee9f">
+				<InternalInfo/>
+				<Properties>
+					<ObjectBelonging>Adopted</ObjectBelonging>
+					<Name>дс_СкладОтправитель</Name>
+					<Comment/>
+					<ExtendedConfigurationObject>08ace714-411d-4193-bf3b-e44efc33d181</ExtendedConfigurationObject>
+					<Type>
+						<v8:Type>cfg:CatalogRef.Склады</v8:Type>
+					</Type>
+				</Properties>
+			</Attribute>
+			<Attribute uuid="27545322-00e9-41a0-81bd-71fd227aba59">
+				<InternalInfo/>
+				<Properties>
+					<ObjectBelonging>Adopted</ObjectBelonging>
+					<Name>дс_ПроведенВУПП</Name>
+					<Comment/>
+					<ExtendedConfigurationObject>d0173837-9eb9-40cc-8f57-4da4a785fe79</ExtendedConfigurationObject>
+					<Type>
+						<v8:Type>xs:boolean</v8:Type>
+					</Type>
+				</Properties>
+			</Attribute>
+			<Attribute uuid="89b7bd21-3ecd-441f-958a-f13893f146cf">
+				<InternalInfo/>
+				<Properties>
+					<ObjectBelonging>Adopted</ObjectBelonging>
+					<Name>дс_ИдДокументаВ1_3</Name>
+					<Comment/>
+					<ExtendedConfigurationObject>ac65e668-14f1-4bb6-b800-c04d0b92ed07</ExtendedConfigurationObject>
+					<Type>
+						<v8:Type>xs:string</v8:Type>
+						<v8:StringQualifiers>
+							<v8:Length>36</v8:Length>
+							<v8:AllowedLength>Variable</v8:AllowedLength>
+						</v8:StringQualifiers>
+					</Type>
+				</Properties>
+			</Attribute>
+			<Attribute uuid="b20e43fe-e126-4cc9-8508-cbd37a1025f5">
+				<InternalInfo/>
+				<Properties>
+					<ObjectBelonging>Adopted</ObjectBelonging>
+					<Name>дс_ДокументВозврата</Name>
+					<Comment/>
+					<ExtendedConfigurationObject>f2b562e8-0447-41ac-9aae-51e74fca9d1a</ExtendedConfigurationObject>
+					<Type>
+						<v8:Type>xs:boolean</v8:Type>
+					</Type>
+				</Properties>
+			</Attribute>
+			<Form>ФормаДокумента</Form>
+			<TabularSection uuid="504dbe1b-1fe2-4424-9750-341ce18a2bd7">
+				<InternalInfo>
+					<xr:GeneratedType name="DocumentTabularSection.торо_ПередачаТоваровНаРуки.Товары" category="TabularSection">
+						<xr:TypeId>9e101e57-4ede-4c51-801c-e3b388670f50</xr:TypeId>
+						<xr:ValueId>f4292639-8b2a-4977-886b-ec56e91664a3</xr:ValueId>
+					</xr:GeneratedType>
+					<xr:GeneratedType name="DocumentTabularSectionRow.торо_ПередачаТоваровНаРуки.Товары" category="TabularSectionRow">
+						<xr:TypeId>0020c871-1093-43d6-a9bf-e8446151491e</xr:TypeId>
+						<xr:ValueId>59e36c51-a070-4343-8bfa-c61ef997e2ea</xr:ValueId>
+					</xr:GeneratedType>
+				</InternalInfo>
+				<Properties>
+					<ObjectBelonging>Adopted</ObjectBelonging>
+					<Name>Товары</Name>
+					<Comment/>
+					<ExtendedConfigurationObject>b45ade93-be90-4467-9543-f1b513f06347</ExtendedConfigurationObject>
+				</Properties>
+				<ChildObjects/>
+			</TabularSection>
+		</ChildObjects>
+	</Document>
+</MetaDataObject>

@@ -1,0 +1,24 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<MetaDataObject xmlns="http://v8.1c.ru/8.3/MDClasses" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:cmi="http://v8.1c.ru/8.2/managed-application/cmi" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xen="http://v8.1c.ru/8.3/xcf/enums" xmlns:xpr="http://v8.1c.ru/8.3/xcf/predef" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.20">
+	<DataProcessor uuid="cbb96067-df86-459f-a02f-506e345b97ce">
+		<InternalInfo>
+			<xr:GeneratedType name="DataProcessorObject.торо_РабочееМестоПриемкиОборудованияИзРемонта" category="Object">
+				<xr:TypeId>3acaba7a-e6ae-4993-b82d-cc5c4676ee40</xr:TypeId>
+				<xr:ValueId>d1881f34-99b3-41e3-9203-27b2c4358c15</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="DataProcessorManager.торо_РабочееМестоПриемкиОборудованияИзРемонта" category="Manager">
+				<xr:TypeId>2588fea9-d964-4ece-a3d5-e5a8ef17d0dc</xr:TypeId>
+				<xr:ValueId>19124438-cd64-42ff-9ca6-c3fd90291102</xr:ValueId>
+			</xr:GeneratedType>
+		</InternalInfo>
+		<Properties>
+			<ObjectBelonging>Adopted</ObjectBelonging>
+			<Name>торо_РабочееМестоПриемкиОборудованияИзРемонта</Name>
+			<Comment/>
+			<ExtendedConfigurationObject>811797a5-e56c-4e9b-b4dc-76d684d87f57</ExtendedConfigurationObject>
+		</Properties>
+		<ChildObjects>
+			<Form>Форма</Form>
+		</ChildObjects>
+	</DataProcessor>
+</MetaDataObject>

@@ -1,0 +1,167 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<MetaDataObject xmlns="http://v8.1c.ru/8.3/MDClasses" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:cmi="http://v8.1c.ru/8.2/managed-application/cmi" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xen="http://v8.1c.ru/8.3/xcf/enums" xmlns:xpr="http://v8.1c.ru/8.3/xcf/predef" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.20">
+	<Document uuid="962a1746-d598-4dfd-a784-e0fd12348cd8">
+		<InternalInfo>
+			<xr:GeneratedType name="DocumentObject.дс_КорректировкиЗаявок" category="Object">
+				<xr:TypeId>9518a151-6996-4ed9-9371-62d3b3d74a20</xr:TypeId>
+				<xr:ValueId>d7652063-c2f6-4409-bf8e-f9fb56038201</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="DocumentRef.дс_КорректировкиЗаявок" category="Ref">
+				<xr:TypeId>47d77242-e63b-47e5-9c20-eaeb3c54a032</xr:TypeId>
+				<xr:ValueId>32f0ac08-647f-4641-8a2b-3dcccfd453fd</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="DocumentSelection.дс_КорректировкиЗаявок" category="Selection">
+				<xr:TypeId>90b4662a-b0d0-4eae-9d16-1dee0d2a6231</xr:TypeId>
+				<xr:ValueId>c94810ff-6d8c-488c-9857-f14003fd1b49</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="DocumentList.дс_КорректировкиЗаявок" category="List">
+				<xr:TypeId>5801211a-c66a-4c29-9732-eece586720b6</xr:TypeId>
+				<xr:ValueId>b77e3d93-2939-4226-a9d0-ab6eb6d980c0</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="DocumentManager.дс_КорректировкиЗаявок" category="Manager">
+				<xr:TypeId>ce8c619f-ff74-464c-b99f-aa16361ca26d</xr:TypeId>
+				<xr:ValueId>757b95bd-37f0-411d-8668-a538d7627895</xr:ValueId>
+			</xr:GeneratedType>
+		</InternalInfo>
+		<Properties>
+			<ObjectBelonging>Adopted</ObjectBelonging>
+			<Name>дс_КорректировкиЗаявок</Name>
+			<Comment/>
+			<ExtendedConfigurationObject>f54b01bf-6d0d-48ee-8dcf-344d73040379</ExtendedConfigurationObject>
+			<RegisterRecords/>
+		</Properties>
+		<ChildObjects>
+			<Attribute uuid="0c0d6eac-707f-460d-8ed1-5cbb75aecc64">
+				<InternalInfo/>
+				<Properties>
+					<ObjectBelonging>Adopted</ObjectBelonging>
+					<Name>ЗаявкаНаРемонт</Name>
+					<Comment/>
+					<ExtendedConfigurationObject>12565275-dd15-4f1e-b33c-eef56001afb4</ExtendedConfigurationObject>
+					<Type>
+						<v8:Type>cfg:DocumentRef.торо_ЗаявкаНаРемонт</v8:Type>
+					</Type>
+				</Properties>
+			</Attribute>
+			<Attribute uuid="f9aee0ec-c6b9-4455-ab68-3e5dc1791608">
+				<InternalInfo/>
+				<Properties>
+					<ObjectBelonging>Adopted</ObjectBelonging>
+					<Name>ИдДокументаКорерктировки</Name>
+					<Comment/>
+					<ExtendedConfigurationObject>354a815d-6d9f-4e10-890a-bebf95db5633</ExtendedConfigurationObject>
+					<Type>
+						<v8:Type>xs:string</v8:Type>
+						<v8:StringQualifiers>
+							<v8:Length>36</v8:Length>
+							<v8:AllowedLength>Variable</v8:AllowedLength>
+						</v8:StringQualifiers>
+					</Type>
+				</Properties>
+			</Attribute>
+			<Attribute uuid="e2d8e4fd-50a8-4c83-804c-8e593a70816d">
+				<InternalInfo/>
+				<Properties>
+					<ObjectBelonging>Adopted</ObjectBelonging>
+					<Name>Бюджет</Name>
+					<Comment/>
+					<ExtendedConfigurationObject>6847b20e-0533-4344-ac94-7e3183b0779c</ExtendedConfigurationObject>
+					<Type>
+						<v8:Type>cfg:DocumentRef.дс_Бюджет</v8:Type>
+					</Type>
+				</Properties>
+			</Attribute>
+			<Attribute uuid="3ac6d91b-a2cd-4499-98eb-b495a00e82f4">
+				<InternalInfo/>
+				<Properties>
+					<ObjectBelonging>Adopted</ObjectBelonging>
+					<Name>Утверждена</Name>
+					<Comment/>
+					<ExtendedConfigurationObject>03048967-3976-41a9-862c-1eddc5b1b4f4</ExtendedConfigurationObject>
+					<Type>
+						<v8:Type>xs:boolean</v8:Type>
+					</Type>
+				</Properties>
+			</Attribute>
+			<Form>ФормаДокумента</Form>
+			<TabularSection uuid="800005a2-94ea-4779-a1d8-2d2085069188">
+				<InternalInfo>
+					<xr:GeneratedType name="DocumentTabularSection.дс_КорректировкиЗаявок.МатериальныеЗатраты" category="TabularSection">
+						<xr:TypeId>e269648d-b211-434a-8cba-11f36bd87ace</xr:TypeId>
+						<xr:ValueId>2cdb71ae-7baa-4af1-a6a5-a9e5d0dda6d7</xr:ValueId>
+					</xr:GeneratedType>
+					<xr:GeneratedType name="DocumentTabularSectionRow.дс_КорректировкиЗаявок.МатериальныеЗатраты" category="TabularSectionRow">
+						<xr:TypeId>9c4ac590-453f-4cef-a79f-0e2f1d381476</xr:TypeId>
+						<xr:ValueId>76dcc458-9758-4d45-b61b-bec20c0f4285</xr:ValueId>
+					</xr:GeneratedType>
+				</InternalInfo>
+				<Properties>
+					<ObjectBelonging>Adopted</ObjectBelonging>
+					<Name>МатериальныеЗатраты</Name>
+					<Comment/>
+					<ExtendedConfigurationObject>1645e608-adf3-4942-93dc-4d236fce34d0</ExtendedConfigurationObject>
+				</Properties>
+				<ChildObjects>
+					<Attribute uuid="9e690a59-02d3-4846-9042-a34262b98699">
+						<InternalInfo/>
+						<Properties>
+							<ObjectBelonging>Adopted</ObjectBelonging>
+							<Name>Номенклатура</Name>
+							<Comment/>
+							<ExtendedConfigurationObject>1864643b-4838-434d-8974-e447e8ff2e2a</ExtendedConfigurationObject>
+							<Type>
+								<v8:Type>cfg:CatalogRef.Номенклатура</v8:Type>
+							</Type>
+						</Properties>
+					</Attribute>
+					<Attribute uuid="40f6556e-4b58-4193-bb81-286bfbaa7699">
+						<InternalInfo/>
+						<Properties>
+							<ObjectBelonging>Adopted</ObjectBelonging>
+							<Name>Количество</Name>
+							<Comment/>
+							<ExtendedConfigurationObject>5e1e01b0-5657-42bf-a428-5d2c1aaf8b4d</ExtendedConfigurationObject>
+							<Type>
+								<v8:Type>xs:decimal</v8:Type>
+								<v8:NumberQualifiers>
+									<v8:Digits>15</v8:Digits>
+									<v8:FractionDigits>3</v8:FractionDigits>
+									<v8:AllowedSign>Any</v8:AllowedSign>
+								</v8:NumberQualifiers>
+							</Type>
+						</Properties>
+					</Attribute>
+					<Attribute uuid="21c62f96-0705-4dfe-9548-be9c28836e5a">
+						<InternalInfo/>
+						<Properties>
+							<ObjectBelonging>Adopted</ObjectBelonging>
+							<Name>Сумма</Name>
+							<Comment/>
+							<ExtendedConfigurationObject>dee95ec6-3862-4333-8a43-b868616478e1</ExtendedConfigurationObject>
+							<Type>
+								<v8:Type>xs:decimal</v8:Type>
+								<v8:NumberQualifiers>
+									<v8:Digits>15</v8:Digits>
+									<v8:FractionDigits>2</v8:FractionDigits>
+									<v8:AllowedSign>Any</v8:AllowedSign>
+								</v8:NumberQualifiers>
+							</Type>
+						</Properties>
+					</Attribute>
+					<Attribute uuid="6ce9081e-752f-4b73-ba92-b16eb151cd04">
+						<InternalInfo/>
+						<Properties>
+							<ObjectBelonging>Adopted</ObjectBelonging>
+							<Name>ИсходнаяСтрока</Name>
+							<Comment/>
+							<ExtendedConfigurationObject>1b190f44-dfe6-4db3-98c3-bc1503997ac0</ExtendedConfigurationObject>
+							<Type>
+								<v8:Type>xs:boolean</v8:Type>
+							</Type>
+						</Properties>
+					</Attribute>
+				</ChildObjects>
+			</TabularSection>
+		</ChildObjects>
+	</Document>
+</MetaDataObject>

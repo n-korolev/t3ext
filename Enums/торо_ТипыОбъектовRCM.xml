@@ -1,0 +1,36 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<MetaDataObject xmlns="http://v8.1c.ru/8.3/MDClasses" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:cmi="http://v8.1c.ru/8.2/managed-application/cmi" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xen="http://v8.1c.ru/8.3/xcf/enums" xmlns:xpr="http://v8.1c.ru/8.3/xcf/predef" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.20">
+	<Enum uuid="5e8630e9-417c-4590-9055-d127a4105ed9">
+		<InternalInfo>
+			<xr:GeneratedType name="EnumRef.торо_ТипыОбъектовRCM" category="Ref">
+				<xr:TypeId>afdfebb4-6777-4d90-b811-0f0e245502b1</xr:TypeId>
+				<xr:ValueId>d9a43de2-4425-4303-aa9c-e6bc097e1b25</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="EnumManager.торо_ТипыОбъектовRCM" category="Manager">
+				<xr:TypeId>f5139140-85cc-4b2e-8ef2-ce5e0e0a7b77</xr:TypeId>
+				<xr:ValueId>7c83f7ab-39bc-4c33-84d0-e7c9c3f1ecab</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="EnumList.торо_ТипыОбъектовRCM" category="List">
+				<xr:TypeId>4a2a675d-19d7-4da3-90c9-2961b48eec92</xr:TypeId>
+				<xr:ValueId>18f7e505-9e1a-4a60-9ebf-75d0da99cd45</xr:ValueId>
+			</xr:GeneratedType>
+		</InternalInfo>
+		<Properties>
+			<ObjectBelonging>Adopted</ObjectBelonging>
+			<Name>торо_ТипыОбъектовRCM</Name>
+			<Comment/>
+			<ExtendedConfigurationObject>c3d8e035-da50-4f13-96f3-fb3612d91d8b</ExtendedConfigurationObject>
+		</Properties>
+		<ChildObjects>
+			<EnumValue uuid="9dbe79d2-a2d9-41be-8c5b-78f2a7bf2900">
+				<InternalInfo/>
+				<Properties>
+					<ObjectBelonging>Adopted</ObjectBelonging>
+					<Name>ФункциональноеМесто</Name>
+					<Comment/>
+					<ExtendedConfigurationObject>f07db1dd-863e-47ca-8009-0af54ae7a2d1</ExtendedConfigurationObject>
+				</Properties>
+			</EnumValue>
+		</ChildObjects>
+	</Enum>
+</MetaDataObject>

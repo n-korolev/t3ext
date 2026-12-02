@@ -1,0 +1,42 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<MetaDataObject xmlns="http://v8.1c.ru/8.3/MDClasses" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:cmi="http://v8.1c.ru/8.2/managed-application/cmi" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xen="http://v8.1c.ru/8.3/xcf/enums" xmlns:xpr="http://v8.1c.ru/8.3/xcf/predef" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.20">
+	<Catalog uuid="f134c9ef-6c42-4ef2-a537-e14e2b0ee0cc">
+		<InternalInfo>
+			<xr:GeneratedType name="CatalogObject.дс_КатегорииЗатрат" category="Object">
+				<xr:TypeId>599903df-dbbb-4fc9-adde-7a8794b9cf15</xr:TypeId>
+				<xr:ValueId>14d841db-2941-465e-887d-3e30710e3347</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="CatalogRef.дс_КатегорииЗатрат" category="Ref">
+				<xr:TypeId>ab421996-6610-4e59-86da-4cb4edc605a8</xr:TypeId>
+				<xr:ValueId>9e368d8f-2790-4a5e-ad4d-c9d1b0bc5bb4</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="CatalogSelection.дс_КатегорииЗатрат" category="Selection">
+				<xr:TypeId>47e5485a-5d34-402d-931d-812c82080096</xr:TypeId>
+				<xr:ValueId>4fff25c9-d6dd-42db-9b87-a3427dd9006c</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="CatalogList.дс_КатегорииЗатрат" category="List">
+				<xr:TypeId>e9655ca5-d847-4505-b30b-f36946c24f3f</xr:TypeId>
+				<xr:ValueId>93f93798-6426-4115-b270-87545a305fb4</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="CatalogManager.дс_КатегорииЗатрат" category="Manager">
+				<xr:TypeId>abb8a2e8-ba24-409d-95fc-62442681b2d8</xr:TypeId>
+				<xr:ValueId>1ec556a5-b09b-481f-a191-445372147660</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:PropertyState>
+				<xr:Property>Predefined</xr:Property>
+				<xr:State>Extended</xr:State>
+			</xr:PropertyState>
+		</InternalInfo>
+		<Properties>
+			<ObjectBelonging>Adopted</ObjectBelonging>
+			<Name>дс_КатегорииЗатрат</Name>
+			<Comment/>
+			<ExtendedConfigurationObject>d5693045-355c-4ebd-bd0d-6118af2bc2a7</ExtendedConfigurationObject>
+			<CodeLength>9</CodeLength>
+			<DescriptionLength>150</DescriptionLength>
+			<CodeType>String</CodeType>
+			<CodeAllowedLength>Variable</CodeAllowedLength>
+		</Properties>
+		<ChildObjects/>
+	</Catalog>
+</MetaDataObject>

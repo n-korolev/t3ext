@@ -1,0 +1,123 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<MetaDataObject xmlns="http://v8.1c.ru/8.3/MDClasses" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:cmi="http://v8.1c.ru/8.2/managed-application/cmi" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xen="http://v8.1c.ru/8.3/xcf/enums" xmlns:xpr="http://v8.1c.ru/8.3/xcf/predef" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.20">
+	<AccumulationRegister uuid="74fc7f04-ea55-4df8-af17-c5247c1ce4b5">
+		<InternalInfo>
+			<xr:GeneratedType name="AccumulationRegisterRecord.дс_БюджетныеЛимиты" category="Record">
+				<xr:TypeId>48b26a96-b9ca-449a-9e74-9d89d62224f1</xr:TypeId>
+				<xr:ValueId>256ee185-0cd9-45d3-aac4-eeb7400497cd</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="AccumulationRegisterManager.дс_БюджетныеЛимиты" category="Manager">
+				<xr:TypeId>9ff77cae-e0c5-481c-a531-27394e89a3f7</xr:TypeId>
+				<xr:ValueId>3410e35c-6501-4eff-ac17-3f9b656d7410</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="AccumulationRegisterSelection.дс_БюджетныеЛимиты" category="Selection">
+				<xr:TypeId>fd11d286-18a8-426b-bdd5-8b840a3128f9</xr:TypeId>
+				<xr:ValueId>957834ba-8be9-4f6d-9f92-139c55be741a</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="AccumulationRegisterList.дс_БюджетныеЛимиты" category="List">
+				<xr:TypeId>fc709ac4-52e9-4d09-b119-07d57d1cb5ef</xr:TypeId>
+				<xr:ValueId>475d45f0-df26-4eac-9532-d752bc1df99e</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="AccumulationRegisterRecordSet.дс_БюджетныеЛимиты" category="RecordSet">
+				<xr:TypeId>9e67f373-0469-401d-9193-385e3ef26293</xr:TypeId>
+				<xr:ValueId>d424a9cf-53ea-4c32-8adc-3cea7d44c63b</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="AccumulationRegisterRecordKey.дс_БюджетныеЛимиты" category="RecordKey">
+				<xr:TypeId>f7bb8bb3-4f36-403f-9ff0-572a36f7bcad</xr:TypeId>
+				<xr:ValueId>f13252e1-4aca-4310-8999-6754397d7c38</xr:ValueId>
+			</xr:GeneratedType>
+		</InternalInfo>
+		<Properties>
+			<ObjectBelonging>Adopted</ObjectBelonging>
+			<Name>дс_БюджетныеЛимиты</Name>
+			<Comment/>
+			<ExtendedConfigurationObject>1eed462f-e65d-49b3-97ba-7623d1bd95f5</ExtendedConfigurationObject>
+			<RegisterType>Balance</RegisterType>
+		</Properties>
+		<ChildObjects>
+			<Resource uuid="d0df868e-1eda-406a-ba29-2c90b343696b">
+				<InternalInfo/>
+				<Properties>
+					<ObjectBelonging>Adopted</ObjectBelonging>
+					<Name>Сумма</Name>
+					<Comment/>
+					<ExtendedConfigurationObject>121b6f0b-c88c-4c3f-8dc5-fb0f92ffeb2f</ExtendedConfigurationObject>
+					<Type>
+						<v8:Type>xs:decimal</v8:Type>
+						<v8:NumberQualifiers>
+							<v8:Digits>15</v8:Digits>
+							<v8:FractionDigits>2</v8:FractionDigits>
+							<v8:AllowedSign>Nonnegative</v8:AllowedSign>
+						</v8:NumberQualifiers>
+					</Type>
+				</Properties>
+			</Resource>
+			<Dimension uuid="65fa4a34-ebda-416d-8407-e2fd1fa985dd">
+				<InternalInfo/>
+				<Properties>
+					<ObjectBelonging>Adopted</ObjectBelonging>
+					<Name>КатегорияЗатрат</Name>
+					<Comment/>
+					<ExtendedConfigurationObject>8b1948dd-3b15-4c19-af82-e49c1b073188</ExtendedConfigurationObject>
+					<Type>
+						<v8:Type>cfg:CatalogRef.дс_КатегорииЗатрат</v8:Type>
+					</Type>
+				</Properties>
+			</Dimension>
+			<Dimension uuid="5277dcd5-7d60-478d-a2f6-0a97f7a6dbaa">
+				<InternalInfo/>
+				<Properties>
+					<ObjectBelonging>Adopted</ObjectBelonging>
+					<Name>Организация</Name>
+					<Comment/>
+					<ExtendedConfigurationObject>4114752f-9117-4cb9-8d70-6608f6e6392c</ExtendedConfigurationObject>
+					<Type>
+						<v8:Type>cfg:CatalogRef.Организации</v8:Type>
+					</Type>
+				</Properties>
+			</Dimension>
+			<Dimension uuid="dc6576d1-311e-45af-81f4-6607c067e691">
+				<InternalInfo/>
+				<Properties>
+					<ObjectBelonging>Adopted</ObjectBelonging>
+					<Name>Подразделение</Name>
+					<Comment/>
+					<ExtendedConfigurationObject>565f7e67-77df-48e0-bd16-bf84a70950fe</ExtendedConfigurationObject>
+					<Type>
+						<v8:Type>cfg:CatalogRef.СтруктураПредприятия</v8:Type>
+					</Type>
+				</Properties>
+			</Dimension>
+			<Dimension uuid="32d82d66-7a4a-4cd8-88da-254d035d6a23">
+				<InternalInfo/>
+				<Properties>
+					<ObjectBelonging>Adopted</ObjectBelonging>
+					<Name>БюджетныйПериод</Name>
+					<Comment/>
+					<ExtendedConfigurationObject>d66f5a3e-b68d-4202-a1f5-e0ecdb4cd7e3</ExtendedConfigurationObject>
+					<Type>
+						<v8:Type>xs:dateTime</v8:Type>
+						<v8:DateQualifiers>
+							<v8:DateFractions>Date</v8:DateFractions>
+						</v8:DateQualifiers>
+					</Type>
+				</Properties>
+			</Dimension>
+			<Dimension uuid="3595c695-5280-47fc-8f5f-d231fc2ec885">
+				<InternalInfo/>
+				<Properties>
+					<ObjectBelonging>Adopted</ObjectBelonging>
+					<Name>БюджетныйПериодГод</Name>
+					<Comment/>
+					<ExtendedConfigurationObject>7cda8e28-e4d9-49d2-a181-8228e1bdb0fc</ExtendedConfigurationObject>
+					<Type>
+						<v8:Type>xs:dateTime</v8:Type>
+						<v8:DateQualifiers>
+							<v8:DateFractions>Date</v8:DateFractions>
+						</v8:DateQualifiers>
+					</Type>
+				</Properties>
+			</Dimension>
+		</ChildObjects>
+	</AccumulationRegister>
+</MetaDataObject>
